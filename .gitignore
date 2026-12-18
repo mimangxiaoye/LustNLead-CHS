@@ -1,0 +1,14 @@
+bin/
+obj/
+*.pak
+*.ucas
+*.utoc
+*.zip
+*.uasset
+*.uexp
+*.umap
+*.ufont
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

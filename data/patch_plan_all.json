@@ -1,0 +1,5730 @@
+{
+  "Blueprints/AI/BP_BaseEnemy": [
+    {
+      "key": "5A7F3DFA49AD4086799596A9A345DC2F",
+      "orig": "a Shambler",
+      "trans": "一只蹒跚者"
+    }
+  ],
+  "Blueprints/AI/BP_BaseFriendly": [
+    {
+      "key": "992984F64F60EC9EE5BF77995806ED1B",
+      "orig": "Friendly",
+      "trans": "友方"
+    }
+  ],
+  "Blueprints/AI/BP_Cissy": [
+    {
+      "key": "B927C65740CC04EB31A1CCA891AF10E2",
+      "orig": "Cissy",
+      "trans": "茜茜"
+    }
+  ],
+  "Blueprints/AI/BP_ExecutionerEnemy": [
+    {
+      "key": "FDF719F84A7EAA0E036D54A874376E81",
+      "orig": "an Executioner",
+      "trans": "一名处刑者"
+    }
+  ],
+  "Blueprints/AI/BP_HunterMale": [
+    {
+      "key": "0F1AB035432DB71CFC23E1AC027BC637",
+      "orig": "Hunter",
+      "trans": "猎人"
+    }
+  ],
+  "Blueprints/AI/BP_Molly": [
+    {
+      "key": "99AE64EE412412E72F2BEEBEF74B2AC6",
+      "orig": "Mumbling Molly",
+      "trans": "喃喃莫莉"
+    }
+  ],
+  "Blueprints/AI/BP_Necromancer": [
+    {
+      "key": "7C06061945F4C50CAA937E8EA73D6A35",
+      "orig": "a Necromancer",
+      "trans": "一名死灵法师"
+    }
+  ],
+  "Blueprints/AI/BP_Rebby": [
+    {
+      "key": "2231822F4A578EEC02876598F0D402C3",
+      "orig": "Rebby",
+      "trans": "丽贝"
+    }
+  ],
+  "Blueprints/AI/BP_RichardChar": [
+    {
+      "key": "4D6F6C7D4A027DE38C09699522F592E8",
+      "orig": "Rupert",
+      "trans": "鲁珀特"
+    }
+  ],
+  "Blueprints/AI/BP_Rupert": [
+    {
+      "key": "26418B3D49BD0E0B824501ABD1D9E07E",
+      "orig": "Rupert",
+      "trans": "鲁珀特"
+    }
+  ],
+  "Blueprints/AI/BP_WarriorEnemy": [
+    {
+      "key": "AAEA76FB47EE1A6D332F439F2AABAB37",
+      "orig": "a Warrior",
+      "trans": "一名战士"
+    }
+  ],
+  "Blueprints/AI/Boss/BP_BaseBoss": [
+    {
+      "key": "0EA733634A5985A2BB5B409A1EC6FF8B",
+      "orig": "the Vampire Queen",
+      "trans": "吸血鬼女王"
+    }
+  ],
+  "Blueprints/Objects/BP_BigSwitch": [
+    {
+      "key": "668E4E9247B17016D51A53A494526A23",
+      "orig": "Switch",
+      "trans": "开关"
+    },
+    {
+      "key": "D2F98F224D28D6137E3398B948CD3829",
+      "orig": "Use",
+      "trans": "使用"
+    }
+  ],
+  "Blueprints/Objects/BP_DashTutorialPickup": [
+    {
+      "key": "B2CE34014F892CB5A84B5E808E5F8D53",
+      "orig": "Dash Artifact",
+      "trans": "冲刺神器"
+    },
+    {
+      "key": "5F321EAC48129981C7825394E48AE54F",
+      "orig": "Pick up",
+      "trans": "拾取"
+    }
+  ],
+  "Blueprints/Objects/BP_Generator": [
+    {
+      "key": "9F34605F47E9AC51DCF39A814D27D113",
+      "orig": "Generator",
+      "trans": "发电机"
+    },
+    {
+      "key": "A344740A4041923BCEC5D0823A9B2F18",
+      "orig": "Turn On",
+      "trans": "开启"
+    }
+  ],
+  "Blueprints/Objects/BP_ItemAmmo": [
+    {
+      "key": "7D6935734A3BD6C11CA9F1B0B41FCA3F",
+      "orig": "Pick up",
+      "trans": "拾取"
+    }
+  ],
+  "Blueprints/Objects/BP_ItemCash": [
+    {
+      "key": "8C6B411040FF40808CE36BAD529489CD",
+      "orig": "Cash",
+      "trans": "现金"
+    },
+    {
+      "key": "C2D7671C4431F1016DA3FBA2032FDB6A",
+      "orig": "Pick Up",
+      "trans": "拾取"
+    }
+  ],
+  "Blueprints/Objects/BP_ItemHealthkit": [
+    {
+      "key": "B4BED771419E734D72D34988337BFDCE",
+      "orig": "Health Pack",
+      "trans": "医疗包"
+    },
+    {
+      "key": "D74B50534AE02A94A1C97E9ACBD97FBD",
+      "orig": "Pick Up",
+      "trans": "拾取"
+    }
+  ],
+  "Blueprints/Objects/BP_ItemKey": [
+    {
+      "key": "D8D4CA6D4A2E5184E1CDDCB7B92816F6",
+      "orig": "Key",
+      "trans": "钥匙"
+    },
+    {
+      "key": "6D58BE1945CA24755F389D853DE8F37B",
+      "orig": "Pick Up",
+      "trans": "拾取"
+    }
+  ],
+  "Blueprints/Objects/BP_OpenableDoor": [
+    {
+      "key": "F66725044882993F9DDADBB3E9184004",
+      "orig": "Door",
+      "trans": "门"
+    },
+    {
+      "key": "4702E5FD4DA10C5F1EECC18FFFDEDACA",
+      "orig": "Open",
+      "trans": "打开"
+    }
+  ],
+  "Blueprints/Player/DA_PlayerStats": [
+    {
+      "key": "C3C508B94CEC5CD24EF0B2983D6AC8E0",
+      "orig": "Times Jumped",
+      "trans": "跳跃次数"
+    },
+    {
+      "key": "DECEA7A74C3FA4F07CC9D49420DC4E2A",
+      "orig": "The amount of times you've jumped.",
+      "trans": "你跳跃的总次数。"
+    },
+    {
+      "key": "0759B2AA42BB15169AE861A0D44931E9",
+      "orig": "Times Dashed",
+      "trans": "冲刺次数"
+    },
+    {
+      "key": "CD8450B54E625A0E67206292D0C59664",
+      "orig": "The amount of times you've dashed.",
+      "trans": "你冲刺的总次数。"
+    },
+    {
+      "key": "B43122584A57D09383046DB56F8A5952",
+      "orig": "Objects Climbed",
+      "trans": "翻越次数"
+    },
+    {
+      "key": "CCD036C346997AE5C17319AF595EC92E",
+      "orig": "The amount of times you've mantled up on a surface.",
+      "trans": "你翻越障碍物表面的总次数。"
+    },
+    {
+      "key": "666DF0054D25C9F8E1B30083430DC179",
+      "orig": "Distance Travelled",
+      "trans": "移动距离"
+    },
+    {
+      "key": "E4A6C1A9400EED55606BB08FE7EC08A0",
+      "orig": "Shots Fired",
+      "trans": "开火次数"
+    },
+    {
+      "key": "DDD5D93047F3D5B45B832E842AC4BF94",
+      "orig": "The amount of bullets fired from a gun.",
+      "trans": "使用枪械发射的子弹总数。"
+    },
+    {
+      "key": "B3E6A99543B9586CAD0C48A07DD8C0B4",
+      "orig": "Money Earned",
+      "trans": "累计收入"
+    },
+    {
+      "key": "FEE8A103443FCD7E40A7C48F1D65CF1F",
+      "orig": "Overall amount of money earned.",
+      "trans": "累计获得的总金额。"
+    },
+    {
+      "key": "FE6DF1BD41A6888C26F9E7ADECB1228D",
+      "orig": "Damage Taken",
+      "trans": "承受伤害"
+    },
+    {
+      "key": "4A0322C44F2D4556940E3787D4EE2D15",
+      "orig": "Overall damage taken.",
+      "trans": "累计承受的总伤害。"
+    },
+    {
+      "key": "380850914D723C71CC6179BE5C690396",
+      "orig": "Time Spent Having Sex",
+      "trans": "性爱时长"
+    },
+    {
+      "key": "FAD302D14355ACC3FFEB07A7B7D0A60D",
+      "orig": "How long you've spent in sex sequences.",
+      "trans": "你在性爱场景中度过的总时间。"
+    },
+    {
+      "key": "416943684252C052473BB78C6A5B1DC4",
+      "orig": "Air Time",
+      "trans": "滞空时间"
+    },
+    {
+      "key": "CB0E8E9E46920498BD7D0D870830603E",
+      "orig": "Amount of time spent falling.",
+      "trans": "处于下落或滞空状态的总时间。"
+    },
+    {
+      "key": "39084BB44F8F309CBD812ABE06452DF1",
+      "orig": "Dealt Damage",
+      "trans": "造成伤害"
+    },
+    {
+      "key": "A5DE780743CBF60A8F98D4A8EC834399",
+      "orig": "Damage dealt to enemies.",
+      "trans": "对敌人造成的总伤害。"
+    },
+    {
+      "key": "44143A264CC1764C7396FF89FF75D47E",
+      "orig": "Kill Count",
+      "trans": "击杀数"
+    },
+    {
+      "key": "24B603C1469584103D2392A2E3AC5932",
+      "orig": "Enemies killed.",
+      "trans": "击杀的敌人数量。"
+    },
+    {
+      "key": "B5861F57441A9A7B73E341BD294D09AA",
+      "orig": "Accuracy",
+      "trans": "命中率"
+    },
+    {
+      "key": "EAE4936D4BA8EAFC54D62EBA58B42CF5",
+      "orig": "Your overall accuracy.",
+      "trans": "你的整体射击命中率。"
+    },
+    {
+      "key": "6E38A3094E07E7DB6A8D8DAF350C5BE3",
+      "orig": "Purifications",
+      "trans": "净化次数"
+    },
+    {
+      "key": "FEFB1EDC49C5BF2C3DE546B97AA4EE0B",
+      "orig": "Times you've purified an enemy.",
+      "trans": "你净化敌人的总次数。"
+    }
+  ],
+  "Blueprints/Player/Inputs/IA_Attack": [
+    {
+      "key": "F1EE9AAA42E0ACE6C46D9DA9F0926EDD",
+      "orig": "Attack",
+      "trans": "攻击"
+    }
+  ],
+  "Blueprints/Player/Inputs/IA_DropWeapon": [
+    {
+      "key": "1269656F482BC5C29E19E6BC65264BE5",
+      "orig": "Attack",
+      "trans": "攻击"
+    }
+  ],
+  "Blueprints/Player/Inputs/IMC_CinematicPlayer": [
+    {
+      "key": "8101852A44648889E3F9B6845B903AEE",
+      "orig": "Interact",
+      "trans": "互动"
+    }
+  ],
+  "Blueprints/Player/Inputs/IMC_PlayerCharacter": [
+    {
+      "key": "E188987F41685C0DCFAE92AE1EAD7973",
+      "orig": "Attack",
+      "trans": "攻击"
+    },
+    {
+      "key": "F38286E44854566F476673A6019CC04D",
+      "orig": "Reload",
+      "trans": "装弹"
+    },
+    {
+      "key": "AD6BB8854EB127FC3E75D08E7B6701CF",
+      "orig": "Dash",
+      "trans": "冲刺"
+    },
+    {
+      "key": "5422E3014D7F74D37E8F968CD1C268F6",
+      "orig": "Aim",
+      "trans": "瞄准"
+    },
+    {
+      "key": "19BCA49446C604702A3952A1ED8CF1EF",
+      "orig": "Crouch",
+      "trans": "蹲伏"
+    },
+    {
+      "key": "16D334544FFB62B477EB40A891D1327C",
+      "orig": "Melee",
+      "trans": "近战"
+    },
+    {
+      "key": "F4417DA443E8310233A30AA5E7F9F97F",
+      "orig": "Interact",
+      "trans": "互动"
+    },
+    {
+      "key": "F75A64234A32962DB61CC9AB6A87FA33",
+      "orig": "Scope In",
+      "trans": "开镜放大"
+    },
+    {
+      "key": "BE83235346C4BF283CC7A7BCCDE2A4C8",
+      "orig": "Scope Out",
+      "trans": "关镜缩小"
+    },
+    {
+      "key": "83299ED84A672661010EB2AC8C5ED776",
+      "orig": "DropWeapon",
+      "trans": "丢弃武器"
+    },
+    {
+      "key": "DB9E809647DE6C0A1A86DB8B4C0F1926",
+      "orig": "SpecialMove",
+      "trans": "特殊行动"
+    },
+    {
+      "key": "DAC9DD0E4B395B0077396381096ECD3D",
+      "orig": "SpecialMove",
+      "trans": "特殊行动"
+    },
+    {
+      "key": "739AEBBD4B4BC92AA19333B5643EBF01",
+      "orig": "MidGameMenu",
+      "trans": "暂停菜单"
+    },
+    {
+      "key": "D1AA94BE41BA0AB674D921AEBD57BF53",
+      "orig": "Jump",
+      "trans": "跳跃"
+    }
+  ],
+  "Blueprints/Player/Inputs/Interactions/IMC_InteractiveScene": [
+    {
+      "key": "BD6070AB4C735F6D21E0168EAA909150",
+      "orig": "Toggle Scene Perspective",
+      "trans": "切换场景视角"
+    },
+    {
+      "key": "EAA9549F445FF59D20802090B0DB0C65",
+      "orig": "Previous Scene Stage",
+      "trans": "上一场景阶段"
+    },
+    {
+      "key": "E223F6A242FBE420B5319BB50DC47FB7",
+      "orig": "Next Scene Stage",
+      "trans": "下一场景阶段"
+    },
+    {
+      "key": "A0D5E0D44A3894235DED7F97E3775F3A",
+      "orig": "Activate Scene Action",
+      "trans": "触发场景动作"
+    }
+  ],
+  "Blueprints/Player/Inputs/Menu/IA_Menu_Back": [
+    {
+      "key": "EB5B63AE4C9B27170EB46C9F3061D6B0",
+      "orig": "BACK",
+      "trans": "返回"
+    }
+  ],
+  "Blueprints/Player/Inputs/Menu/IA_Menu_ResetSetting": [
+    {
+      "key": "BBF1741D4656EE7607FEA3869F5CCE47",
+      "orig": "RESET",
+      "trans": "重置"
+    }
+  ],
+  "Blueprints/UI/BPW_HUDMain": [
+    {
+      "key": "E0E70A0C488F1E2D5E93C6821A5F4698",
+      "orig": "Saving...",
+      "trans": "保存中..."
+    },
+    {
+      "key": "3F63ACF04EA60D36B7EEAD8192D30CE9",
+      "orig": "SKIP",
+      "trans": "跳过"
+    }
+  ],
+  "Blueprints/UI/BPW_SexButtonList": [
+    {
+      "key": "2F90F51C41E4E0060D2F62BF7972EDED",
+      "orig": "Next Stage",
+      "trans": "下一阶段"
+    },
+    {
+      "key": "A4032DCA424539E0B7DA1EA9CF02FD70",
+      "orig": "Previous Stage",
+      "trans": "上一阶段"
+    },
+    {
+      "key": "0849059240B5BEC7E7CCE8A63F553B1A",
+      "orig": "Toggle Perspective",
+      "trans": "切换视角"
+    },
+    {
+      "key": "2BA1AC86423A1BBBC5F08883D1D687E1",
+      "orig": "Zoom-In",
+      "trans": "放大"
+    },
+    {
+      "key": "4A0625A845F3862B08A6FDB0136EFE2C",
+      "orig": "Zoom-Out",
+      "trans": "缩小"
+    }
+  ],
+  "Blueprints/UI/BPW_VersionNumber": [
+    {
+      "key": "3826BB2E487933F0AD9A88AB5DF6BAB9",
+      "orig": "Lust & Lead Version Number 0.0.1b Alpha Supporter Build - 12/10/2026",
+      "trans": "《Lust & Lead》汉化版 v0.0.1b Alpha 支持者测试版 - 2026/12/10"
+    }
+  ],
+  "Blueprints/UI/CommonUI/DT_UIInput": [
+    {
+      "key": "8084A76B406445708FAEB7A2D156A540",
+      "orig": "BACK",
+      "trans": "返回"
+    },
+    {
+      "key": "A1AC4F4248287CE24DE077BF3D938710",
+      "orig": "RESET",
+      "trans": "重置"
+    }
+  ],
+  "Blueprints/UI/HUD/BPW_ObjectiveNotification": [
+    {
+      "key": "DE345C684B316F877653AA98548E1F9F",
+      "orig": "New Objective",
+      "trans": "新目标"
+    }
+  ],
+  "Blueprints/UI/HUD/BPW_WaveCounter": [
+    {
+      "key": "A4BD38FC4FD1A2C821E96893CDD6FEDD",
+      "orig": "BOSS",
+      "trans": "首领"
+    },
+    {
+      "key": "E82013974C570F6BA54D278FF61AE2A2",
+      "orig": "Wave 1",
+      "trans": "第 1 波"
+    }
+  ],
+  "Blueprints/UI/HUD/Stats/BPW_EndStatsShowcase": [
+    {
+      "key": "1CF561D74BF4BB78994D898D02867476",
+      "orig": "Continue",
+      "trans": "继续"
+    },
+    {
+      "key": "EBBFABB44B116DFC99FFBDAEAF7EF8FE",
+      "orig": "Exit to Menu",
+      "trans": "返回主菜单"
+    },
+    {
+      "key": "8A66F9964D7BF5021CA52881B3BBA9DE",
+      "orig": "Hide Stats",
+      "trans": "隐藏统计"
+    },
+    {
+      "key": "18FADC6A4E8733E72B1A9CA6479FD62C",
+      "orig": "Show Stats",
+      "trans": "显示统计"
+    },
+    {
+      "key": "F3E18228438053BBAAB07D9D34518E4E",
+      "orig": "Restart",
+      "trans": "重新开始"
+    },
+    {
+      "key": "FD67280F44C77697E12500BF56157488",
+      "orig": "Return to Saloon",
+      "trans": "返回酒馆"
+    },
+    {
+      "key": "8751F0B14C5E48BF84875A98A2349047",
+      "orig": "You were killed by ",
+      "trans": "你被击杀了："
+    },
+    {
+      "key": "A0A632EA4BD91F6ACFBC55B1F37DC8CC",
+      "orig": "Monster",
+      "trans": "怪物"
+    },
+    {
+      "key": "13DA8C4D4738F61A3695D8A7247CB232",
+      "orig": "DEAD AGAIN",
+      "trans": "再度阵亡"
+    },
+    {
+      "key": "0D7B9A494C58A94F4B4AE9B6F22FACB5",
+      "orig": "Medals",
+      "trans": "勋章"
+    },
+    {
+      "key": "3C1038E84F216BF4FD36BD8170DCB897",
+      "orig": "Title",
+      "trans": "称号"
+    },
+    {
+      "key": "3EAC411844F5B5D0AF2D74859D6EE3C1",
+      "orig": "Score",
+      "trans": "评分"
+    },
+    {
+      "key": "2E9C743F4B4B207FC00E6BBECD5745DD",
+      "orig": "Stats",
+      "trans": "统计"
+    },
+    {
+      "key": "313730C440347DF9AABF9BAEBD797FC1",
+      "orig": "Newfield Chits",
+      "trans": "纽菲尔德代币"
+    }
+  ],
+  "Blueprints/UI/HUD/Transaction/BPW_TransactionMenu": [
+    {
+      "key": "43FCBAB74CACE117E9E72B9C8F0E0732",
+      "orig": "Accept",
+      "trans": "接受"
+    },
+    {
+      "key": "94B96D4E4DA1C1305107C69DAA54AD3B",
+      "orig": "Decline",
+      "trans": "拒绝"
+    },
+    {
+      "key": "B708D7EF46F6A0C7796D8A9A9F167472",
+      "orig": "Do you want to go through with this transaction?",
+      "trans": "确定要进行此交易吗？"
+    },
+    {
+      "key": "B708D7EF46F6A0C7796D8A9A9F167472",
+      "orig": "Do you want to go through with this transaction?",
+      "trans": "确定要进行此交易吗？"
+    },
+    {
+      "key": "FE6D6D334624568010DE5AB04F36E935",
+      "orig": "Transaction",
+      "trans": "交易确认"
+    }
+  ],
+  "Blueprints/UI/Menu/BPW_CreditsList": [
+    {
+      "key": "8AACF83B40851EA42AF42499976921E8",
+      "orig": "Music",
+      "trans": "音乐"
+    },
+    {
+      "key": "F382EF9C4845D788DE157198AC4C65A3",
+      "orig": "Created By",
+      "trans": "制作人"
+    },
+    {
+      "key": "7D0055AB4F50C218456B2D8C8B18C3A0",
+      "orig": "Mumbling Molly",
+      "trans": "喃喃莫莉"
+    },
+    {
+      "key": "02ABE58A4B97B20FB38478950CBECA64",
+      "orig": "Generic Female Hunter",
+      "trans": "普通女猎人"
+    },
+    {
+      "key": "945710854F7367FA8C0219BB5CBF355D",
+      "orig": "Ghost",
+      "trans": "幽灵"
+    },
+    {
+      "key": "4DCA17804A841B1A1F535593F0B3C6B3",
+      "orig": "Zombie",
+      "trans": "丧尸"
+    },
+    {
+      "key": "7F57E5604E9AF31D5B1C57B93DF398C9",
+      "orig": "Executioner",
+      "trans": "处刑者"
+    },
+    {
+      "key": "DABA48F742B52954C9E32885B25810CC",
+      "orig": "Necromancer",
+      "trans": "死灵法师"
+    },
+    {
+      "key": "7762512E41FF9E8DFA3F7CB4331DD44F",
+      "orig": "Vampire Queen",
+      "trans": "吸血鬼女王"
+    },
+    {
+      "key": "A647F052412FFAA64ACAC384AFDA3A70",
+      "orig": "Shadow Queen",
+      "trans": "暗影女王"
+    },
+    {
+      "key": "CBEE7D3E44DB31FB0A23469A9D82E6C3",
+      "orig": "NSFW SFX",
+      "trans": "成人音效"
+    },
+    {
+      "key": "D53C1F8B4C4428AD453FB7B0471D0E0E",
+      "orig": "Warrior",
+      "trans": "战士"
+    },
+    {
+      "key": "BB420B0A4E76D7DB72F848B68BEF8FAD",
+      "orig": "Richard Vermont",
+      "trans": "理查德·佛蒙特"
+    },
+    {
+      "key": "ED7A384646C7DB0DD00351B7DA40C0A6",
+      "orig": "Rebecca Kelly",
+      "trans": "丽贝卡·凯利"
+    },
+    {
+      "key": "404B924B44516F89A2B6B59E49FB9D39",
+      "orig": "Rupert Evergreen",
+      "trans": "鲁珀特·埃弗格林"
+    },
+    {
+      "key": "E48911F14400C167007192A7F1DDB7CB",
+      "orig": "Bandit",
+      "trans": "匪徒"
+    },
+    {
+      "key": "B8A7EF8F4C1ACFC98D8B98827750AEB8",
+      "orig": "Cissy",
+      "trans": "茜茜"
+    },
+    {
+      "key": "ADA55BEA40B87925DB4E729A4DFF239A",
+      "orig": "Cast",
+      "trans": "配音阵容"
+    }
+  ],
+  "Blueprints/UI/Menu/BPW_EndScreen": [
+    {
+      "key": "DE4AB0C044D86E23F2DF37A90DBB6FF9",
+      "orig": "Music",
+      "trans": "音乐"
+    },
+    {
+      "key": "4B88111B4DDFC0081C82C4A82F206C59",
+      "orig": "Created By",
+      "trans": "制作人"
+    },
+    {
+      "key": "BA602E2D4E1FA490D47F9AB0BA9499E9",
+      "orig": "Mumbling Molly",
+      "trans": "喃喃莫莉"
+    },
+    {
+      "key": "44FBB30F47EB073D90BB7789C2F42D13",
+      "orig": "Ghost",
+      "trans": "幽灵"
+    },
+    {
+      "key": "D58AB3504B4264D09754368756D60B6C",
+      "orig": "Zombie",
+      "trans": "丧尸"
+    },
+    {
+      "key": "A7778D3041963E2566B0C885D85B5372",
+      "orig": "Executioner",
+      "trans": "处刑者"
+    },
+    {
+      "key": "3CD72334480C0ADF6ADE909C602AEBFB",
+      "orig": "Necromancer",
+      "trans": "死灵法师"
+    },
+    {
+      "key": "B2940C284258A0AA9E0F13A49C56C6F6",
+      "orig": "Vampire Queen",
+      "trans": "吸血鬼女王"
+    },
+    {
+      "key": "A4AF78584F56EA5BD557699A74D27A93",
+      "orig": "Shadow Queen",
+      "trans": "暗影女王"
+    },
+    {
+      "key": "9B15E19D436C484B06C8E995144964E4",
+      "orig": "NSFW SFX",
+      "trans": "成人音效"
+    },
+    {
+      "key": "CB6AE187436E42434FC531B680102EA1",
+      "orig": "Warrior",
+      "trans": "战士"
+    },
+    {
+      "key": "ED4232A4450D647C9DCEF2A53205C3E1",
+      "orig": "Richard Vermont",
+      "trans": "理查德·佛蒙特"
+    },
+    {
+      "key": "D554A9EE4A3B8FC25FDB0AB2C3EC12DD",
+      "orig": "Rebecca Kelly",
+      "trans": "丽贝卡·凯利"
+    },
+    {
+      "key": "B913AC344332BE6F718B62A304AE719E",
+      "orig": "Rupert Evergreen",
+      "trans": "鲁珀特·埃弗格林"
+    },
+    {
+      "key": "DC1DEBB64C4FD609052848B642DF7F96",
+      "orig": "Bandit",
+      "trans": "匪徒"
+    },
+    {
+      "key": "7555B8A1435F6F6AE61C31AE5985B75B",
+      "orig": "Cissy",
+      "trans": "茜茜"
+    },
+    {
+      "key": "A89571C046CFB35D213A6AACDC0282FF",
+      "orig": "Credits",
+      "trans": "制作人员"
+    },
+    {
+      "key": "75BD37504826B25F510457A61D276B7C",
+      "orig": "Cast",
+      "trans": "配音阵容"
+    },
+    {
+      "key": "83FB4E6543EECA7BEBAAC0A390B52838",
+      "orig": "Thanks for playing!",
+      "trans": "感谢游玩！"
+    },
+    {
+      "key": "46CE09894E0317282796E68377F6E31F",
+      "orig": "Thank you for playing! This marks the end of the story content currently available in the Alpha. You can close this screen and continue playing the game, though there won't be any further story progression.\r\n\r\nLust & Lead is a one-man effort, aside from voice talent and music, and any form of support is greatly appreciated, whether that's financial support, constructive feedback or simply words of encouragement. If you'd like to discuss the game or share your experience, feel free to join my Discord server. Links to that and my other socials can be found below.\r\n\r\nIf you've enjoyed your time with Lust & Lead and look forward to seeing more, please consider wishlisting the game on Steam! It goes a long way towards helping the game gain visibility.\r\n\r\nThat's all for now. Once again, thank you very much for playing. Richard's strange and twisted adventure will continue...",
+      "trans": "感谢游玩！当前 Alpha 版的剧情内容到此告一段落。你可以关闭此界面继续游玩，不过后续暂无更多剧情推进。\r\n\r\n除了配音和音乐外，《Lust & Lead》完全由我一人独立开发。无论是资金赞助、建设性反馈，还是简单的鼓励话语，任何形式的支持我都感激不尽。如果你想讨论游戏或分享游玩体验，欢迎加入我的 Discord 服务器，下方可找到服务器及其他社交平台链接。\r\n\r\n如果你喜欢《Lust & Lead》并期待后续内容，请考虑在 Steam 上将其加入愿望单！这能极大提升游戏的曝光度。\r\n\r\n暂时就到这里。再次衷心感谢你的游玩。理查德那段诡谲扭曲的冒险还将继续……"
+    }
+  ],
+  "Blueprints/UI/Menu/BPW_MOTD": [
+    {
+      "key": "A816CD6B46A990DEB1563EB5A6FE2040",
+      "orig": "Continue",
+      "trans": "继续"
+    },
+    {
+      "key": "F93EDFE444067463B67BC181F10BF746",
+      "orig": "KNOWN ISSUES",
+      "trans": "已知问题"
+    },
+    {
+      "key": "4B495A684150CCCD621C4ABAC5B9178B",
+      "orig": "Introduction and Changelog",
+      "trans": "简介与更新日志"
+    },
+    {
+      "key": "DB187F554BE4914F100FDAB387661A96",
+      "orig": "Hello! Welcome to the Alpha version of Lust & Lead! This is an early work-in-progress build intended for supporters on either my Patreon or SubscribeStar. If you've somehow managed to get your hands on it without supporting me on either then... welcome! I hope you like what you see and consider supporting me in the future.\r\n\r\nAs this is an Alpha build, expect bugs, unfinished content, balancing issues and general jank. The game is not yet feature-complete and everything you see is subject to change. If you'd like to discuss the game, report bugs or offer feedback, feel free to join my Discord server and make use of the #lustnlead-discussion and #lustnlead-feedback channels. I hope you enjoy your time with this early slice of the game!",
+      "trans": "你好！欢迎来到《Lust & Lead》的 Alpha 测试版！这是一个面向 Patreon 和 SubscribeStar 支持者的早期开发中版本。如果你在没有赞助的情况下设法拿到了这个版本……那也欢迎！希望你喜欢这里的内容，并在未来考虑支持我。\r\n\r\n由于这是 Alpha 版本，请做好心理准备，可能会遇到 Bug、未完成内容、平衡性问题和各种小瑕疵。游戏功能尚未完善，目前看到的一切都可能调整。如果你想讨论游戏、汇报 Bug 或提供反馈，欢迎加入我的 Discord 服务器并在 #lustnlead-discussion 和 #lustnlead-feedback 频道留言。祝你在这个早期版本中玩得开心！"
+    },
+    {
+      "key": "F35E43CF46FB2916419E949DA75D8A45",
+      "orig": "-UI elements can appear in cutscenes\r\n-Placeholder Shotgun and only buckshot appears on the ammo HUD\r\n-Enemies can sometimes get lost or stuck (especially the boss and especially on lampposts)\r\n-Music can drown out voice lines from enemies\r\n-Jiggle physics are a bit overtuned",
+      "trans": "- 过场动画中偶尔会出现 UI 元素\r\n- 霰弹枪为占位模型，且弹药 HUD 上仅显示鹿弹\r\n- 敌人有时会迷路或卡住（尤其是 Boss，容易卡在路灯柱上）\r\n- 背景音乐可能会盖过敌人的语音\r\n- 物理抖动效果目前调得有点过头"
+    },
+    {
+      "key": "E6C6286D4E9F5B89F453A8AE0C7D078E",
+      "orig": "CHANGELOG",
+      "trans": "更新日志"
+    },
+    {
+      "key": "4D2DDAEE43A89C0967DF37B41ADF3478",
+      "orig": "-Tutorial windows now feature videos instead of static images\r\n-Added a jump prompt at the broken bridge in the prologue\r\n-Added a tutorial explaining destructible crates\r\n-Added a 1-second grace period after purification\r\n-Dashing now preserves some (25%) horizontal momentum (experimental)\r\n-Fixed dashing on slopes\r\n-Fixed punching becoming unresponsive after purification\r\n-Set the default FPS limit to 60\r\n-Removed the \"Epic\" gore option\r\n-Removed keybinding conflict confirmation window\r\n-Fixed Gamma, Brightness and Contrast settings\r\n-Fixed the pov toggle breaking after purification\r\n-Fixed medkits being labelled as cash\r\n-Fixed interacting with NPCs that have no dialogue asset\r\n-Fixed mouse cursor disappearing after opening and closing the menu during dialogue\r\n-Added option to turn off hitmarkers\r\n-Added option to turn off tutorial screens\r\n-Potential fix for money counter rolling into the negatives\r\n-Mantling on walls is now easier\r\n-Ammo icons added\r\n-Some pickup sounds added\r\n-Added Hard Mode (experimental)\r\n-Grenade Launcher now costs $500\r\n-Assault Rifle damage buffed\r\n-You now earn less or more chits based on the selected difficulty\r\n-Disabled Mouse Smoothing and added an option to turn it back on in the settings menu\r\n-Fixed \"Sex Button UI List\" option not doing anything",
+      "trans": "- 教程窗口现在改为播放视频而非静态图片\r\n- 在序章断桥处添加了跳跃提示\r\n- 新增关于可破坏补给箱的教程\r\n- 净化后新增 1 秒无敌缓冲期\r\n- 冲刺现在会保留部分（25%）水平动量（实验性）\r\n- 修复了斜坡上的冲刺问题\r\n- 修复了净化后出拳无响应的问题\r\n- 将默认帧率上限设为 60\r\n- 移除了“极高”血腥选项\r\n- 移除了按键冲突确认弹窗\r\n- 修复了伽马、亮度和对比度设置\r\n- 修复了净化后视角切换失效的问题\r\n- 修复了医疗包被错误标注为现金的问题\r\n- 修复了与没有对话资源的 NPC 互动的问题\r\n- 修复了对话期间开关菜单后鼠标光标消失的问题\r\n- 新增关闭命中提示的选项\r\n- 新增关闭教程弹窗的选项\r\n- 潜在修复了金钱计数器变成负数的问题\r\n- 翻越墙体变得更容易\r\n- 新增弹药图标\r\n- 新增部分拾取音效\r\n- 新增困难模式（实验性）\r\n- 榴弹发射器价格调整为 $500\r\n- 增强了突击步枪伤害\r\n- 现在会根据所选难度增减获得的代币数量\r\n- 默认禁用鼠标平滑，并在设置菜单中新增开启选项\r\n- 修复了“性爱按键 UI 列表”选项无效的问题"
+    },
+    {
+      "key": "6B47CE314FEB2784D19C43AFAAC9628A",
+      "orig": "Version 0.0.1b",
+      "trans": "版本 0.0.1b"
+    },
+    {
+      "key": "B721BEF04E73FEDBD5CE7C9DD571DD7C",
+      "orig": "Lust & Lead Version 0.0.1 Supporter Alpha",
+      "trans": "Lust & Lead v0.0.1 支持者 Alpha 版"
+    }
+  ],
+  "Blueprints/UI/Menu/BPW_MenuVersion": [
+    {
+      "key": "9580BB9B4532F9C08F35C88D9A55C817",
+      "orig": "Version 0.0.1b Alpha Supporter Build - 12/10/2026",
+      "trans": "v0.0.1b Alpha 支持者测试版 - 2026/12/10"
+    }
+  ],
+  "Blueprints/UI/Menu/WBP_Menu": [
+    {
+      "key": "3A7C842D4FB0484AFB773AB257790EE4",
+      "orig": "Continue",
+      "trans": "继续"
+    },
+    {
+      "key": "9C52136A47B1128ABDBFE996EC66FA98",
+      "orig": "Quit",
+      "trans": "退出"
+    },
+    {
+      "key": "BB5C48B04BA0A0EB5637FBA8A1F92B20",
+      "orig": "Retry",
+      "trans": "重试"
+    },
+    {
+      "key": "BF73A71946DC4FB8925354B57965ABA7",
+      "orig": "Resume",
+      "trans": "继续游戏"
+    },
+    {
+      "key": "0D025364480130470921D0804EF38915",
+      "orig": "Settings",
+      "trans": "设置"
+    },
+    {
+      "key": "18392C284D7FDC0384727B9338893F8E",
+      "orig": "Credits",
+      "trans": "制作人员"
+    },
+    {
+      "key": "797F09B044DB5823F31B73AF7E0EE245",
+      "orig": "Start",
+      "trans": "开始游戏"
+    }
+  ],
+  "Blueprints/UI/Menu/Settings/WBP_DescriptionPanel": [
+    {
+      "key": "2B4DB6A54BDD9E817125D0912779632B",
+      "orig": "Description text will appear here when a setting is focused.",
+      "trans": "选中设置项时，此处将显示详细说明。"
+    },
+    {
+      "key": "2B347AD24A8E16C77D1C39A519BC2A11",
+      "orig": "Setting Name",
+      "trans": "设置名称"
+    }
+  ],
+  "Blueprints/UI/Menu/Settings/WBP_SettingsMenu": [
+    {
+      "key": "226109434D92F2DA72B6D0A259C0AE2A",
+      "orig": "GAME",
+      "trans": "游戏"
+    },
+    {
+      "key": "32342DDC42BBADF2BC4D8F91266069F1",
+      "orig": "VIDEO",
+      "trans": "视频"
+    },
+    {
+      "key": "DC9EB8C5431C373422B8B383E8C6A9B9",
+      "orig": "AUDIO",
+      "trans": "音频"
+    },
+    {
+      "key": "73558BAC4F8FB45E8971F8A5FBC3471A",
+      "orig": "CONTROLLER",
+      "trans": "手柄"
+    },
+    {
+      "key": "729BE4CF4458274173F310B793978278",
+      "orig": "KEYBOARD / MOUSE",
+      "trans": "键鼠"
+    }
+  ],
+  "Blueprints/UI/Menu/Settings/Pages/WBP_AudioPage": [
+    {
+      "key": "7BDAB610435C47D1B22ACEB4F946686A",
+      "orig": "SMALL",
+      "trans": "小"
+    },
+    {
+      "key": "D6F8D8D24610B12B8768F9AD53E6B55D",
+      "orig": "MEDIUM",
+      "trans": "中"
+    },
+    {
+      "key": "BF19727F4DB100514B5E69A8BB3986D6",
+      "orig": "LARGE",
+      "trans": "大"
+    },
+    {
+      "key": "BE9FA0324D87F733A69B189A923BE0B9",
+      "orig": "SILENT",
+      "trans": "静音"
+    },
+    {
+      "key": "2F7DC04F43F66975DF80F9B72F3CAF8A",
+      "orig": "NOISES ONLY",
+      "trans": "仅音效/喘息"
+    },
+    {
+      "key": "1D42C4644ECFDD8515372382F907EF73",
+      "orig": "MODERATE",
+      "trans": "适中"
+    },
+    {
+      "key": "D0DB87154973ECC834511F84995A460B",
+      "orig": "CHATTY",
+      "trans": "话痨"
+    },
+    {
+      "key": "E97C93694B8116E95338B08F4D7A6EA0",
+      "orig": "AUDIO",
+      "trans": "音频"
+    },
+    {
+      "key": "410E7D33437AE23566058581C5B1AE5C",
+      "orig": "MASTER",
+      "trans": "主音量"
+    },
+    {
+      "key": "4C43403B4CF5FA63641031906E885CE3",
+      "orig": "MUSIC",
+      "trans": "音乐"
+    },
+    {
+      "key": "45FDA0E94B6806529D0E078DA331603D",
+      "orig": "SOUND EFFECTS",
+      "trans": "音效"
+    },
+    {
+      "key": "823752814C56782505B701A93BAA30A5",
+      "orig": "DISPLAY SUBTITLES",
+      "trans": "显示字幕"
+    },
+    {
+      "key": "740E773249C886CB7D5541B0318B989A",
+      "orig": "MALE VOICE",
+      "trans": "男性语音"
+    },
+    {
+      "key": "43A7D0C648DBACADA71901BD312644BD",
+      "orig": "FEMALE VOICE",
+      "trans": "女性语音"
+    },
+    {
+      "key": "EB0515E24EF29CEE556445A81F9C3083",
+      "orig": "SUBTITLE SIZE",
+      "trans": "字幕大小"
+    },
+    {
+      "key": "9281206E44B162AD5BD7FBA827CE2EFA",
+      "orig": "PLAYER VOICE",
+      "trans": "主角语音"
+    },
+    {
+      "key": "F332A77C49DA30DD9EBE05B15D91B51A",
+      "orig": "VOICE",
+      "trans": "语音"
+    },
+    {
+      "key": "308C3B20467C0EF7ED374387A91EC552",
+      "orig": "USER INTERFACE",
+      "trans": "界面音效"
+    },
+    {
+      "key": "F06441944178A008DC0A4FA004772689",
+      "orig": "MASTER",
+      "trans": "主音量"
+    },
+    {
+      "key": "1226E98A494A37E91B96E5BB1D6B405A",
+      "orig": "VOICE/DIALOGUE",
+      "trans": "语音/对话"
+    },
+    {
+      "key": null,
+      "orig": "Overall volume level for all audio.",
+      "trans": "所有音频的整体音量大小。"
+    },
+    {
+      "key": null,
+      "orig": "Volume level for background music.",
+      "trans": "背景音乐的音量大小。"
+    },
+    {
+      "key": null,
+      "orig": "Volume level for in-game sound effects.",
+      "trans": "游戏内音效的音量大小。"
+    },
+    {
+      "key": null,
+      "orig": "Show subtitles during in-game dialogue and cutscenes.",
+      "trans": "在游戏内对话和过场动画期间显示字幕。"
+    },
+    {
+      "key": null,
+      "orig": "Volume level for male voices.",
+      "trans": "男性角色语音的音量大小。"
+    },
+    {
+      "key": null,
+      "orig": "Volume level for female voices.",
+      "trans": "女性角色语音的音量大小。"
+    },
+    {
+      "key": null,
+      "orig": "Size of displayed subtitles.",
+      "trans": "显示字幕的字体大小。"
+    },
+    {
+      "key": null,
+      "orig": "How much Richard speaks during gameplay.",
+      "trans": "理查德在游玩过程中说话的频率。"
+    },
+    {
+      "key": null,
+      "orig": "Volume level for voices.",
+      "trans": "角色语音的音量大小。"
+    },
+    {
+      "key": null,
+      "orig": "Volume level for menu and general UI sounds.",
+      "trans": "菜单与通用界面的音效音量。"
+    }
+  ],
+  "Blueprints/UI/Menu/Settings/Pages/WBP_ControllerPage": [
+    {
+      "key": "6193821D4DB47A08CC7BE2B410FEDDFE",
+      "orig": "MOVE FORWARD",
+      "trans": "向前移动"
+    },
+    {
+      "key": "2318F2E14DFAC51EB63365A041756D3F",
+      "orig": "MOVE BACKWARD",
+      "trans": "向后移动"
+    },
+    {
+      "key": "FB314BB6455621F130B387B05D9743C8",
+      "orig": "INTERACT",
+      "trans": "互动"
+    },
+    {
+      "key": "03D2A32D4DA32D7B0A095DAF1B57CFE5",
+      "orig": "CROUCH",
+      "trans": "蹲伏"
+    },
+    {
+      "key": "673901BB4EDF28C15A016B9AC5EFF412",
+      "orig": "DASH",
+      "trans": "冲刺"
+    },
+    {
+      "key": "7924E39F4BA265F990B693944C4E5DF7",
+      "orig": "SPECIAL ARTIFACT",
+      "trans": "特殊神器"
+    },
+    {
+      "key": "2A4CA295480B364881C408A9085A38CA",
+      "orig": "MID-GAME MENU",
+      "trans": "暂停菜单"
+    },
+    {
+      "key": "61D65E3448CC54C9BCF84B8AF6BBB081",
+      "orig": "PREVIOUS STAGE",
+      "trans": "上一阶段"
+    },
+    {
+      "key": "C9C5FB38408D51F6A9079C8BC2E53629",
+      "orig": "SPECIAL ACTION",
+      "trans": "特殊动作"
+    },
+    {
+      "key": "12CB2F2D46584014F4A5DAA378CED53E",
+      "orig": "ATTACK",
+      "trans": "攻击"
+    },
+    {
+      "key": "2870A22D4C4537AB45FF2E9D64514476",
+      "orig": "AIM",
+      "trans": "瞄准"
+    },
+    {
+      "key": "BF9B84F9463406A3D886A5A343E490E9",
+      "orig": "RELOAD",
+      "trans": "装弹"
+    },
+    {
+      "key": "F1772DF44DACBC4217C67B9D3A56404B",
+      "orig": "MOVE LEFT",
+      "trans": "向左移动"
+    },
+    {
+      "key": "BE6310ED42AFD4F2B0A647AE873813A1",
+      "orig": "MELEE",
+      "trans": "近战"
+    },
+    {
+      "key": "ACD1997F4B0A0F8809FDAE9D790C9EF7",
+      "orig": "TOGGLE PERSPECTIVE",
+      "trans": "切换视角"
+    },
+    {
+      "key": "EF246D81419709C7084D2299EC5D8832",
+      "orig": "ZOOM IN",
+      "trans": "放大"
+    },
+    {
+      "key": "88AB86474633E3337AF43385600B7025",
+      "orig": "ZOOM OUT",
+      "trans": "缩小"
+    },
+    {
+      "key": "789D6AD645CAAF3067B629BD7151D274",
+      "orig": "MOVE RIGHT",
+      "trans": "向右移动"
+    },
+    {
+      "key": "1A02E4EA4F6B01BD289B3DA29F054093",
+      "orig": "DROP WEAPON",
+      "trans": "丢弃武器"
+    },
+    {
+      "key": "807886C2405F63F80ACF3CB85A3F6605",
+      "orig": "ZOOM IN",
+      "trans": "放大"
+    },
+    {
+      "key": "1ED9527B4A1D54997D51E0BE9E376F68",
+      "orig": "ZOOM OUT",
+      "trans": "缩小"
+    },
+    {
+      "key": "17F0E8B841FD7BE24B777EBA623CCA21",
+      "orig": "PREVIOUS WEAPON",
+      "trans": "上一把武器"
+    },
+    {
+      "key": "B69EB4C6427EDC8A218CEB9B6625CCBD",
+      "orig": "NEXT WEAPON",
+      "trans": "下一把武器"
+    },
+    {
+      "key": "71CF48E940CEA8EDDD2FFCBF0FDD0A13",
+      "orig": "WEAPON SELECT",
+      "trans": "武器轮盘"
+    },
+    {
+      "key": "48DAFAF84FADBFCB2D85C1BABCF1A59A",
+      "orig": "LOOK UP",
+      "trans": "视角上移"
+    },
+    {
+      "key": "1EBF9F7441F1E7B7EBC4EE8A58B27675",
+      "orig": "JUMP",
+      "trans": "跳跃"
+    },
+    {
+      "key": "9DCEFD404B60C6B8451066B1467CFCE3",
+      "orig": "NEXT STAGE",
+      "trans": "下一阶段"
+    },
+    {
+      "key": "4B6EFBB2459A3BE4AB3FBE8E9DA6C5EB",
+      "orig": "LOOK DOWN",
+      "trans": "视角下移"
+    },
+    {
+      "key": "E3C790D84AB4752F18F6EC94D671B2C0",
+      "orig": "LOOK LEFT",
+      "trans": "视角左移"
+    },
+    {
+      "key": "1AE2D2F84876C486017049B592DB5192",
+      "orig": "LOOK RIGHT",
+      "trans": "视角右移"
+    },
+    {
+      "key": "C2E18E3E4947BEEE80F92D9FFE7B9129",
+      "orig": "CONTROLLER",
+      "trans": "手柄"
+    },
+    {
+      "key": "BB03B2F6413555948AED24A42637205F",
+      "orig": "BUTTON ICONS",
+      "trans": "按键图标"
+    },
+    {
+      "key": "D2EE82B048CAB557444258A78B5E8701",
+      "orig": "LOOK SENSITIVITY",
+      "trans": "视角灵敏度"
+    },
+    {
+      "key": "F1EC4C7740FF03A5D16B448111C44760",
+      "orig": "Sensitivity to apply to the input when looking with controller",
+      "trans": "使用手柄控制视角时的输入灵敏度"
+    },
+    {
+      "key": "2B2CFA4F4ECBDF2E7503EB8783D3F177",
+      "orig": "MOVEMENT",
+      "trans": "移动"
+    },
+    {
+      "key": "4BFAC93C4A2C29351A0E37976D23A36F",
+      "orig": "BASIC",
+      "trans": "基础"
+    },
+    {
+      "key": "A8A650A540E97F8C7F1CF68F04D76049",
+      "orig": "WEAPONS",
+      "trans": "武器"
+    },
+    {
+      "key": "4E4623894BF5261CC5C69092D423CC51",
+      "orig": "INTERACTIONS",
+      "trans": "互动"
+    },
+    {
+      "key": "2E270F91401F0A6A61C6A38385F39E7C",
+      "orig": "OPTIONS",
+      "trans": "选项"
+    },
+    {
+      "key": null,
+      "orig": "Choose which button icon style to display for controller prompts.",
+      "trans": "选择手柄提示所显示的按键图标样式。"
+    }
+  ],
+  "Blueprints/UI/Menu/Settings/Pages/WBP_GamePage": [
+    {
+      "key": "FE4F70B440007F0E15462DAEF1240645",
+      "orig": "NO GORE",
+      "trans": "无血腥"
+    },
+    {
+      "key": "66E3BBFE42562C02F80D16A2875BDAE8",
+      "orig": "BLOOD",
+      "trans": "仅血液"
+    },
+    {
+      "key": "82CD5220426F60AF9E106EAC52B1A2A3",
+      "orig": "WOUNDS",
+      "trans": "伤口"
+    },
+    {
+      "key": "919F8BE144AC68E0255DE5B2675C1F1B",
+      "orig": "FULL",
+      "trans": "完整"
+    },
+    {
+      "key": "7409AE744A44CF0283044CA99F3FD633",
+      "orig": "GAME",
+      "trans": "游戏"
+    },
+    {
+      "key": "8B07DFF642E11822FF40A29E4A803E4E",
+      "orig": "TOGGLE CROUCH",
+      "trans": "切换蹲伏"
+    },
+    {
+      "key": "EFF55C68416DE89E43E47E8F0466561D",
+      "orig": "TOGGLE AIM",
+      "trans": "切换瞄准"
+    },
+    {
+      "key": "1C00BDBB4C61909A2049D0BE4A4C701D",
+      "orig": "HITMARKERS",
+      "trans": "命中提示"
+    },
+    {
+      "key": "7103E45A464E843BA11872A8E849921D",
+      "orig": "CUTSCENE COSMETICS",
+      "trans": "过场外观"
+    },
+    {
+      "key": "0F42E98148D73AC30D8DCF9993F07C78",
+      "orig": "INVERT AIM",
+      "trans": "反转瞄准Y轴"
+    },
+    {
+      "key": "3065601B4B59A2C66ABCA4A9FC21C10C",
+      "orig": "CORPSE LINGER",
+      "trans": "尸体保留时间"
+    },
+    {
+      "key": "5041148E4147A326D768BDA6DD879687",
+      "orig": "ALTERNATIVE HEART",
+      "trans": "写实心脏"
+    },
+    {
+      "key": "ED2A600E464239825AD63A8A482B3594",
+      "orig": "SHOW BLOOD",
+      "trans": "显示血液"
+    },
+    {
+      "key": "CE9C612F4F6B2B06CD35BAA25247E924",
+      "orig": "GORE LEVEL",
+      "trans": "血腥程度"
+    },
+    {
+      "key": "5E0F3C8C41448F8709058F9DD1E1F0E7",
+      "orig": "SEX LIGHT",
+      "trans": "性爱打光"
+    },
+    {
+      "key": "7D0B64334F8AEE6F3126CD9CCD1F8F8A",
+      "orig": "CAMERA SWAY",
+      "trans": "镜头晃动"
+    },
+    {
+      "key": "0D67A642458A513B86ECFB8BD99328EB",
+      "orig": "SEX BUTTON UI",
+      "trans": "性爱按键提示"
+    },
+    {
+      "key": "E0E0591A42943F5129CAA28D106B9042",
+      "orig": "TUTORIALS",
+      "trans": "教程弹窗"
+    },
+    {
+      "key": "B70F9BBC4C8B2F87875E429A0F3C2D49",
+      "orig": "GAMEPLAY",
+      "trans": "玩法"
+    },
+    {
+      "key": "0590ED634A1382241301368CA751225F",
+      "orig": "CONTENT",
+      "trans": "内容"
+    },
+    {
+      "key": null,
+      "orig": "Toggles between holding down to crouch instead of tapping.",
+      "trans": "切换为按住蹲伏或轻按切换蹲伏。"
+    },
+    {
+      "key": null,
+      "orig": "Toggles between holding down to aim instead of tapping.",
+      "trans": "切换为按住瞄准或轻按切换瞄准。"
+    },
+    {
+      "key": null,
+      "orig": "Enables hitmarkers that show when dealing damage to enemies and objects.",
+      "trans": "启用对敌人和物体造成伤害时的命中准星提示。"
+    },
+    {
+      "key": null,
+      "orig": "Show cosmetic customization during cutscenes or use vanilla appearances.",
+      "trans": "在过场动画中显示自定义外观，或使用默认外观。"
+    },
+    {
+      "key": null,
+      "orig": "Inverts Y-Axis camera controls.",
+      "trans": "反转镜头上下（Y轴）控制。"
+    },
+    {
+      "key": null,
+      "orig": "The amount of time it takes before corpses despawn. Can affect both performance and gameplay.",
+      "trans": "尸体消失前的保留时间。可能会同时影响性能与游戏体验。"
+    },
+    {
+      "key": null,
+      "orig": "Displays a more anatomically correct beating heart. Not for the squeamish.",
+      "trans": "显示更符合解剖学构造的跳动心脏。胆小者慎开。"
+    },
+    {
+      "key": null,
+      "orig": "Show blood when shooting enemies.",
+      "trans": "射击敌人时显示血液效果。"
+    },
+    {
+      "key": null,
+      "orig": "How much blood and gore should occur during gameplay (doesn't affect corpses or enemy designs).",
+      "trans": "游玩过程中出现的血液与血腥效果程度（不影响尸体或敌人模型设计）。"
+    },
+    {
+      "key": null,
+      "orig": "Adds spotlights to sex scenes.",
+      "trans": "为性爱场景添加聚光灯照明。"
+    },
+    {
+      "key": null,
+      "orig": "Show the keybinds for sex scenes.",
+      "trans": "显示性爱场景的操作按键提示。"
+    },
+    {
+      "key": null,
+      "orig": "Enables tutorial modals. Button prompts still display.",
+      "trans": "启用教程弹窗。按键提示仍会正常显示。"
+    }
+  ],
+  "Blueprints/UI/Menu/Settings/Pages/WBP_KeyboardMousePage": [
+    {
+      "key": "784AD2F0498B4849906F41A9FCC9DFAA",
+      "orig": "NEXT STAGE",
+      "trans": "下一阶段"
+    },
+    {
+      "key": "F82383034723A6E317B65B86526416B1",
+      "orig": "MID-GAME MENU",
+      "trans": "暂停菜单"
+    },
+    {
+      "key": "301EBCFA475011958F7BE7877A206DB4",
+      "orig": "INTERACT",
+      "trans": "互动"
+    },
+    {
+      "key": "744987164B325256124539B5E22CD504",
+      "orig": "CROUCH",
+      "trans": "蹲伏"
+    },
+    {
+      "key": "9432B04245C97C5F312EF8BDA138397B",
+      "orig": "DASH",
+      "trans": "冲刺"
+    },
+    {
+      "key": "89C14B52429F2F265BD461AD03AE6DE7",
+      "orig": "ATTACK",
+      "trans": "攻击"
+    },
+    {
+      "key": "88ACFE6644A346CB91542EAA0FF43C82",
+      "orig": "AIM",
+      "trans": "瞄准"
+    },
+    {
+      "key": "830F5505491EFC0DD245A4AB2239F867",
+      "orig": "RELOAD",
+      "trans": "装弹"
+    },
+    {
+      "key": "A075AC46430E254B0996F0B1A457DCF9",
+      "orig": "SPECIAL ARTIFACT",
+      "trans": "特殊神器"
+    },
+    {
+      "key": "98D1A9ED47CC1F83A3F5369F69AC6307",
+      "orig": "MELEE",
+      "trans": "近战"
+    },
+    {
+      "key": "52D3967741001C021914A6935E4E1AF2",
+      "orig": "MOVE FORWARD",
+      "trans": "向前移动"
+    },
+    {
+      "key": "A1910C3B429705E2A8EA389FD7FAC3E6",
+      "orig": "MOVE BACKWARD",
+      "trans": "向后移动"
+    },
+    {
+      "key": "3346E6BB41F5BB9EE91C0296183ABE19",
+      "orig": "MOVE LEFT",
+      "trans": "向左移动"
+    },
+    {
+      "key": "5BE382DA449C3F79816FDD92105D0CFC",
+      "orig": "MOVE RIGHT",
+      "trans": "向右移动"
+    },
+    {
+      "key": "48DAFAF84FADBFCB2D85C1BABCF1A59A",
+      "orig": "LOOK UP",
+      "trans": "视角上移"
+    },
+    {
+      "key": "4B6EFBB2459A3BE4AB3FBE8E9DA6C5EB",
+      "orig": "LOOK DOWN",
+      "trans": "视角下移"
+    },
+    {
+      "key": "E3C790D84AB4752F18F6EC94D671B2C0",
+      "orig": "LOOK LEFT",
+      "trans": "视角左移"
+    },
+    {
+      "key": "1AE2D2F84876C486017049B592DB5192",
+      "orig": "LOOK RIGHT",
+      "trans": "视角右移"
+    },
+    {
+      "key": "BC9BCEA74CDEAF5A374DD781AA4608BF",
+      "orig": "PREVIOUS STAGE",
+      "trans": "上一阶段"
+    },
+    {
+      "key": "0D4F708F44940C8F0A5C5B9C7690F58A",
+      "orig": "DROP WEAPON",
+      "trans": "丢弃武器"
+    },
+    {
+      "key": "477F423D45CA5E1B99828089755500E2",
+      "orig": "ZOOM IN",
+      "trans": "放大"
+    },
+    {
+      "key": "7EF7F27E4B72B7962B6AAC96CDD9A7CB",
+      "orig": "ZOOM OUT",
+      "trans": "缩小"
+    },
+    {
+      "key": "EAA0D801477A64F6758993B3F316079B",
+      "orig": "PREVIOUS WEAPON",
+      "trans": "上一把武器"
+    },
+    {
+      "key": "50A1D2FE46CD1D427D4462AB04B52ABE",
+      "orig": "NEXT WEAPON",
+      "trans": "下一把武器"
+    },
+    {
+      "key": "5C3293724D853E3FD1C0729984583B3D",
+      "orig": "WEAPON SELECT",
+      "trans": "武器轮盘"
+    },
+    {
+      "key": "1AA9194C455B53029CAA51A9A7CD0959",
+      "orig": "SPECIAL ACTION",
+      "trans": "特殊动作"
+    },
+    {
+      "key": "548C00254EEC24CFAE8751B30FD8EAFA",
+      "orig": "TOGGLE PERSPECTIVE",
+      "trans": "切换视角"
+    },
+    {
+      "key": "1B1872A64B0A7A939BA36DA3C6F01E8E",
+      "orig": "JUMP",
+      "trans": "跳跃"
+    },
+    {
+      "key": "4EE4396349621E149A27359C95DB2AF6",
+      "orig": "ZOOM IN",
+      "trans": "放大"
+    },
+    {
+      "key": "4F021E184E6DEF67C62DDB84B3CEFE0D",
+      "orig": "ZOOM OUT",
+      "trans": "缩小"
+    },
+    {
+      "key": "9587A97B44A5ED5B07F47F91A5C4BCE6",
+      "orig": "KEYBOARD / MOUSE",
+      "trans": "键鼠"
+    },
+    {
+      "key": "8DC653524931A1F11415F0B08A788B39",
+      "orig": "MOUSE SMOOTHING",
+      "trans": "鼠标平滑"
+    },
+    {
+      "key": "09D047504C381E97A7332C8F0B4D91D3",
+      "orig": "LOOK SENSITIVITY",
+      "trans": "视角灵敏度"
+    },
+    {
+      "key": "63D0B2BF4C2413A3CDA2DC8A101E3468",
+      "orig": "Sensitivity to apply to the input when looking with mouse or keyboard",
+      "trans": "使用鼠标或键盘控制视角时的输入灵敏度"
+    },
+    {
+      "key": "BBBB93B54A0B0D4CF660BB9E8E8950BD",
+      "orig": "BASIC",
+      "trans": "基础"
+    },
+    {
+      "key": "6308C4D448AF004B0A53A88E581FFBE2",
+      "orig": "MOVEMENT",
+      "trans": "移动"
+    },
+    {
+      "key": "953F5C0347DD0684D8B741AA5635143A",
+      "orig": "WEAPONS",
+      "trans": "武器"
+    },
+    {
+      "key": "419F238E4B12C6083C4567B2E2503959",
+      "orig": "INTERACTIONS",
+      "trans": "互动"
+    },
+    {
+      "key": "8F5A6DC7489CD34E770AD89AD5569032",
+      "orig": "OPTIONS",
+      "trans": "选项"
+    },
+    {
+      "key": null,
+      "orig": "Smooths mouse movement for more fluid camera motion, at the expense of input responsiveness.",
+      "trans": "平滑鼠标移动以获得更流畅的镜头运动，但会略微降低输入响应速度。"
+    }
+  ],
+  "Blueprints/UI/Menu/Settings/Pages/WBP_VideoPage": [
+    {
+      "key": "113E82CE434A828EA49256BD4F5D49B3",
+      "orig": "WINDOWED",
+      "trans": "窗口化"
+    },
+    {
+      "key": "6E9A637B432C6C4AE1A9B4952EA26EAA",
+      "orig": "BORDERLESS",
+      "trans": "无边框窗口"
+    },
+    {
+      "key": "3CDAABE043570DF60D917BB0B75A183F",
+      "orig": "FULLSCREEN",
+      "trans": "全屏"
+    },
+    {
+      "key": "896CC36740638D65E118E0A0D23132AF",
+      "orig": "LOW",
+      "trans": "低"
+    },
+    {
+      "key": "6B46A53C47D89C53CA4FF2A325E9978F",
+      "orig": "MEDIUM",
+      "trans": "中"
+    },
+    {
+      "key": "DF74A32449023EA1861157A6399F7463",
+      "orig": "HIGH",
+      "trans": "高"
+    },
+    {
+      "key": "B83AA52F456188F9D04C8ABE4CF897B4",
+      "orig": "EPIC",
+      "trans": "极高"
+    },
+    {
+      "key": "896CC36740638D65E118E0A0D23132AF",
+      "orig": "LOW",
+      "trans": "低"
+    },
+    {
+      "key": "6B46A53C47D89C53CA4FF2A325E9978F",
+      "orig": "MEDIUM",
+      "trans": "中"
+    },
+    {
+      "key": "DF74A32449023EA1861157A6399F7463",
+      "orig": "HIGH",
+      "trans": "高"
+    },
+    {
+      "key": "B83AA52F456188F9D04C8ABE4CF897B4",
+      "orig": "EPIC",
+      "trans": "极高"
+    },
+    {
+      "key": "896CC36740638D65E118E0A0D23132AF",
+      "orig": "LOW",
+      "trans": "低"
+    },
+    {
+      "key": "6B46A53C47D89C53CA4FF2A325E9978F",
+      "orig": "MEDIUM",
+      "trans": "中"
+    },
+    {
+      "key": "DF74A32449023EA1861157A6399F7463",
+      "orig": "HIGH",
+      "trans": "高"
+    },
+    {
+      "key": "B83AA52F456188F9D04C8ABE4CF897B4",
+      "orig": "EPIC",
+      "trans": "极高"
+    },
+    {
+      "key": "896CC36740638D65E118E0A0D23132AF",
+      "orig": "LOW",
+      "trans": "低"
+    },
+    {
+      "key": "6B46A53C47D89C53CA4FF2A325E9978F",
+      "orig": "MEDIUM",
+      "trans": "中"
+    },
+    {
+      "key": "DF74A32449023EA1861157A6399F7463",
+      "orig": "HIGH",
+      "trans": "高"
+    },
+    {
+      "key": "B83AA52F456188F9D04C8ABE4CF897B4",
+      "orig": "EPIC",
+      "trans": "极高"
+    },
+    {
+      "key": "896CC36740638D65E118E0A0D23132AF",
+      "orig": "LOW",
+      "trans": "低"
+    },
+    {
+      "key": "6B46A53C47D89C53CA4FF2A325E9978F",
+      "orig": "MEDIUM",
+      "trans": "中"
+    },
+    {
+      "key": "DF74A32449023EA1861157A6399F7463",
+      "orig": "HIGH",
+      "trans": "高"
+    },
+    {
+      "key": "B83AA52F456188F9D04C8ABE4CF897B4",
+      "orig": "EPIC",
+      "trans": "极高"
+    },
+    {
+      "key": "896CC36740638D65E118E0A0D23132AF",
+      "orig": "LOW",
+      "trans": "低"
+    },
+    {
+      "key": "6B46A53C47D89C53CA4FF2A325E9978F",
+      "orig": "MEDIUM",
+      "trans": "中"
+    },
+    {
+      "key": "DF74A32449023EA1861157A6399F7463",
+      "orig": "HIGH",
+      "trans": "高"
+    },
+    {
+      "key": "B83AA52F456188F9D04C8ABE4CF897B4",
+      "orig": "EPIC",
+      "trans": "极高"
+    },
+    {
+      "key": "896CC36740638D65E118E0A0D23132AF",
+      "orig": "LOW",
+      "trans": "低"
+    },
+    {
+      "key": "6B46A53C47D89C53CA4FF2A325E9978F",
+      "orig": "MEDIUM",
+      "trans": "中"
+    },
+    {
+      "key": "DF74A32449023EA1861157A6399F7463",
+      "orig": "HIGH",
+      "trans": "高"
+    },
+    {
+      "key": "B83AA52F456188F9D04C8ABE4CF897B4",
+      "orig": "EPIC",
+      "trans": "极高"
+    },
+    {
+      "key": "896CC36740638D65E118E0A0D23132AF",
+      "orig": "LOW",
+      "trans": "低"
+    },
+    {
+      "key": "6B46A53C47D89C53CA4FF2A325E9978F",
+      "orig": "MEDIUM",
+      "trans": "中"
+    },
+    {
+      "key": "DF74A32449023EA1861157A6399F7463",
+      "orig": "HIGH",
+      "trans": "高"
+    },
+    {
+      "key": "B83AA52F456188F9D04C8ABE4CF897B4",
+      "orig": "EPIC",
+      "trans": "极高"
+    },
+    {
+      "key": "896CC36740638D65E118E0A0D23132AF",
+      "orig": "LOW",
+      "trans": "低"
+    },
+    {
+      "key": "6B46A53C47D89C53CA4FF2A325E9978F",
+      "orig": "MEDIUM",
+      "trans": "中"
+    },
+    {
+      "key": "DF74A32449023EA1861157A6399F7463",
+      "orig": "HIGH",
+      "trans": "高"
+    },
+    {
+      "key": "B83AA52F456188F9D04C8ABE4CF897B4",
+      "orig": "EPIC",
+      "trans": "极高"
+    },
+    {
+      "key": "896CC36740638D65E118E0A0D23132AF",
+      "orig": "LOW",
+      "trans": "低"
+    },
+    {
+      "key": "6B46A53C47D89C53CA4FF2A325E9978F",
+      "orig": "MEDIUM",
+      "trans": "中"
+    },
+    {
+      "key": "DF74A32449023EA1861157A6399F7463",
+      "orig": "HIGH",
+      "trans": "高"
+    },
+    {
+      "key": "B83AA52F456188F9D04C8ABE4CF897B4",
+      "orig": "EPIC",
+      "trans": "极高"
+    },
+    {
+      "key": "750E92304989B5F6250589A87577ECBB",
+      "orig": "NONE",
+      "trans": "无"
+    },
+    {
+      "key": "288BB0F24296316493D2B69C9481CBA1",
+      "orig": "AUTO",
+      "trans": "自动"
+    },
+    {
+      "key": "95DCEB694EB51A63B02BE9A7D66EF179",
+      "orig": "MANUAL",
+      "trans": "手动"
+    },
+    {
+      "key": "896CC36740638D65E118E0A0D23132AF",
+      "orig": "LOW",
+      "trans": "低"
+    },
+    {
+      "key": "6B46A53C47D89C53CA4FF2A325E9978F",
+      "orig": "MEDIUM",
+      "trans": "中"
+    },
+    {
+      "key": "DF74A32449023EA1861157A6399F7463",
+      "orig": "HIGH",
+      "trans": "高"
+    },
+    {
+      "key": "B83AA52F456188F9D04C8ABE4CF897B4",
+      "orig": "EPIC",
+      "trans": "极高"
+    },
+    {
+      "key": "288BB0F24296316493D2B69C9481CBA1",
+      "orig": "AUTO",
+      "trans": "自动"
+    },
+    {
+      "key": "896CC36740638D65E118E0A0D23132AF",
+      "orig": "LOW",
+      "trans": "低"
+    },
+    {
+      "key": "6B46A53C47D89C53CA4FF2A325E9978F",
+      "orig": "MEDIUM",
+      "trans": "中"
+    },
+    {
+      "key": "DF74A32449023EA1861157A6399F7463",
+      "orig": "HIGH",
+      "trans": "高"
+    },
+    {
+      "key": "B83AA52F456188F9D04C8ABE4CF897B4",
+      "orig": "EPIC",
+      "trans": "极高"
+    },
+    {
+      "key": "157A73114CEA07BBCEFBD7A8BE068A81",
+      "orig": "OFF",
+      "trans": "关"
+    },
+    {
+      "key": "896CC36740638D65E118E0A0D23132AF",
+      "orig": "LOW",
+      "trans": "低"
+    },
+    {
+      "key": "6B46A53C47D89C53CA4FF2A325E9978F",
+      "orig": "MEDIUM",
+      "trans": "中"
+    },
+    {
+      "key": "DF74A32449023EA1861157A6399F7463",
+      "orig": "HIGH",
+      "trans": "高"
+    },
+    {
+      "key": "05493BFE491665E0B892C28667D160B3",
+      "orig": "Insane",
+      "trans": "疯狂"
+    },
+    {
+      "key": "40BFEC7A411913F8E4C95593BA70C905",
+      "orig": "DISABLED",
+      "trans": "禁用"
+    },
+    {
+      "key": "90B33FD24BFDD942E73B57B1939EA1A5",
+      "orig": "ENABLED",
+      "trans": "启用"
+    },
+    {
+      "key": "26BF281343510F4A0E6216BE16E43445",
+      "orig": "OFF",
+      "trans": "关"
+    },
+    {
+      "key": "AF929FD547E416FF35A1CEAA969B3E92",
+      "orig": "VIDEO",
+      "trans": "视频"
+    },
+    {
+      "key": "6A3231D4492CF624D845AD91BD311ED7",
+      "orig": "POST-PROCESSING",
+      "trans": "后期处理"
+    },
+    {
+      "key": "EEB8EC5F4AF46E8D5035BFA2967E1354",
+      "orig": "RESOLUTION",
+      "trans": "分辨率"
+    },
+    {
+      "key": "61E7A4884D0D2D6745861E96FFBC4663",
+      "orig": "ANTI-ALIASING",
+      "trans": "抗锯齿"
+    },
+    {
+      "key": "E252D1D3428D4B1A0912B2BE1F8086A6",
+      "orig": "FIELD OF VIEW",
+      "trans": "视野 (FOV)"
+    },
+    {
+      "key": "3C70B86148633EC8101598B60D75BAED",
+      "orig": "OVERALL QUALITY",
+      "trans": "整体画质"
+    },
+    {
+      "key": "240DC05F4304F5A6EE1C06921DD8C67F",
+      "orig": "GLOBAL ILLUMINATION",
+      "trans": "全局光照"
+    },
+    {
+      "key": "4C3FC356460033267D26199AA65110BC",
+      "orig": "REFLECTIONS",
+      "trans": "反射"
+    },
+    {
+      "key": "D8BA272549EB8A59E9171BAADC8B6300",
+      "orig": "SHADING",
+      "trans": "着色"
+    },
+    {
+      "key": "B306A8714AD22D08384C5CAC3DDC96FE",
+      "orig": "WINDOW MODE",
+      "trans": "窗口模式"
+    },
+    {
+      "key": "933E752F4A7D07E4D45D0DBAA0F9BF4C",
+      "orig": "VIRTUAL SHADOW MAPS",
+      "trans": "虚拟阴影贴图"
+    },
+    {
+      "key": "362749F2422E2262FFD0228521EA4366",
+      "orig": "LUMEN REFLECTIONS",
+      "trans": "Lumen 反射"
+    },
+    {
+      "key": "F838C6C147910553F88368AFA0F86C08",
+      "orig": "LUMEN GLOBAL ILLUMINATION",
+      "trans": "Lumen 全局光照"
+    },
+    {
+      "key": "2609195C453B5E818E54E18F9A973CEB",
+      "orig": "FOLIAGE",
+      "trans": "植被"
+    },
+    {
+      "key": "2A88EFCA4E0413E892187FA821CA5F82",
+      "orig": "ANTI-ALIASING METHOD",
+      "trans": "抗锯齿模式"
+    },
+    {
+      "key": "7FEFAC5A4EFF6BD8737544BFF426E1C8",
+      "orig": "CONTRAST",
+      "trans": "对比度"
+    },
+    {
+      "key": "4F214BD4461E86F753CB5793A0CBF259",
+      "orig": "BRIGHTNESS",
+      "trans": "亮度"
+    },
+    {
+      "key": "3C70B86148633EC8101598B60D75BAED",
+      "orig": "OVERALL QUALITY",
+      "trans": "整体画质"
+    },
+    {
+      "key": "8EFE598740C8334DEA2F84859730CC2E",
+      "orig": "VERTICAL SYNC",
+      "trans": "垂直同步"
+    },
+    {
+      "key": "70EB5C824720CB0D6CEAB88129B2E64D",
+      "orig": "GAMMA",
+      "trans": "伽马值"
+    },
+    {
+      "key": "4D42EA69484A3818E1AC9B8DD50086AC",
+      "orig": "RENDER SCALE",
+      "trans": "渲染比例"
+    },
+    {
+      "key": "2D283D8A42C1FD69E46722A46C6C6D56",
+      "orig": "TEXTURE FILTERING",
+      "trans": "纹理过滤"
+    },
+    {
+      "key": "073E615F4996A9C2D58D42B07A56DBE0",
+      "orig": "TEXTURE MIP BIAS",
+      "trans": "纹理 Mip 偏移"
+    },
+    {
+      "key": "88DE0B9740358582A869A290581B8BAD",
+      "orig": "HAIR DITHERING",
+      "trans": "毛发抖动平滑"
+    },
+    {
+      "key": "E13D2D09481EE625DD9241BEF80BD37B",
+      "orig": "FILM GRAIN",
+      "trans": "胶片颗粒"
+    },
+    {
+      "key": "41C0E8B446E2BE580B2EA8A6A19B658F",
+      "orig": "VIEW DISTANCE",
+      "trans": "视距"
+    },
+    {
+      "key": "6854C4654669EA414693C5967D92C1A7",
+      "orig": "SHADOWS",
+      "trans": "阴影"
+    },
+    {
+      "key": "9336275A4149EB6F8FA705B7EB9E3159",
+      "orig": "TEXTURES",
+      "trans": "纹理"
+    },
+    {
+      "key": "2A242B2B42391F673F06A19B32580F3F",
+      "orig": "EFFECTS",
+      "trans": "特效"
+    },
+    {
+      "key": "F4C8AC5D4B458C7DBDF82DA1451A4BA1",
+      "orig": "MOTION BLUR",
+      "trans": "动态模糊"
+    },
+    {
+      "key": "F0B2D9014935BEAFE9121F90F42F97E0",
+      "orig": "BLOOM",
+      "trans": "泛光"
+    },
+    {
+      "key": "2652FEBF4E66A82870681DB4CF28AD23",
+      "orig": "MAX FRAMERATE",
+      "trans": "最大帧率"
+    },
+    {
+      "key": "42BD65A746977645557F75A0D0F20BD5",
+      "orig": "DISPLAY",
+      "trans": "显示"
+    },
+    {
+      "key": "D05AD6BC48BC9D12998CF4AE352588E6",
+      "orig": "RENDERING",
+      "trans": "渲染"
+    },
+    {
+      "key": "E58A461A481373185B12BDBBCF7A71B0",
+      "orig": "GRAPHICS",
+      "trans": "画质"
+    },
+    {
+      "key": null,
+      "orig": "Quality of post-processing effects like bloom and depth of field.",
+      "trans": "泛光、景深等后期处理效果的质量。"
+    },
+    {
+      "key": null,
+      "orig": "Set the display resolution. Higher resolutions provide sharper image quality but require more GPU power.",
+      "trans": "设置显示分辨率。更高的分辨率画面更锐利，但需要更强的显卡性能。"
+    },
+    {
+      "key": null,
+      "orig": "Quality level used to smooth jagged edges on geometry.",
+      "trans": "用于平滑几何体锯齿边缘的抗锯齿质量等级。"
+    },
+    {
+      "key": null,
+      "orig": "Adjust horizontal field of view.",
+      "trans": "调整水平视野角度。"
+    },
+    {
+      "key": null,
+      "orig": "Preset that adjusts all graphics settings at once.",
+      "trans": "一键调整所有画质设置的预设方案。"
+    },
+    {
+      "key": null,
+      "orig": "Quality of indirect lighting. Higher settings improve light bounce and color bleed.",
+      "trans": "间接光照质量。更高的设置可改善光线反弹与色彩溢色效果。"
+    },
+    {
+      "key": null,
+      "orig": "Quality of screen-space reflections.",
+      "trans": "屏幕空间反射的质量。"
+    },
+    {
+      "key": null,
+      "orig": "Quality of surface shading calculations. Higher settings improve material detail.",
+      "trans": "表面着色计算质量。更高的设置可提升材质细节。"
+    },
+    {
+      "key": null,
+      "orig": "Controls how the game is displayed on your monitor. Fullscreen offers the best performance, while windowed modes allow easier multitasking.",
+      "trans": "控制游戏在显示器上的显示方式。全屏模式性能最佳，窗口模式则方便多任务切换。"
+    },
+    {
+      "key": null,
+      "orig": "Utilize Virtual Shadow Maps for the game's shadows NOTE: This is currently experimental and can tank performance. If you have performance issues, turn this off.",
+      "trans": "使用虚拟阴影贴图渲染游戏阴影。注意：该功能目前仍处于实验阶段，可能会大幅拖累性能；如遇卡顿请将其关闭。"
+    },
+    {
+      "key": null,
+      "orig": "Synchronize frame rate with monitor refresh rate to prevent screen tearing.",
+      "trans": "将帧率与显示器刷新率同步，以防止画面撕裂。"
+    },
+    {
+      "key": null,
+      "orig": "Synchronize frame rate with monitor refresh rate to prevent screen tearing.",
+      "trans": "将帧率与显示器刷新率同步，以防止画面撕裂。"
+    },
+    {
+      "key": null,
+      "orig": "Quality of foliage rendering and density.",
+      "trans": "植被渲染质量与密度。"
+    },
+    {
+      "key": null,
+      "orig": "Anti-aliasing method to use.",
+      "trans": "要使用的抗锯齿技术。"
+    },
+    {
+      "key": null,
+      "orig": "Adjust the contrast of the display. Higher values make the image darker.",
+      "trans": "调整画面对比度。数值越高，暗部越深沉。"
+    },
+    {
+      "key": null,
+      "orig": "Adjust the brightness of the display. Higher values make the image brighter.",
+      "trans": "调整画面亮度。数值越高，画面越明亮。"
+    },
+    {
+      "key": null,
+      "orig": "Preset that adjusts all graphics settings at once.",
+      "trans": "一键调整所有画质设置的预设方案。"
+    },
+    {
+      "key": null,
+      "orig": "Synchronize frame rate with monitor refresh rate to prevent screen tearing.",
+      "trans": "将帧率与显示器刷新率同步，以防止画面撕裂。"
+    },
+    {
+      "key": null,
+      "orig": "Adjust the gamma of the display. Higher values make the image brighter.",
+      "trans": "调整画面伽马值。数值越高，画面整体越亮。"
+    },
+    {
+      "key": null,
+      "orig": "Render the scene at a percentage of the display resolution. Lower values improve performance.",
+      "trans": "按显示分辨率的百分比渲染场景。降低该值可提升性能。"
+    },
+    {
+      "key": null,
+      "orig": "Switch between unfiltered pixelated textures and smooth filtered textures.",
+      "trans": "在未过滤的像素化纹理与平滑过滤纹理之间切换。"
+    },
+    {
+      "key": null,
+      "orig": "Resolution of textures. Higher settings use more VRAM but look sharper.",
+      "trans": "纹理分辨率。更高的设置会占用更多显存，但画面更清晰。"
+    },
+    {
+      "key": null,
+      "orig": "Applies dithering to hair so that it smooths out. NOTE: Best used with TSR or TAA Anti-Aliasing Methods.",
+      "trans": "对毛发应用抖动平滑处理。注意：搭配 TSR 或 TAA 抗锯齿效果最佳。"
+    },
+    {
+      "key": null,
+      "orig": "Distance at which objects render at full detail.",
+      "trans": "物体以完整细节渲染的距离。"
+    },
+    {
+      "key": null,
+      "orig": "Shadow quality and resolution. Higher settings improve shadow detail.",
+      "trans": "阴影质量与分辨率。更高的设置可提升阴影细节。"
+    },
+    {
+      "key": null,
+      "orig": "Resolution of textures. Higher settings use more VRAM but look sharper.",
+      "trans": "纹理分辨率。更高的设置会占用更多显存，但画面更清晰。"
+    },
+    {
+      "key": null,
+      "orig": "Quality of visual effects like particles and decals.",
+      "trans": "粒子与贴花等视觉特效的质量。"
+    },
+    {
+      "key": null,
+      "orig": "Intensity of the bloom effect. Creates a glow around bright areas.",
+      "trans": "泛光效果的强度，在明亮区域周围产生光晕。"
+    },
+    {
+      "key": null,
+      "orig": "Limit the maximum frame rate. Lower values reduce GPU usage.",
+      "trans": "限制最大帧率。较低的数值可降低显卡占用。"
+    }
+  ],
+  "Blueprints/UI/Menu/Settings/Settings/Input/WBP_DemoInputMappingSelector": [
+    {
+      "key": "B33592FB42A51766E53CF5ADB7661405",
+      "orig": "PRESS",
+      "trans": "请按键"
+    }
+  ],
+  "Blueprints/UI/Menu/Settings/Settings/Input/WBP_MappingIssueDialog": [
+    {
+      "key": "EA5755DC4428D5FF613994AF7FAB7303",
+      "orig": "<input key=\"{key}\"/> is already bound to:",
+      "trans": "<input key=\"{key}\"/> 已绑定至："
+    },
+    {
+      "key": "D302E31742AC4B741775C18CA325748D",
+      "orig": "MAPPING CONFLICT",
+      "trans": "按键冲突"
+    },
+    {
+      "key": "D7F8F1A34B85BF2468FE4AB3C8AA09DA",
+      "orig": "CANCEL",
+      "trans": "取消"
+    },
+    {
+      "key": "03966C734672DA927D59A2B020D008AA",
+      "orig": "KEEP ALL",
+      "trans": "全部保留"
+    },
+    {
+      "key": "8E57DDA84A23F90860216696CA7E5651",
+      "orig": "REPLACE",
+      "trans": "替换"
+    }
+  ],
+  "Blueprints/UI/Shops/BPW_PurchaseSellButton": [
+    {
+      "key": "24A39CD6452F9E7061B98EAC884E4C56",
+      "orig": "Purchase",
+      "trans": "购买"
+    }
+  ],
+  "Blueprints/UI/Shops/BPW_ShopMain": [
+    {
+      "key": "AD9F5877431E0FF8EA663B87F101936F",
+      "orig": "Shop",
+      "trans": "商店"
+    },
+    {
+      "key": "EE6A23984D47D6E23405299336421332",
+      "orig": "Fragments",
+      "trans": "碎片"
+    },
+    {
+      "key": "EC623F4B4EF498281C213BBEF06C75B1",
+      "orig": "Reroll",
+      "trans": "刷新"
+    },
+    {
+      "key": "E065F6EC4C7A2A1893B556B91B6BA8B6",
+      "orig": "Items",
+      "trans": "物品"
+    },
+    {
+      "key": "9AC2AB854C8C5A045925B99138127CED",
+      "orig": "Fragments",
+      "trans": "碎片"
+    },
+    {
+      "key": "E1BC4158476072D3CE2A848821465ACC",
+      "orig": "Rerolls:",
+      "trans": "刷新次数："
+    },
+    {
+      "key": "6ADC61CB47935EC60D0DCAB4A418AF14",
+      "orig": "Rerolls: ",
+      "trans": "刷新次数："
+    },
+    {
+      "key": "638B46A04CF96C01055E50A6D91A60C6",
+      "orig": "Weapon Name",
+      "trans": "武器名称"
+    }
+  ],
+  "Blueprints/UI/Shops/BP_ShopActor": [
+    {
+      "key": "328DF4AA4A2A69D6425871AD406443FF",
+      "orig": "Shop",
+      "trans": "商店"
+    },
+    {
+      "key": "1EDD8E8C4A1E444DBDF9E78CA73251F0",
+      "orig": "Open",
+      "trans": "打开"
+    }
+  ],
+  "Blueprints/UI/TravelMenu/BPW_SelectableEntry": [
+    {
+      "key": "2DA2AAF247AEECA58B474785A0196C46",
+      "orig": "None",
+      "trans": "无"
+    }
+  ],
+  "Blueprints/UI/TravelMenu/BPW_SelectableEntryOption": [
+    {
+      "key": "2D060F71446C670B973C90A87FB5DC03",
+      "orig": "None",
+      "trans": "无"
+    }
+  ],
+  "Blueprints/UI/TravelMenu/BPW_SelectableEntryPicker": [
+    {
+      "key": "F2FBCD2340A7EF3291314A8D83532135",
+      "orig": "Inventory",
+      "trans": "物品栏"
+    }
+  ],
+  "Blueprints/UI/TravelMenu/BPW_TravelMenu": [
+    {
+      "key": "98EC561F42DC57AC913A37B99BFF606E",
+      "orig": "Travel",
+      "trans": "出发"
+    },
+    {
+      "key": "F6433D674BE3F24B880B9688E5C06948",
+      "orig": "Travel",
+      "trans": "出发"
+    },
+    {
+      "key": "BC5778484ED3F9FC74EA309FF8146E4E",
+      "orig": "Loadout",
+      "trans": "装备配置"
+    },
+    {
+      "key": "78A680D94877E3CF07B91EB42B0583B8",
+      "orig": "Cosmetics",
+      "trans": "外观"
+    },
+    {
+      "key": "B818D11742EBCCCE69EAD1B27CF7CC14",
+      "orig": "Statistics",
+      "trans": "数据统计"
+    },
+    {
+      "key": "5860B0CE468819AC3232C59CBCCEDFB5",
+      "orig": "RICHARD",
+      "trans": "理查德"
+    },
+    {
+      "key": "6153BD1B454F42F66C69C483D255AE0D",
+      "orig": "Nothing Selected.",
+      "trans": "未选择。"
+    },
+    {
+      "key": "0901862942667472A7D004B18F8C51CB",
+      "orig": "None",
+      "trans": "无"
+    },
+    {
+      "key": "6153BD1B454F42F66C69C483D255AE0D",
+      "orig": "Nothing Selected.",
+      "trans": "未选择。"
+    },
+    {
+      "key": "0901862942667472A7D004B18F8C51CB",
+      "orig": "None",
+      "trans": "无"
+    },
+    {
+      "key": "22B81EC44B40998770D1A5BF3A00CC21",
+      "orig": "Value",
+      "trans": "数值"
+    },
+    {
+      "key": "3678E6314F3A71B8850BD1B5B5545ED5",
+      "orig": "Starting Weapon",
+      "trans": "初始武器"
+    },
+    {
+      "key": "F855806A45CFAD34269EFC96360B96B0",
+      "orig": "Loadout",
+      "trans": "装备配置"
+    },
+    {
+      "key": "B46648754474DE6608B1E9B502F39A8C",
+      "orig": "Artifacts",
+      "trans": "神器"
+    },
+    {
+      "key": "E1F38CE143B5179B76F1FBBC5B00DD50",
+      "orig": "Special Artifact",
+      "trans": "特殊神器"
+    },
+    {
+      "key": "08BD7FFF4A034E3011039DB91E9682C4",
+      "orig": "Cosmetics",
+      "trans": "外观"
+    },
+    {
+      "key": "0489B16B4141B9936E56A389B7ACBFB8",
+      "orig": "Character Skins",
+      "trans": "角色皮肤"
+    },
+    {
+      "key": "002BC5DA49F151E08B9AB99A7B62E4A4",
+      "orig": "Difficulty",
+      "trans": "难度"
+    },
+    {
+      "key": "DEEB3E424BB071AAC1231F8D04985670",
+      "orig": "Easy",
+      "trans": "简单"
+    },
+    {
+      "key": "E31D6DEB4090CB53DA5E74AB360D2853",
+      "orig": "Normal",
+      "trans": "普通"
+    },
+    {
+      "key": "DF4759844DC19A36BCCEAE859625BE01",
+      "orig": "Hard",
+      "trans": "困难"
+    },
+    {
+      "key": "DEEB3E424BB071AAC1231F8D04985670",
+      "orig": "Easy",
+      "trans": "简单"
+    },
+    {
+      "key": "E31D6DEB4090CB53DA5E74AB360D2853",
+      "orig": "Normal",
+      "trans": "普通"
+    },
+    {
+      "key": "7289974E4E13CEB771AC1EAA626617C9",
+      "orig": "DIFFICULTY",
+      "trans": "难度"
+    },
+    {
+      "key": null,
+      "orig": "How much Richard speaks during gameplay.",
+      "trans": "理查德在游玩过程中说话的频率。"
+    }
+  ],
+  "Blueprints/UI/TravelMenu/enum_TravelMenuTabs": [
+    {
+      "key": "BE5E6B894E1AFD5F8E903F92141F8640",
+      "orig": "Travel",
+      "trans": "出发"
+    },
+    {
+      "key": "6C08F4B94F65B9889AF3D9B49616FF22",
+      "orig": "Loadout",
+      "trans": "装备配置"
+    },
+    {
+      "key": "DC78963548F297832D3B43A2041FA56E",
+      "orig": "Cosmetics",
+      "trans": "外观"
+    },
+    {
+      "key": "6075AAF0482A943F40B69588939F8824",
+      "orig": "Statistics",
+      "trans": "数据统计"
+    }
+  ],
+  "Blueprints/UI/Tutorial/BPW_Tutorial": [
+    {
+      "key": "A5E3AA84471B6B013AD0ABB21687B4E0",
+      "orig": "Continue",
+      "trans": "继续"
+    },
+    {
+      "key": "E766FC7742038EE1F36DD9BEE73F8271",
+      "orig": "Title",
+      "trans": "称号"
+    }
+  ],
+  "Blueprints/Weapons/BP_BaseWeaponPickup": [
+    {
+      "key": "17F98F60489E7900D50DA4895B181C47",
+      "orig": "Pick up",
+      "trans": "拾取"
+    }
+  ],
+  "Blueprints/Weapons/PDA_WeaponDefinition": [
+    {
+      "key": "82EF342747F96A917C30B3BD11F80A7D",
+      "orig": "This is a gun.",
+      "trans": "这是一把枪。"
+    }
+  ],
+  "Data/Dialogue/DS_DeadBodyTutorial": [
+    {
+      "key": "B1A0827B4E1FC67705EEA18DD2368B61",
+      "orig": "Well, that can't be good.",
+      "trans": "嗯，这看着可不妙。"
+    }
+  ],
+  "Data/Dialogue/DS_Rupert": [
+    {
+      "key": "93F8EB8F491E0A8A727E10B68489B728",
+      "orig": "Ah, Richie. Ready for off?",
+      "trans": "啊，里奇。准备好出发了吗？"
+    },
+    {
+      "key": "0E61BF0743C1515E4E89C9A1C11632F9",
+      "orig": "Bye",
+      "trans": "再见"
+    },
+    {
+      "key": "8C650B654B41C242910552B4F0B857F7",
+      "orig": "Be seeing you.",
+      "trans": "回头见。"
+    },
+    {
+      "key": "724DEE0F47F6D31FEF3927B0E51F1782",
+      "orig": "Let's go.",
+      "trans": "走吧。"
+    }
+  ],
+  "Data/Enemies/DA_Boss_VampireQueen": [
+    {
+      "key": "BEC5B9DD4FA88ECD55E7F7A1FBB796BC",
+      "orig": "Vampire Queen",
+      "trans": "吸血鬼女王"
+    }
+  ],
+  "Data/Enemies/DA_Enemy_Executioner": [
+    {
+      "key": "699269204363F38B305CDFB5F07047A1",
+      "orig": "Executioner",
+      "trans": "处刑者"
+    }
+  ],
+  "Data/Enemies/DA_Enemy_Necromancer": [
+    {
+      "key": "DEC45762499C4D64FAB40E9B652F2B64",
+      "orig": "Necromancer",
+      "trans": "死灵法师"
+    }
+  ],
+  "Data/Enemies/DA_Enemy_Shambler": [
+    {
+      "key": "352714104C1ED152AD1954903877AE7D",
+      "orig": "Shambler",
+      "trans": "蹒跚者"
+    }
+  ],
+  "Data/Enemies/DA_Enemy_Warrior": [
+    {
+      "key": "6486465446429CC1BB5839AC852BBDD1",
+      "orig": "Warrior",
+      "trans": "战士"
+    }
+  ],
+  "Data/Interactions/DA_ArmPinBehind": [
+    {
+      "key": "22BE3E0D4003F6D72D6D80BCD0700040",
+      "orig": "Arm Pin From Behind",
+      "trans": "背后反剪双臂"
+    },
+    {
+      "key": "5F4EFF08422F065873CFFEA2942CF2C9",
+      "orig": "Grab her arm and pin it against her back",
+      "trans": "抓住她的手臂反剪到背后"
+    }
+  ],
+  "Data/Interactions/DA_Blowjob_Humanoid": [
+    {
+      "key": "13D2B0534049FB727F91BFAA178812B0",
+      "orig": "Blowjob",
+      "trans": "口交"
+    },
+    {
+      "key": "DD0CB0574E0F0AC1DBF7BCBFF9D96787",
+      "orig": "Grab her by the head and force her to her knees",
+      "trans": "按住她的脑袋迫使她跪下"
+    }
+  ],
+  "Data/Interactions/DA_Doggy_LargeHumanoid": [
+    {
+      "key": "E993E6824776B4E8EBEB34B10224D1F5",
+      "orig": "Doggy",
+      "trans": "后入式"
+    },
+    {
+      "key": "93F3BDF648A58F26F2B20385561FC741",
+      "orig": "Push her down and grab her legs",
+      "trans": "把她推倒并抓住她的双腿"
+    }
+  ],
+  "Data/Interactions/DA_Missionary_LargeHumanoid": [
+    {
+      "key": "097541AD4C45A34E8BDB70A40F71D0F8",
+      "orig": "Pile Driver",
+      "trans": "打桩机式"
+    },
+    {
+      "key": "1AAEDDDA43198274746D95BC70CE81AD",
+      "orig": "Push her down and grab her legs",
+      "trans": "把她推倒并抓住她的双腿"
+    }
+  ],
+  "Data/Interactions/DA_PileDriver_Humanoid": [
+    {
+      "key": "B0903A834EAD3A7EF6EE80B2FA6A0C9D",
+      "orig": "Pile Driver",
+      "trans": "打桩机式"
+    },
+    {
+      "key": "F0C59AFA4762A0E02CD183B8CC6ED642",
+      "orig": "Push her down and grab her legs",
+      "trans": "把她推倒并抓住她的双腿"
+    }
+  ],
+  "Data/Interactions/DA_StandingMissionary_Humanoid": [
+    {
+      "key": "2BB6E82D4587C8DF127143A85D9DD766",
+      "orig": "Standing Missionary",
+      "trans": "站立传教士式"
+    },
+    {
+      "key": "5AE2BC324BDDF7AC01076CACC2B02AD3",
+      "orig": "Grab her by the waist and carry her",
+      "trans": "揽住她的腰把她抱起来"
+    }
+  ],
+  "Data/Interactions/DA_VampireQueenBossSequence": [
+    {
+      "key": "2B3631A74221C3350696E5A46B1F478C",
+      "orig": "Vampire Queen Defeat",
+      "trans": "征服吸血鬼女王"
+    },
+    {
+      "key": "94A30E41473F468D6DC3C19D69D7C5F4",
+      "orig": "Full defeat sequence of the Vampire Queen",
+      "trans": "吸血鬼女王的完整战败演出"
+    }
+  ],
+  "Data/Interactions/DA_WallSexBack_Humanoid": [
+    {
+      "key": "841EA307497D0FFDF7BD34B108A8675B",
+      "orig": "Wall Sex Back",
+      "trans": "按墙后入"
+    },
+    {
+      "key": "9F1EA530493D715B118CDE99DC1E1E5D",
+      "orig": "Shove her against a wall and hold her in place",
+      "trans": "把她按在墙上固定住"
+    }
+  ],
+  "Data/Interactions/DA_WallSexFront_Humanoid": [
+    {
+      "key": "3DFF4DE54676544BBBF868AD6E941B0F",
+      "orig": "Wall Sex Front",
+      "trans": "按墙正面"
+    },
+    {
+      "key": "012A984E4D57B5094DB2C4A64F728BC5",
+      "orig": "Shove her against a wall and hold her in place",
+      "trans": "把她按在墙上固定住"
+    }
+  ],
+  "Data/Interactions/DA_ZFemdom_Humanoid": [
+    {
+      "key": "527E4B464A7045ACC26FC79614CE8252",
+      "orig": "Defeat Riding",
+      "trans": "战败女上位"
+    },
+    {
+      "key": "F8A0961942AD783B01DB83AAA44A392A",
+      "orig": "She rides you after defeating you",
+      "trans": "她击败你后骑乘在你身上"
+    }
+  ],
+  "Data/Interactions/DA_ZFemdom_Humanoid1": [
+    {
+      "key": "5D74A4D54664A4B17BDCDDA3EA0023C3",
+      "orig": "Defeat Riding",
+      "trans": "战败女上位"
+    },
+    {
+      "key": "EDE17A54401AEECB788EC6AEAF57B225",
+      "orig": "She rides you after defeating you",
+      "trans": "她击败你后骑乘在你身上"
+    }
+  ],
+  "Data/Maps/DA_00_IntroMap": [
+    {
+      "key": "B4B2F7A7425B240A25D2E59D45650B4F",
+      "orig": "Introduction",
+      "trans": "序章"
+    },
+    {
+      "key": "D159EBAC4D39959B7030D5BD67CD9A99",
+      "orig": "Richard awakens to find himself in an unfamiliar location and looking particularly... unwell. He must find his way out of the Rocky Hollow.",
+      "trans": "理查德醒来时发现自己身处陌生的荒野，而且模样看起来相当……不妙。他必须设法走出这片乱石幽谷。"
+    }
+  ],
+  "Data/Maps/DA_01_Graveyard": [
+    {
+      "key": "BC80F4324A7D3CFF87DA838DB7D5008D",
+      "orig": "Graveyard",
+      "trans": "墓园"
+    },
+    {
+      "key": "661AC8A34D111F14BC95E690D861A8E7",
+      "orig": "[WIP] Bellemort Graveyard. It's a graveyard.",
+      "trans": "[开发中] 贝尔莫特墓园。就是一片墓地。"
+    }
+  ],
+  "Data/ShopItems/DA_HealthPack": [
+    {
+      "key": "BFFA31F54C880327B7DA68B50D2C25C3",
+      "orig": "Health Pack",
+      "trans": "医疗包"
+    },
+    {
+      "key": "1F578AD4468D9A28AC1A2DA01F4FDFA1",
+      "orig": "Heals 50 units of health.",
+      "trans": "恢复 50 点生命值。"
+    }
+  ],
+  "Data/ShopItems/DA_Resupply": [
+    {
+      "key": "003F890B4D63FF06105F5388DB2D8B13",
+      "orig": "Ammo Resupply",
+      "trans": "弹药补给"
+    },
+    {
+      "key": "CA357A6F40204F7013EDDF98E4F049A4",
+      "orig": "Partially resupplies ammo for all current weapons.",
+      "trans": "为当前所有武器补充部分弹药。"
+    }
+  ],
+  "Data/ShopItems/Artifacts/DA_Artifact_BulletTime": [
+    {
+      "key": "3EB83A1A416B71B468891ABADCF5FC59",
+      "orig": "Bullet Time",
+      "trans": "子弹时间"
+    },
+    {
+      "key": "C1604C3D4D8D643F575689A96676F627",
+      "orig": "Allows the user to slow down time.",
+      "trans": "让使用者能够减缓时间流逝。"
+    }
+  ],
+  "Data/ShopItems/Artifacts/DA_Artifact_ExtraDash": [
+    {
+      "key": "10959ADB4FF7E7A0DCC7CF8DA23FA885",
+      "orig": "Extra Dash",
+      "trans": "额外冲刺"
+    },
+    {
+      "key": "620116CF461A39160C206CB69D54111B",
+      "orig": "Grants the user an additional dash movement ability.",
+      "trans": "赋予使用者一次额外的冲刺能力。"
+    }
+  ],
+  "Data/ShopItems/Artifacts/DA_Artifact_ExtraJump": [
+    {
+      "key": "85C0CC2A4C48A991F4903A91B9598A43",
+      "orig": "Extra Jump",
+      "trans": "额外跳跃"
+    },
+    {
+      "key": "5BF39816444F4CAB4C5A4997C428987E",
+      "orig": "Grants the user an additional jump.",
+      "trans": "赋予使用者一次额外的空中跳跃。"
+    }
+  ],
+  "Data/ShopItems/Artifacts/DA_Artifact_FallDamage": [
+    {
+      "key": "9D3B3F894E9F4ADBEF997AB9C616B809",
+      "orig": "Fall Damage Reduction",
+      "trans": "坠落减伤"
+    },
+    {
+      "key": "00F22E774B790E40A4B476B1B80511AE",
+      "orig": "Reduces fall damage by 50%.",
+      "trans": "使坠落伤害降低 50%。"
+    }
+  ],
+  "Data/ShopItems/Artifacts/DA_Artifact_ReloadSpeed": [
+    {
+      "key": "58C3FB8C4E9D788979967F9CD9C67934",
+      "orig": "Faster Reload",
+      "trans": "快速装弹"
+    },
+    {
+      "key": "3F47652B4463368FC975C0864C240DE5",
+      "orig": "Reloads are now 50% faster.",
+      "trans": "装弹速度提升 50%。"
+    }
+  ],
+  "Data/ShopItems/Buffs/DA_Buff_FasterReload": [
+    {
+      "key": "949CE0F34253AF1EE14EA4BFAC1DB5BA",
+      "orig": "Faster Reload",
+      "trans": "快速装弹"
+    },
+    {
+      "key": "E35D1BF64BAD4319C5B4D6BE64AA529B",
+      "orig": "Reload speed increased by 25%.",
+      "trans": "装弹速度提高 25%。"
+    }
+  ],
+  "Data/ShopItems/Buffs/DA_Buff_MoreHealth10": [
+    {
+      "key": "7C04125F4995E8BB4CE87ABF1FB1ECD6",
+      "orig": "More Health",
+      "trans": "生命提升"
+    },
+    {
+      "key": "47E279E844EFD9125EC092B18A08A14E",
+      "orig": "Add 10% to your max health.",
+      "trans": "最大生命值提升 10%。"
+    }
+  ],
+  "Data/ShopItems/Curses/DA_CurseReducedHealth": [
+    {
+      "key": "5E4F42F54981A2F664B90480262E48EE",
+      "orig": "Reduced Health",
+      "trans": "生命削减"
+    },
+    {
+      "key": "A6F79E034B956C4056FF7086E8B050D1",
+      "orig": "Lose 25% of your max health.",
+      "trans": "最大生命值降低 25%。"
+    }
+  ],
+  "Data/ShopItems/Curses/DA_CurseReducedHealth50": [
+    {
+      "key": "E14034C3417980D7D497EAB7B1DA13D1",
+      "orig": "Reduced Health",
+      "trans": "生命削减"
+    },
+    {
+      "key": "4F78475B4AD1E7353CC4679ECE7100DD",
+      "orig": "Lose 50% of your max health.",
+      "trans": "最大生命值降低 50%。"
+    }
+  ],
+  "Data/Tutorials/TDA_Artifacts": [
+    {
+      "key": "A214B8B146A62BA0628C149CED27FEBD",
+      "orig": "Open Loadout",
+      "trans": "打开装备配置"
+    },
+    {
+      "key": "5053742A43251B4FC7B8F4B5A0886702",
+      "orig": "Artifacts",
+      "trans": "神器"
+    },
+    {
+      "key": "C7D8BA1E40AC71C7560E2C9B1DB073B6",
+      "orig": "Artifacts are strange and powerful objects found throughout Bellemort, granting their wielders all manner of useful abilities without much of a catch.\r\n\r\nThe trouble is, you can only carry so many of them at once. Pay attention to what each artifact offers and pick whichever ones suit your particular kind of rodeo.\r\n\r\nArtifacts with the same effects can also be stacked. If you fancy reloading six bullets faster than you can blink, a few artifacts that improve your reload speed might just be the ticket.\r\n\r\nHunters returning from Bellemort's Red Zone will often have new artifacts to sell. You might stumble across an artifact yourself, but don't count on it. Your best bet is to spend those hard-earned Chits.",
+      "trans": "神器是散落在贝尔莫特各处的诡异强大物件，能赋予持有者各种实用能力，而且几乎没有副作用。\r\n\r\n唯一的麻烦是，你同时携带的数量有限。请留意每件神器的效果，挑选最适合你战斗风格的组合。\r\n\r\n相同效果的神器也可以叠加。如果你喜欢在眨眼间装满六发子弹，多带几件提升装弹速度的神器准没错。\r\n\r\n从贝尔莫特红区归来的猎人经常会出售新神器。你偶尔也可能在野外撞见一件，但别太指望运气——最稳妥的办法还是花掉那些辛苦赚来的代币。"
+    }
+  ],
+  "Data/Tutorials/TDA_ChitsBounty": [
+    {
+      "key": "289910244F4C177825EBF197137324CF",
+      "orig": "Newfield Chits and Bounty",
+      "trans": "纽菲尔德代币与赏金"
+    },
+    {
+      "key": "ABA0C20942D66748035687A0DC74DBE3",
+      "orig": "Every enemy you put down during an expedition earns you some Bounty. You can spend it on weapons and supplies from Rebby's cache of Newfield equipment. Bounty doesn't carry over between expeditions, though, so there's little sense in saving it for another day.\r\n\r\nAt the end of each mission, successful or otherwise, you'll receive Newfield Chits, represented by the hexagonal coin on your HUD. Your earnings are determined by your overall score, so getting yourself killed out in the field will leave you with lighter pockets.\r\n\r\nHunters in Bellemort are looking to stockpile Chits so they can eventually exchange them for real money. As such, many will happily part with their gear, mainly artifacts, in exchange for some of that corporate currency.",
+      "trans": "在远征期间每放倒一个敌人，你都能获得一些赏金。你可以用赏金在丽贝的纽菲尔德军备箱里购买武器和补给。不过赏金不会保留到下一次远征，所以没必要省着不用。\r\n\r\n每次任务结束时——无论成败——你都会获得“纽菲尔德代币”，即界面上的六边形硬币。收益取决于你的综合评分，所以如果在战场上挂掉，口袋可就要瘪不少了。\r\n\r\n贝尔莫特的猎人们都在囤积代币，好等日后兑换成真钱。因此，只要出得起这种公司货币，很多人都会乐意割爱转让自己的装备——尤其是神器。"
+    }
+  ],
+  "Data/Tutorials/TDA_Crates": [
+    {
+      "key": "A44A02A6404C31D5FCE67FBE9CEBAC5C",
+      "orig": "Crates",
+      "trans": "补给箱"
+    },
+    {
+      "key": "2939D6E54D7BE002BE605181CEDEBF03",
+      "orig": "Throughout Bellemort, you'll come across wooden crates bearing the letters \"NF\" marking them as Newfield Supply Crates. Break them open and whatever goodies tucked away inside will spill out onto the ground.\r\n\r\nAt the beginning of each wave, supply crates will appear in random locations around the arena. Their contents are a matter of luck, ranging from money to ammunition and even weapons.\r\n\r\nIt pays to keep an eye out for these crates. You never know when a little extra ammunition or a free firearm might save your hide.",
+      "trans": "在贝尔莫特各地，你会看到印着“NF”字样的木箱，它们是纽菲尔德补给箱。打碎箱子，里面的好东西就会掉在地上。\r\n\r\n每波敌人开始时，补给箱会随机出现在场地各处。里面装什么全凭运气，从现金、弹药到整把武器都有可能。\r\n\r\n多留意这些箱子绝对物有所值——你永远不知道什么时候多出来的一点弹药或一把白嫖的枪就能救你一命。"
+    }
+  ],
+  "Data/Tutorials/TDA_Dashing": [
+    {
+      "key": "8CEF56D245ACA5649318AEAEA71BF15E",
+      "orig": "Dash",
+      "trans": "冲刺"
+    },
+    {
+      "key": "BA60EF6F4B1F058B14E329A3DAD8D384",
+      "orig": "Dashing",
+      "trans": "冲刺"
+    },
+    {
+      "key": "0F8A54C047D9E0418B1C5F90A561EA72",
+      "orig": "Sometimes, the best way to get out of trouble is to get out of the way. Dashing lets you cover short distances in a flash, allowing you to weave between enemies, evade attacks, and reach places you otherwise couldn't.\r\n\r\nA well-timed dash can also save you from certain grab attacks, granting you a brief window of invulnerability.\r\n\r\nDashing cancels your existing momentum, too. With a little practice, you can use this to break a nasty fall or make your way across particularly wide gaps.",
+      "trans": "有时候，摆脱麻烦最好的办法就是赶紧闪开。冲刺能让你瞬间掠过短距离，在敌群中穿梭、躲避攻击，或是抵达原本去不了的地方。\r\n\r\n时机精准的冲刺还能提供短暂的无敌帧，帮你躲开某些抓取攻击。\r\n\r\n冲刺还会抵消你当前的动量。稍加练习，你就能用它来缓冲致命坠落，或者跨越特别宽的沟壑。"
+    }
+  ],
+  "Data/Tutorials/TDA_Purification": [
+    {
+      "key": "901E91F640A79BCF1B5A1E8DF2A21C20",
+      "orig": "Interact with Staggered Enemy",
+      "trans": "与失衡的敌人互动"
+    },
+    {
+      "key": "35A190584E1DD2A3C4B1A3979796F63E",
+      "orig": "Next Sex Stage",
+      "trans": "下一性爱阶段"
+    },
+    {
+      "key": "3973807F4FB30F81AD505F8A6212DC4F",
+      "orig": "Previous Sex Stage",
+      "trans": "上一性爱阶段"
+    },
+    {
+      "key": "62DE6627410291CD4ECC7DB6B3A4E21B",
+      "orig": "Sex and Purification",
+      "trans": "性爱与净化"
+    },
+    {
+      "key": "B998F0A4404DB1D0B4A05B8A7847BFD7",
+      "orig": "Alongside regular damage, your attacks also deplete an enemy's stamina. Once their stamina is exhausted, they'll stagger, leaving them open to purification.\r\n\r\nInteracting with a staggered enemy initiates sexual purification. Progress through its stages to reach the climax and release your seed into the enemy to purify them.\r\n\r\nPurifying an enemy restores a portion of your health, alongside any additional benefits granted by your equipped artifacts.\r\n\r\nMelee attacks are especially useful for getting enemies into their staggered state. Just be warned, getting yourself killed out in the field will put you at their mercy.",
+      "trans": "除了常规伤害外，你的攻击还会削减敌人的体力。一旦体力耗尽，敌人就会进入失衡状态，此时便能对其执行净化。\r\n\r\n与失衡的敌人互动即可开始性爱净化。推进各个阶段直至高潮，将你的精液注入敌人体内即可完成净化。\r\n\r\n净化敌人会恢复你的一部分生命值，同时触发你所装备神器的额外效果。\r\n\r\n近战攻击尤其擅长将敌人打入失衡状态。不过要小心，要是在战场上被打倒，任人摆布的可就是你了。"
+    }
+  ],
+  "Data/Tutorials/TDA_RebbyShop": [
+    {
+      "key": "FA1810A14479AB5E41B80AB2EBA71E56",
+      "orig": "Interact with Rebby to open the shop",
+      "trans": "与丽贝互动打开商店"
+    },
+    {
+      "key": "2ADB80EB44136B89CD105396B25C61E9",
+      "orig": "Rebby's Shop",
+      "trans": "丽贝的商店"
+    },
+    {
+      "key": "05E27D1D40D07388896D80A3FAFEB6E0",
+      "orig": "Rebby possesses a peculiar artifact that allows her to remain hidden from enemies. Unfortunately for the poor girl, the artifact only works on women. As such, she's the one stuck lugging around a cache of weapons and supplies while you're busy fighting.\r\n\r\nYou can spend your Bounty on weapons, items, and artifact fragments. These fragments offer the same benefits as regular artifacts but only last for the duration of your current expedition. They're cheap, powerful, and well worth considering.\r\n\r\nAny weapons you no longer need can also be sold back to Rebby for a partial refund. Rebby's always happy to see a friendly face. Just try not to ogle her chest, stand on her head, or point your weapon at her. It's rude.",
+      "trans": "丽贝拥有一件奇特的神器，能让她不被敌人发现。可惜对这姑娘来说，这神器只对女性有效，结果就成了她背着一大箱武器和补给在旁边待命，而你负责上前线拼命。\r\n\r\n你可以用赏金购买武器、道具和神器碎片。这些碎片的效果与正式神器相同，但仅在当前远征期间有效。它们价格便宜、威力不俗，非常值得考虑。\r\n\r\n用不上的武器也可以卖回给丽贝换回部分赏金。丽贝总是很乐意看到熟面孔——只要别老盯着她的胸看、踩她头上，或者拿枪指着她就行。那样很没礼貌。"
+    }
+  ],
+  "Data/Tutorials/TDA_Saloon": [
+    {
+      "key": "70623AB6455CAFC91AE3D094AC115957",
+      "orig": "Speak with Characters",
+      "trans": "与角色交谈"
+    },
+    {
+      "key": "0ED4246E4B7A8117DA4DC8AC2A070F45",
+      "orig": "Saloon",
+      "trans": "酒馆"
+    },
+    {
+      "key": "6476081949ACD8E397FD83B0575DD6CE",
+      "orig": "Cissy's Saloon is the place to be in Bellemort. Folks come here to rest their weary bones before venturing back into danger or returning to the comforts of civilization.\r\n\r\nHere, you can trade with fellow hunters, hear a tale or two, and get to know your new comrades... some a little more intimately than others.\r\n\r\nOf course, looking like an overgrown piece of broccoli isn't doing you any favors. Some folks might not give you the time of day until you've proven there's more to you than being a lean, green sex machine... Well, we're not quite there yet.\r\n\r\nIf you're after rumors, have a word with Cissy at the bar. New weapons and equipment, Rebby's your gal. If you're after something a little more experimental and spooky, speak to Molly, the hooded girl in the corner. And whenever you're ready to head back into the field, simply talk to Rupert.",
+      "trans": "茜茜的酒馆是贝尔莫特最热闹的去处。大家在重返险境或回到文明世界之前，都会来这里歇歇疲惫的身子骨。\r\n\r\n在这里，你可以和其他猎人交易、听听轶闻趣事，还能和你的新同伴们加深了解……其中几位的关系或许会比别人更亲密一些。\r\n\r\n当然，长得像一根长歪了的大西兰花可不太讨喜。在你能证明自己不止是一台精瘦绿色的性爱机器之前，有些人可能连正眼都不瞧你一下……好吧，现在还没到那一步。\r\n\r\n想打听消息，去吧台找茜茜聊聊；想要新武器和装备，丽贝是你的首选；想搞点带点实验性又邪门的东西，去找角落里戴兜帽的莫莉；等准备好重返战场时，直接跟鲁珀特说话就行。"
+    }
+  ],
+  "Data/Tutorials/TDA_Special": [
+    {
+      "key": "9DD62D7F4CD1328E436BF5B8789E686A",
+      "orig": "Use Special Artifact",
+      "trans": "使用特殊神器"
+    },
+    {
+      "key": "EDF83BA747BEE5C21545D8AA4BE5C893",
+      "orig": "Special Artifacts",
+      "trans": "特殊神器"
+    },
+    {
+      "key": "513B256F4685BD01A06C6F8609A19A43",
+      "orig": "While ordinary artifacts enhance your existing abilities, Special Artifacts grant you entirely new ones. The catch? You can only equip one at a time.\r\n\r\nSpecial Artifacts need to build up a charge before they can be activated. What charges them? Well, that's for you to figure out. Most will recharge over time, while others might require you to perform certain feats.\r\n\r\nYour equipped Special Artifact will appear in the upper-left corner of your HUD, doubling as a charge meter. Try not to let that meter run down into the red, as doing so will slow down the artifact's recharge rate",
+      "trans": "普通神器只会强化你原有的能力，而特殊神器则会赋予你全新的技能。代价呢？你一次只能装备一件。\r\n\r\n特殊神器需要先积攒充能才能激活。具体怎么充能？那就得靠你自己摸索了。大多数会随时间自动恢复，但也有些需要你完成特定壮举。\r\n\r\n你装备的特殊神器会显示在界面左上角，同时兼作充能条。尽量别让充能条掉进红色区域，否则会拖慢神器的充能速度。"
+    }
+  ],
+  "Data/Tutorials/TDA_Waves": [
+    {
+      "key": "15719FA54E6CAFA78949E5B3BEB67FD4",
+      "orig": "Waves",
+      "trans": "波次战斗"
+    },
+    {
+      "key": "75E8B0B54979BB3D62DC739783138F01",
+      "orig": "As soon as you arrive in an arena, the first wave will begin. With each passing wave, you'll find yourself up against greater numbers and tougher foes.\r\n\r\nThe remaining enemy count is displayed in the upper-right corner of your HUD. Once you've put down the last of them, the shopping phase will begin, giving you a chance to stock up on weapons and supplies from Rebby. Survive every wave and you'll find yourself face-to-face with the boss of the area.\r\n\r\nWhether you come out victorious or end up six feet under, you'll be presented with a summary of your performance. Successfully completing a mission can also earn you medals and titles. While those accolades are nice to have, they won't do anything for your pockets. The number of Chits you earn is determined solely by your final score, which is calculated from your overall performance throughout the mission.",
+      "trans": "一旦抵达战场，第一波敌人就会立刻开始进攻。随着波次推进，你将面对数量更多、更难缠的对手。\r\n\r\n剩余敌人数量会显示在界面右上角。放倒最后一个敌人后，就会进入购买阶段，让你有机会从丽贝那里补充武器和补给。挺过所有波次后，你将直面该区域的 Boss。\r\n\r\n无论最终凯旋还是埋骨荒野，结束后都会呈现你的表现总结。成功完成任务还能赢得勋章和称号——虽然这些荣誉看着挺风光，但可不能当钱花。你赚到的代币数量完全取决于最终评分，而评分则由你在整场任务中的综合表现决定。"
+    }
+  ],
+  "Data/Tutorials/TDA_Weapons": [
+    {
+      "key": "C3B6F8B94F40A29749157794078E8018",
+      "orig": "Aim",
+      "trans": "瞄准"
+    },
+    {
+      "key": "C182BC8148DD883146E194A521EEF4D8",
+      "orig": "Fire",
+      "trans": "开火"
+    },
+    {
+      "key": "9C4C1625465E85A8309B3C943DE63807",
+      "orig": "Weapon Wheel",
+      "trans": "武器轮盘"
+    },
+    {
+      "key": "580584C545DC6CD96D238C93FD8D40C5",
+      "orig": "Weapons",
+      "trans": "武器"
+    },
+    {
+      "key": "6ED87F5947E0649ABE6B459AC3DDCC55",
+      "orig": "A gun is your tool of trade. Whether you're dealing with a foe you can't get close to or simply one you'd rather keep at a distance, a trusty firearm is your best friend.\r\n\r\nShooting from the hip works just fine in a pinch, but aiming down your sights improves accuracy and gives you better control of your bullet spread. Just remember that aiming slows you down, making you an easier target.\r\n\r\nThe weapon wheel allows you to select from your arsenal. Hold the associated input to bring up the wheel, or tap it to swap between your two most recently selected weapons. Alternatively, you can cycle through your weapons one at a time.\r\n\r\nNow, look up and try shooting out those wooden boards holding up the gasoline.",
+      "trans": "枪械是你吃饭的家伙。无论是对付无法近身的敌人，还是单纯想保持安全距离，一把可靠的枪都是你最好的伙伴。\r\n\r\n紧急情况下腰射凑合能用，但举枪瞄准能提高精度并更好地控制弹道散布。不过别忘了，瞄准会降低你的移动速度，让你更容易成为活靶子。\r\n\r\n武器轮盘可以让你从军械库中挑选武器。按住对应按键即可呼出轮盘，轻按则可在最近使用的两把武器间快速切换；你也可以逐一把武器切着看。\r\n\r\n现在抬头看看，试着打掉架着汽油桶的那几块木板。"
+    }
+  ],
+  "Data/Weapons/DA_AssaultRifle": [
+    {
+      "key": "1CCF88604A6CB50620FCF1AC5DF328AA",
+      "orig": "Assault Rifle",
+      "trans": "突击步枪"
+    }
+  ],
+  "Data/Weapons/DA_Brastil": [
+    {
+      "key": "943469F14FEE5C6B79D55AA975431CCF",
+      "orig": "Lost Pistol",
+      "trans": "失落手枪"
+    }
+  ],
+  "Data/Weapons/DA_GrenadeLauncher": [
+    {
+      "key": "A09A7A774FD6EF8ABECEA1B672C4439B",
+      "orig": "Grenade Launcher",
+      "trans": "榴弹发射器"
+    }
+  ],
+  "Data/Weapons/DA_HuntingRifle": [
+    {
+      "key": "D5BF463041138CCDE10369809553C2AE",
+      "orig": "Hunting Rifle",
+      "trans": "猎枪"
+    }
+  ],
+  "Data/Weapons/DA_Pistol": [
+    {
+      "key": "B85F0B4742830357191855BBB5B8F228",
+      "orig": "Pistol",
+      "trans": "手枪"
+    }
+  ],
+  "Data/Weapons/DA_Revolver": [
+    {
+      "key": "D712AAE24D183FC06C305499DBD400F6",
+      "orig": "Revolver",
+      "trans": "左轮手枪"
+    }
+  ],
+  "Data/Weapons/DA_Shotgun": [
+    {
+      "key": "402B3E904135ADF885B6DBBFF0C40679",
+      "orig": "Shotgun",
+      "trans": "霰弹枪"
+    }
+  ],
+  "Data/Weapons/DA_SniperRifle": [
+    {
+      "key": "3E465C5F493609DB7FB8998BC7995FA2",
+      "orig": "Sniper Rifle",
+      "trans": "狙击步枪"
+    }
+  ],
+  "Data/Weapons/Ammo/DA_Ammo_45ACP": [
+    {
+      "key": "64FEBEB2423700863E3A2EB8EBB2A214",
+      "orig": ".45 Cal",
+      "trans": ".45 口径弹药"
+    }
+  ],
+  "Data/Weapons/Ammo/DA_Ammo_Buckshot": [
+    {
+      "key": "D09287484BDA99F0590B8AB7C03630D9",
+      "orig": "Shotgun Shells",
+      "trans": "霰弹"
+    }
+  ],
+  "Data/Weapons/Ammo/DA_Ammo_Rifle": [
+    {
+      "key": "FAB5464145F0AED0C00C558E7F678EE6",
+      "orig": "Rifle Ammo",
+      "trans": "步枪弹药"
+    }
+  ],
+  "Data/Weapons/Ammo/DA_GrenadeRounds": [
+    {
+      "key": "4AE722334368F8814A51A38B77703FE9",
+      "orig": "Grenade Rounds",
+      "trans": "榴弹"
+    }
+  ],
+  "Maps/Levels/IntroMap": [
+    {
+      "key": "F94DA4B544B3936034021B97156F8756",
+      "orig": "Cabin Key",
+      "trans": "木屋钥匙"
+    },
+    {
+      "key": "A9A3E260478238C062100C833B3CFD74",
+      "orig": "Gasoline",
+      "trans": "汽油"
+    },
+    {
+      "key": "A860A0904055420571A53BAC55DCBA44",
+      "orig": "Crouch",
+      "trans": "蹲伏"
+    },
+    {
+      "key": "4764D8714F952DCD37B8D497E5BD31D9",
+      "orig": "Jump",
+      "trans": "跳跃"
+    },
+    {
+      "key": "4764D8714F952DCD37B8D497E5BD31D9",
+      "orig": "Jump",
+      "trans": "跳跃"
+    },
+    {
+      "key": "C0B412A1400C43E60091FDAA82D48FE9",
+      "orig": "Dash",
+      "trans": "冲刺"
+    },
+    {
+      "key": "02381748499A0F8FE8959DA5BB842271",
+      "orig": "Attack",
+      "trans": "攻击"
+    },
+    {
+      "key": "A860A0904055420571A53BAC55DCBA44",
+      "orig": "Crouch",
+      "trans": "蹲伏"
+    }
+  ],
+  "Blueprints/UI/Menu/Settings/Settings/WBP_InputRow": [
+    {
+      "key": null,
+      "orig": "Select a binding and press the desired input to remap this action.",
+      "trans": "选择一个键位并按下目标按键以重新绑定此操作。"
+    }
+  ],
+  "Maps/Dev/Saloon": [
+    {
+      "key": "F99A2F6C4CE6CDEB3C3DC387977C74A7",
+      "orig": "Guard",
+      "trans": "守卫"
+    },
+    {
+      "key": "FF29005B4DA6997353B5F3997E1B53FC",
+      "orig": "Guard",
+      "trans": "守卫"
+    },
+    {
+      "key": "FF29005B4DA6997353B5F3997E1B53FC",
+      "orig": "Guard",
+      "trans": "守卫"
+    }
+  ],
+  "Blueprints/Global/enum_difficulty": [
+    {
+      "key": "92E0DB6E4CB98FE632F1378E550ACFE8",
+      "orig": "Easy",
+      "trans": "简单"
+    },
+    {
+      "key": "6A4EF54F49474C76096E15AA87324F19",
+      "orig": "Normal",
+      "trans": "普通"
+    },
+    {
+      "key": "AC21990A4B88401FF0449D9E8C2E0A1C",
+      "orig": "Hard",
+      "trans": "困难"
+    },
+    {
+      "key": "FC1705BE468DA4E0499108A8F707CA27",
+      "orig": "Insane",
+      "trans": "疯狂"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_Anxious": [
+    {
+      "key": "83B573924BF3E74690A7F28ECADCD3F5",
+      "orig": "Anxious Wreck",
+      "trans": "焦虑狂魔"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_Celibate": [
+    {
+      "key": "470AEB2B4682C4E3ACAF4C8ECEFAEED3",
+      "orig": "Celibate",
+      "trans": "禁欲主义者"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_Dashing": [
+    {
+      "key": "8E413E5E49F15A9E2BF058974767278C",
+      "orig": "Dashing Gentleman",
+      "trans": "风流冲刺客"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_DeadEye": [
+    {
+      "key": "43344AD34CD5BCD94591E09E98918864",
+      "orig": "Dead Eye",
+      "trans": "神枪手"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_FriendlyFire": [
+    {
+      "key": "B3FF3A424EC76F07ADE91E862B3073F0",
+      "orig": "Friendly Fire",
+      "trans": "友军误伤"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_Frogger": [
+    {
+      "key": "F66AAE8E44E79B15CE4AAB9E135CDC51",
+      "orig": "Frogger",
+      "trans": "青蛙跳"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_FullLoaded": [
+    {
+      "key": "C80D17FC424148D706B207B13B186B61",
+      "orig": "FullyLoaded",
+      "trans": "全副武装"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_GoodCompany": [
+    {
+      "key": "C3D599FD484A547515BDD588A649C07C",
+      "orig": "Good Company",
+      "trans": "良伴相随"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_Grounded": [
+    {
+      "key": "FCA2EE8148E781291A3352BEC7F44866",
+      "orig": "Grounded",
+      "trans": "脚踏实地"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_ICanFly": [
+    {
+      "key": "715C5465453DD37EFB49BCAE07898630",
+      "orig": "I Can Fly!",
+      "trans": "我要飞翔！"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_Kaching": [
+    {
+      "key": "3B7E08034065D7BE47FD37967082C575",
+      "orig": "Ka-Ching!",
+      "trans": "财源滚滚！"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_MarathonRunner": [
+    {
+      "key": "5F02CAB1481DC695C6A3F282B14C8510",
+      "orig": "Marathon Runner",
+      "trans": "马拉松跑者"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_Pervert": [
+    {
+      "key": "231EB51E459D54D67C560F94637A1E86",
+      "orig": "Pervert",
+      "trans": "大色狼"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_QuickDraw": [
+    {
+      "key": "36202E7F45743A700F87A992440E172C",
+      "orig": "Quick Draw",
+      "trans": "快枪拔射"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_SprayAndPray": [
+    {
+      "key": "42C1A9054590DCC9BEF741B168BC914B",
+      "orig": "SprayAndPray",
+      "trans": "火力压制"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_Vandal": [
+    {
+      "key": "6DC1132541CE2F7DC486C89F38C158A7",
+      "orig": "Vandal",
+      "trans": "破坏狂"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_Virile": [
+    {
+      "key": "9DBF6FA04CC30D58AE086292AA0B2E1D",
+      "orig": "Virile",
+      "trans": "精力充沛"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_WhereIsShe": [
+    {
+      "key": "70053EF0436F84B5C0DDB2A96CC5C846",
+      "orig": "Where Is She!?",
+      "trans": "她人呢！？"
+    }
+  ],
+  "Data/PostGame/Medals/DA_Medal_YouSuck": [
+    {
+      "key": "25E00DE543D1ACF9730C45B086E99F17",
+      "orig": "You Suck!",
+      "trans": "菜得要命！"
+    }
+  ],
+  "Data/PostGame/Titles/DA_Title_Gunslinger": [
+    {
+      "key": "1ACCD3D340152069E1319EBB9F78D542",
+      "orig": "Gunslinger",
+      "trans": "荒野枪手"
+    }
+  ],
+  "Data/PostGame/Titles/DA_Title_LadiesMan": [
+    {
+      "key": "6067E72648DC1FA08EC1BE8E2D4C057C",
+      "orig": "Ladies Man",
+      "trans": "万人迷"
+    }
+  ],
+  "Data/PostGame/Titles/DA_Title_LastManStanding": [
+    {
+      "key": "9FA3FCFA4CC9A785079B25859CDB5CC0",
+      "orig": "Last Man Standing",
+      "trans": "孤胆幸存者"
+    }
+  ],
+  "Data/PostGame/Titles/DA_Title_LoveMachine": [
+    {
+      "key": "5E20A7894BE8D1FF8C758596581B737C",
+      "orig": "Love Machine",
+      "trans": "性爱机器"
+    }
+  ],
+  "Data/PostGame/Titles/DA_Title_MarriedMan": [
+    {
+      "key": "DE21636C4122879894AF409B31CCFB5F",
+      "orig": "Married Man",
+      "trans": "专情好男人"
+    }
+  ],
+  "Data/PostGame/Titles/DA_Title_Revenant": [
+    {
+      "key": "FD16E14D427FD3CF6C120D9AD9BDE166",
+      "orig": "The Revenant",
+      "trans": "亡魂归来者"
+    }
+  ],
+  "Data/PostGame/Titles/DA_Title_SexPest": [
+    {
+      "key": "CD21F6D24256C4242BB52DB066D383B7",
+      "orig": "Sex Pest",
+      "trans": "色欲狂魔"
+    }
+  ],
+  "Data/PostGame/Titles/DA_Title_Suicidal": [
+    {
+      "key": "A871362C4CC073B0B97CEBBA7A942EBC",
+      "orig": "Suicidal",
+      "trans": "寻死专家"
+    }
+  ],
+  "Data/PostGame/Titles/DA_Title_TestTitleFallback": [
+    {
+      "key": "63BC7310411B7E14415DDC9767137BD1",
+      "orig": "Another Day",
+      "trans": "又活过一天"
+    }
+  ],
+  "Data/Dialogue/DS_BulletTime": [
+    {
+      "key": "7FE02DBB44CBDF6ACA23DDBCB86D47BC",
+      "orig": "You know, I've seen a lot of strange stuff in my time but you might take the cake, green guy.",
+      "trans": "说真的，我这辈子见过的怪事不少，但你小子绝对能拔得头筹，绿皮老兄。"
+    },
+    {
+      "key": "EB94594B405268CCE8C1FABCF4F8DE9F",
+      "orig": "Thanks...?",
+      "trans": "谢谢……？"
+    },
+    {
+      "key": "3B591E004BBFC02234B81899E45FEE38",
+      "orig": "Everyone around here has been pissing themselves since you strode in, and I don't blame them. You're... horrifying.",
+      "trans": "打从你大摇大摆走进来，这儿的人都快吓尿了，不过这也难怪。你看起来……挺渗人的。"
+    },
+    {
+      "key": "97DA90C44B639D01303FF490309E9107",
+      "orig": "But where they see a green tower of terror, I see opportunity. How about I sell you one of my most powerful artifacts?",
+      "trans": "不过他们眼里看到的是个绿色恐怖大块头，我眼里看到的可是商机。怎么样，要不要买一件我手里最强的神器？"
+    },
+    {
+      "key": "D4D9B4204C9175750694CF81EE5877F3",
+      "orig": "You sure you don't need it if it's so powerful?",
+      "trans": "既然这么强，你确定自己留着用不着？"
+    },
+    {
+      "key": "4468C66B43DA8BBD66B088BA001D65CA",
+      "orig": "Me? Nah, no way in hell I'm going back out there. This shit's just weighing me down and all these clowns are too poor to buy at my prices.",
+      "trans": "我？算了吧，我死也不会再回外头去了。这玩意儿留着也是累赘，这帮穷鬼又根本出不起我的价钱。"
+    },
+    {
+      "key": "FE7E95A84C31AE53A1EF77AE2C5859F0",
+      "orig": "And you think I can?",
+      "trans": "你就觉得我出得起？"
+    },
+    {
+      "key": "54F65DE94327A5D5D0E28AAE62E22857",
+      "orig": "Uhh... Yeah... Have you seen you? You're green. The color of money. And hey, if you buy this artifact from me? I'll put in a good word and maybe some other hunters will start offering you stuff. How's that sound?",
+      "trans": "呃……那当然……你没照过镜子吗？你浑身绿油油的，跟钞票一个色儿。再说了，你要是肯从我这儿买这件神器，我帮你美言几句，说不定其他猎人也会开始把好东西卖给你。听着怎么样？"
+    },
+    {
+      "key": "8421F14D470B79FF916250AE19D7CBE2",
+      "orig": "Show me what you got.",
+      "trans": "拿出来看看都有什么。"
+    },
+    {
+      "key": "A434C79641E86F19D555AE81B0462022",
+      "orig": "Not interested.",
+      "trans": "没兴趣。"
+    },
+    {
+      "key": "1525655A47D2F18455315B9668BC9ADA",
+      "orig": "Well, I'll be here in case you change your mind.",
+      "trans": "行吧，我就在这儿待着，改变主意了随时找我。"
+    },
+    {
+      "key": "AEADE8B845D105E32471F2B082A5828C",
+      "orig": "You buyin'?",
+      "trans": "买不买？"
+    },
+    {
+      "key": "02175B0E4C44F26BD5E054BC24F561F2",
+      "orig": "(DEV TEMP) List of Artifacts",
+      "trans": "（开发临时）神器列表"
+    },
+    {
+      "key": "2A2464FF4B7F4FC20835F0A7B57896C9",
+      "orig": "(Because no other sellers exist, this guy will sell all the available artifacts for now.)",
+      "trans": "（由于目前没有其他商人，这家伙暂时出售所有可用神器。）"
+    },
+    {
+      "key": "D021CE524D5B16419FA6A19EED2BE02B",
+      "orig": "Extra Jump",
+      "trans": "额外跳跃"
+    },
+    {
+      "key": "751539B447EB9812F5AAB7944D15EE2F",
+      "orig": "Faster Reload",
+      "trans": "快速装弹"
+    },
+    {
+      "key": "D4FD716E40E95332E597218357C31EC6",
+      "orig": "Extra Dash",
+      "trans": "额外冲刺"
+    }
+  ],
+  "Data/Dialogue/DS_Cissy": [
+    {
+      "key": "93F8EB8F491E0A8A727E10B68489B728",
+      "orig": "How's it goin'?",
+      "trans": "最近怎么样？"
+    },
+    {
+      "key": "0E61BF0743C1515E4E89C9A1C11632F9",
+      "orig": "Bye",
+      "trans": "再见"
+    },
+    {
+      "key": "9B5457094B6F53EFECDF8C86ABE29448",
+      "orig": "How'd you take over this place?",
+      "trans": "你是怎么接管这地方的？"
+    },
+    {
+      "key": "8C650B654B41C242910552B4F0B857F7",
+      "orig": "See you around, Zombo.",
+      "trans": "回头见，丧尸老兄。"
+    },
+    {
+      "key": "08F03D6346608FCDB26471B8602346C8",
+      "orig": "MeatBalls",
+      "trans": "肉丸子"
+    },
+    {
+      "key": "6502343840DD64CCD3DDC3A840FAD954",
+      "orig": "Take over? Why you makin' it sound like I rolled up with a crew?",
+      "trans": "接管？怎么听你这话，好像是我带了一帮人马打下来的似的？"
+    },
+    {
+      "key": "F06C624F4BAE0A63174B20BF3E03D970",
+      "orig": "Did you?",
+      "trans": "难道不是吗？"
+    },
+    {
+      "key": "24A359274F59E59B23FD2092FC39E0AE",
+      "orig": "You didn't build this place yourself.",
+      "trans": "这地方总不可能是你自己一砖一瓦盖起来的吧。"
+    },
+    {
+      "key": "167931A14C327EB2C557F583CA0402B3",
+      "orig": "No. When I came into town there wasn't much left to 'take over'. Just some vagrants, guys with guns, and monsters.",
+      "trans": "当然不是。不过我进镇那会儿也没剩多少东西可“接管”的了，满大街就剩些流浪汉、持枪的家伙，还有怪物。"
+    },
+    {
+      "key": "EF6978CD49EA1685DD24CCA355C95730",
+      "orig": "Well, ain't you a charmer?",
+      "trans": "哟，你这张嘴可真会说话。"
+    },
+    {
+      "key": "9888504F424CDF0A82191683B0405464",
+      "orig": "I used to come here quite a lot.",
+      "trans": "我以前常来这儿。"
+    },
+    {
+      "key": "A80BC4BA49A7260662A17F82D8BEF3A6",
+      "orig": "Right and seein' me in charge is...?",
+      "trans": "是啊，那看到现在是我当家，感觉……？"
+    },
+    {
+      "key": "5447D53E46DE856B7E4859A7BDA04857",
+      "orig": "Confusing.",
+      "trans": "有点迷糊。"
+    },
+    {
+      "key": "36BB68D04AF343FADC67F89A88FB237D",
+      "orig": "Off-putting.",
+      "trans": "不太适应。"
+    },
+    {
+      "key": "F24E83B24D26AAA3305F838EADC79E2F",
+      "orig": "Depressing.",
+      "trans": "挺让人唏嘘的。"
+    },
+    {
+      "key": "32E9980847C4CE37CBC4B8AD3EE7D3AB",
+      "orig": "So the place was empty when you got here?",
+      "trans": "所以你来的时候这儿就已经空了？"
+    },
+    {
+      "key": "96A797784A086918337DABB486FDA5B9",
+      "orig": "Yup! Bellemort was already quite famous for its artifacts, so I thought that settin' up some kind of business to give all these loose cannons a place to spend their money would help ease the pain of bravin' the county... That and fill my pockets.",
+      "trans": "没错！贝尔莫特本来就因为神器出了名，我就琢磨着开个店，好让这帮亡命之徒有个花钱消遣的地方，也能缓解下在县里出生入死的苦闷……顺便也塞满我的腰包。"
+    },
+    {
+      "key": "EA21D3914EDDD901A7CD41AB1BD2FF06",
+      "orig": "Huh... Well, I guess it would be if you were used to someone else runnin' the place. We also refurbished, decorated and more. Hell, this place is a real ship of thesius.",
+      "trans": "嗯……好吧，要是你习惯了以前别人管这儿，确实会觉得怪。我们还重新翻修、装饰了一番。见鬼，这地方简直就是一艘活生生的忒修斯之船。"
+    },
+    {
+      "key": "628054334ED5B4CB294CF7B71B82A509",
+      "orig": "Ship of what now?",
+      "trans": "什么之船？"
+    },
+    {
+      "key": "F2387A5E41DDCFCB7AE743A7B81DD2EE",
+      "orig": "You know. A ship's rebuilt so often that it no longer seems like the ship it once was?",
+      "trans": "就是那个嘛。一艘船修补翻新太多次，最后连自己原本的样子都不剩了，听过没？"
+    },
+    {
+      "key": "166E33214ABF4B7CF72B3C8C6C9D4B4B",
+      "orig": "...Guess that fits.",
+      "trans": "……确实挺贴切的。"
+    },
+    {
+      "key": "53CEEB3C48EE36EA8326DF95081DE385",
+      "orig": "When you moved in, did you bring anyone else with you?",
+      "trans": "你搬进来的时候，还带了别人一起吗？"
+    }
+  ],
+  "Data/Dialogue/DS_Guard_GreenGate": [
+    {
+      "key": "9B5457094B6F53EFECDF8C86ABE29448",
+      "orig": "Why not?",
+      "trans": "为什么不行？"
+    },
+    {
+      "key": "0E38CEFD420621203AD0D6A5D9724EF5",
+      "orig": "Uhh... Not allowed to say.",
+      "trans": "呃……上头不让说。"
+    },
+    {
+      "key": "8E8BC98E4E7D7FA256DD3BB437E43AFA",
+      "orig": "Sorry, buddy-boy, ain't no coming this way.",
+      "trans": "抱歉了老弟，这条路不能往里走。"
+    },
+    {
+      "key": "12839AC34A154F7807E5E4A9A2A321CC",
+      "orig": "Bye.",
+      "trans": "再见。"
+    },
+    {
+      "key": "EF44FCF3494FB50102A0968944DB3719",
+      "orig": "Tell Cissy I said hi.",
+      "trans": "替我向茜茜问声好。"
+    },
+    {
+      "key": "8F6410874058ABCB5AC086B858D05614",
+      "orig": "You sure you want to piss me off?",
+      "trans": "你确定要惹我生气？"
+    },
+    {
+      "key": "DE1E92754137960A363D4080E56C64EE",
+      "orig": "Alright, geez, sorry, buddy. On the off-chance anything makes it through the red-zone gate, we're to stop any freaks... I mean, supernaturals coming through.",
+      "trans": "行行行，哎呀，抱歉老弟。上面吩咐了，万一红区大门那边真漏了什么东西过来，我们得拦住所有怪胎……我是说，超自然生物。"
+    },
+    {
+      "key": "EC6D26004C2BDAD4FD4A558FF96EAEE2",
+      "orig": "And you consider me a monster?",
+      "trans": "所以你也把我当怪物？"
+    },
+    {
+      "key": "9F4DCD2C47E45E52B1505DB894182BA6",
+      "orig": "I mean... yeah? You ain't human, buddy. And I don't want to explain to the Newfield reps why what remains of Bellemort had their brains eaten.",
+      "trans": "我是说……难道不是吗？老弟，你又不是人类。我可不想跟纽菲尔德的代表解释，为什么贝尔莫特剩下的这点活人脑子都被啃光了。"
+    },
+    {
+      "key": "53389F7E4FFF02B58E646F9A8435EA5F",
+      "orig": "I don't eat brains. I don't even think the actual zombies eat brains.",
+      "trans": "我不吃脑子。我甚至觉得连真正的丧尸都不吃脑子。"
+    },
+    {
+      "key": "7EDCA1C64C9D0C40662C78BB4C730363",
+      "orig": "Alright, pal, whatever you say.",
+      "trans": "行吧哥们，你说啥就是啥。"
+    },
+    {
+      "key": "B87064234165FD97B2018FB876664F0A",
+      "orig": "Fine.",
+      "trans": "行吧。"
+    },
+    {
+      "key": "1FCFEE3242A2F281B2E0D6AED4B79F27",
+      "orig": "Supernaturals?",
+      "trans": "超自然生物？"
+    },
+    {
+      "key": "9A18FC1D413FD1CC542DC481400D9A3C",
+      "orig": "You know... things that are... Super Natural. Like you.",
+      "trans": "你懂的……就是那些……很超自然的东西。比如你。"
+    },
+    {
+      "key": "A74A4EC44B4DD2189C20358EB81AFE38",
+      "orig": "...Right. Message recieved.",
+      "trans": "……行，我明白了。"
+    },
+    {
+      "key": "4E4F0EF742C81D048E66D89A74A6518F",
+      "orig": "What's there left of Bellemort?",
+      "trans": "贝尔莫特现在还剩什么？"
+    },
+    {
+      "key": "F288761049F2E188A911CFA26AFD4870",
+      "orig": "Not much. Mostly hunters, but there are some displaced families here and there.",
+      "trans": "没剩多少了。大多是猎人，不过零零散散也还有些流离失所的家庭。"
+    },
+    {
+      "key": "69805CEC4EA286575FD960A1EA235A10",
+      "orig": "Why haven't they left?",
+      "trans": "他们为什么不离开？"
+    },
+    {
+      "key": "E1F8A4354D22FEC5DB9C3191D03BA984",
+      "orig": "I see.",
+      "trans": "原来如此。"
+    },
+    {
+      "key": "91FD706A41AEE41AFD9C29B1C3F79143",
+      "orig": "Beats me. Rent, I guess? Cost of living is at an all time low... In more ways than one.",
+      "trans": "鬼知道。大概是因为房租吧？这儿的生活成本倒是跌到历史最低了……方方面面都是。"
+    },
+    {
+      "key": "9EE065CA4B24A4DC2AA6EB809D6A3C3F",
+      "orig": "Seems lively over there.",
+      "trans": "那边看着挺热闹啊。"
+    },
+    {
+      "key": "C10C9D004321CAF196EB26ABA6E7FA49",
+      "orig": "Try rowdy. Those fellas give me a headache, I swear.",
+      "trans": "简直是吵翻天。那帮家伙闹得我头都要炸了，说真的。"
+    },
+    {
+      "key": "E689985242325CDBDC2BB7B0C000F737",
+      "orig": "We're next to a saloon.",
+      "trans": "咱们旁边可就是酒馆。"
+    },
+    {
+      "key": "A737FA1047A597C125257E86695A74F9",
+      "orig": "I mean... yeah. You're allowed to be rowdy in there. It's contained. I swear some of these guys live like it's the last day of their lives.",
+      "trans": "话是这么说……在里头闹腾倒也行，反正圈在里面。我发誓有些家伙活得简直像明天就要死了一样。"
+    },
+    {
+      "key": "F337B3934CB0320D826EFFB5468FD522",
+      "orig": "...Yeah.",
+      "trans": "……是啊。"
+    },
+    {
+      "key": "31A47855430BF3EA910CD2A2322DCE09",
+      "orig": "The Shadow Queen is dead. Why are you still here?",
+      "trans": "暗影女王已经死了，你怎么还在这儿守着？"
+    },
+    {
+      "key": "1A49DABB4F1E298C633FD3BEF75FE5AC",
+      "orig": "Orders, pal. Not much I can do about that.",
+      "trans": "军令如山啊哥们，我也没办法。"
+    },
+    {
+      "key": "96E239454135E35B744C82975229205C",
+      "orig": "Orders from who? Cissy?",
+      "trans": "谁的命令？茜茜？"
+    },
+    {
+      "key": "4F5EAE9E4D1C3B822832EDB47FEB334D",
+      "orig": "Newfield. Buddy-boy here is moving up in the world.",
+      "trans": "纽菲尔德。咱老弟我现在可是高升了。"
+    },
+    {
+      "key": "3B7009854A6E1CE382A35790CC875BD2",
+      "orig": "Nice. But why is Newfield interested in stopping people from leaving?",
+      "trans": "不错嘛。不过纽菲尔德干嘛要拦着人不让出去？"
+    },
+    {
+      "key": "3FD386EC4E06D81A493E51995940661B",
+      "orig": "Oh, people can leave. I just need to stay at my post.",
+      "trans": "哦，别人是可以走，我只是得一直守在岗位上。"
+    },
+    {
+      "key": "FD194446416B6C4ECEBCAB9782953DD4",
+      "orig": "So, can I leave?",
+      "trans": "那我能出去吗？"
+    },
+    {
+      "key": "8267A0B7412CB3603155D1AB678BAAF8",
+      "orig": "Uhh... that's a bit more complicated. You have a handler now, right? As a Newfield asset.",
+      "trans": "呃……这就有点复杂了。你现在不是有对接人了吗？作为纽菲尔德的“资产”。"
+    },
+    {
+      "key": "4AF9442641D0B8CF5215EEBC929DF840",
+      "orig": "Handler, huh?",
+      "trans": "对接人，哼？"
+    },
+    {
+      "key": "99660BC14EA4CEFCB9CFFD9D5FE8D3D4",
+      "orig": "Not to make it sound like you're someone's dog or somethin'. Haha.",
+      "trans": "倒不是说你像谁养的狗之类的。哈哈。"
+    },
+    {
+      "key": "59A0529A49ECE18DEBB7A89E728BB88E",
+      "orig": "You're not very good at talking to people, are you?",
+      "trans": "你不太擅长跟人打交道吧？"
+    },
+    {
+      "key": "84ECC87C433EFC3D0547A7BD90E0ED5E",
+      "orig": "I... no? Guess not.",
+      "trans": "我……嗯，大概确实不太擅长。"
+    },
+    {
+      "key": "2222704D479FC944EEE1B7ABBEF90FCE",
+      "orig": "An asset? Is that what Rupert's been calling me?",
+      "trans": "资产？鲁珀特平时就是这么称呼我的？"
+    },
+    {
+      "key": "BF5325164A24F2C295F994831656FC61",
+      "orig": "No, he's been calling you his colleague. Truthfully? I can't imagine Newfield's too keen on you just wandering off.",
+      "trans": "没有，他一直管你叫同事。说实话？我觉得纽菲尔德肯定不太乐意让你就这么随便乱跑。"
+    },
+    {
+      "key": "0ACECE0E4F48B171B5D4FA9994EE447B",
+      "orig": "So you're telling me I'm on a leash?",
+      "trans": "所以你的意思是，我被拴上项圈了？"
+    },
+    {
+      "key": "D54AD11E4236FF06F36CE48A54448774",
+      "orig": "I didn't... Buddy, I don't know what to say here.",
+      "trans": "我没……老弟，这话我真没法接。"
+    },
+    {
+      "key": "BFBF0C1A4307CE9C154EC983E0B59286",
+      "orig": "Nevermind.",
+      "trans": "算了。"
+    },
+    {
+      "key": "33D4E09C4579D5A11044D39193B5FF84",
+      "orig": "I'm working with Rupert because I want to. Not because anyone can stop me. Got it?",
+      "trans": "我跟鲁珀特合作是因为我乐意，不是因为谁拦得住我。明白了吗？"
+    },
+    {
+      "key": "953402C54949F60A372C09807D6022E3",
+      "orig": "Buddy, I'm just some loud-mouthed guard. You shouldn't take me so seriously.",
+      "trans": "老弟，我就是个嘴碎的守卫，别把我的话太当真。"
+    },
+    {
+      "key": "7BD4F8BD419B0B1B62041C8324BB411B",
+      "orig": "It's fine. I know you mean well.",
+      "trans": "没事，我知道你没有恶意。"
+    },
+    {
+      "key": "005C7FCF45B57652F68A14A5145B2E0E",
+      "orig": "Sorry, buddy. For what it's worth, we're all happy you took care of that monstrous witch. Maybe the guys over at the red zone can breathe a little.",
+      "trans": "抱歉啊老弟。不管怎么说，大家都很高兴你解决掉那个怪物女巫。说不定红区那边的弟兄也能稍微喘口气了。"
+    }
+  ],
+  "Data/Dialogue/DS_Guard_GreenGate2": [
+    {
+      "key": "8E8BC98E4E7D7FA256DD3BB437E43AFA",
+      "orig": "Not in the mood.",
+      "trans": "没心情闲聊。"
+    },
+    {
+      "key": "CE7991F9406D6D5236490099F31A3CC9",
+      "orig": "What's it like in Bellemort right now?",
+      "trans": "贝尔莫特现在外面什么情况？"
+    },
+    {
+      "key": "216456754FAF37B08F55CA93AC82CB4B",
+      "orig": "I ain't the weather forecast, go bug 'buddy-boy' over there and let me stare at nothin' in peace.",
+      "trans": "我又不是天气预报，去烦那边那个“老弟”吧，别打扰我发呆。"
+    },
+    {
+      "key": "EC5D3E6449F551DB08B168B1A6CABBAE",
+      "orig": "Bye.",
+      "trans": "再见。"
+    },
+    {
+      "key": "122D718E4590DB75E41DB8AB1F49EFE4",
+      "orig": "See you around.",
+      "trans": "回头见。"
+    }
+  ],
+  "Data/Dialogue/DS_Guard_RedGate": [
+    {
+      "key": "93F8EB8F491E0A8A727E10B68489B728",
+      "orig": "This is the red-zone, skull-face. Unless you're comin' through with the egghead, you're not goin' anywhere.",
+      "trans": "这里是红区，骷髅脸。除非你跟着那个书呆子一起，否则哪儿也别想去。"
+    },
+    {
+      "key": "0E61BF0743C1515E4E89C9A1C11632F9",
+      "orig": "Does anything ever make its way through?",
+      "trans": "平时会有东西从这儿闯过去吗？"
+    },
+    {
+      "key": "9B5457094B6F53EFECDF8C86ABE29448",
+      "orig": "What's with all the armed guards?",
+      "trans": "怎么安排了这么多武装守卫？"
+    },
+    {
+      "key": "0E38CEFD420621203AD0D6A5D9724EF5",
+      "orig": "You as dumb as you look, worm brain? The Saloon is an outpost for Newfield to supply grunts like us. If it falls, this whole artifact hunt goes straight to hell.",
+      "trans": "你脑子真跟长相一样蠢吗，虫脑子？酒馆是纽菲尔德给我们这些大头兵补给的前哨站。要是这儿失守了，整场神器搜寻就全完了。"
+    },
+    {
+      "key": "8C650B654B41C242910552B4F0B857F7",
+      "orig": "If I'm bein' honest, no, not really. It's almost like there's some kind of... invisible wall keeping the creeps out. Well, except you, of course.",
+      "trans": "老实说，还真没有。就好像有堵……看不见的空气墙把那些怪物挡在了外头。嗯，当然，你除外。"
+    },
+    {
+      "key": "08F03D6346608FCDB26471B8602346C8",
+      "orig": "Do you work for Newfield?",
+      "trans": "你是替纽菲尔德干活的吗？"
+    },
+    {
+      "key": "FD4F9CC24A559D586C0B4290EDFC3CB2",
+      "orig": "Why are you being so hostile?",
+      "trans": "你干嘛这么冲？"
+    },
+    {
+      "key": "8E8BC98E4E7D7FA256DD3BB437E43AFA",
+      "orig": "Red-zone, no comin' through unless you got company, Zombo.",
+      "trans": "红区重地，没人带着不准过，丧尸。"
+    },
+    {
+      "key": "38D42CCC44E23CCA35ABD6B95428FF78",
+      "orig": "Pfft. I wish. We work for Cissy, who pays us for our services.",
+      "trans": "切，我倒是想。我们替茜茜卖命，她按劳付酬。"
+    },
+    {
+      "key": "9B0125C244732C45F94D8297E8D9B105",
+      "orig": "Gonna cry? Come on, seriously? Look at you. If you weren't with that Newfield rep, I'd gun you down here and now. We don't cotton to freaks around these parts.",
+      "trans": "怎么，要哭了？拜托，认真的吗？瞧瞧你那副尊容。要不是看在那个纽菲尔德代表的份上，我现在就一枪崩了你。我们这地方可不待见怪胎。"
+    },
+    {
+      "key": "12839AC34A154F7807E5E4A9A2A321CC",
+      "orig": "Bye.",
+      "trans": "再见。"
+    },
+    {
+      "key": "EF44FCF3494FB50102A0968944DB3719",
+      "orig": "Get goin'.",
+      "trans": "赶紧滚蛋。"
+    },
+    {
+      "key": "690D9FBC450CAFD86A8519AF4CAEE7B1",
+      "orig": "Artifact hunt?",
+      "trans": "神器搜寻？"
+    },
+    {
+      "key": "5BD25554441E8024BBB92C8ADC9C3CE8",
+      "orig": "I see.",
+      "trans": "明白了。"
+    },
+    {
+      "key": "BCBC3FB7468788DBCB94FD99DBEFE459",
+      "orig": "Everyone and their grandma wants a piece of the gold rush. None of them realize that the gold rush also wants a piece of them.",
+      "trans": "现在阿猫阿狗都想来这场淘金热里分一杯羹，却没一个意识到这股热潮也想咬下他们一块肉。"
+    },
+    {
+      "key": "BE09A08F48BFD43C5A8BF59C8A964483",
+      "orig": "You're not gonna join in?",
+      "trans": "你不打算掺一脚？"
+    },
+    {
+      "key": "667FDEAC4324388DC442969619CFE670",
+      "orig": "Huh...",
+      "trans": "哼……"
+    },
+    {
+      "key": "98A988EF4DB5695A74F73E84D734AF42",
+      "orig": "Fuck no.",
+      "trans": "去他妈的，才不。"
+    },
+    {
+      "key": "D7FBAC06475433CD910E02BE6865CEB5",
+      "orig": "Well, if it isn't the Revenant. What's up?",
+      "trans": "哟，这不是亡魂归来者嘛。有什么事？"
+    },
+    {
+      "key": "2ED271544D14D4EC1CE8B2B03FBA4B62",
+      "orig": "The Shadow Queen is dead.",
+      "trans": "暗影女王死了。"
+    },
+    {
+      "key": "2B2F554645C9D4A0621797BBDF500387",
+      "orig": "I heard. Looks like the theory that you were a pawn of hers turned out to be false, huh?",
+      "trans": "我听说了。看来之前有人猜你是她手下走狗的流言不攻自破了，嗯？"
+    },
+    {
+      "key": "793ACA9F449BD126DFE14EB7255859E2",
+      "orig": "You thought that?",
+      "trans": "你也这么想过？"
+    },
+    {
+      "key": "5DECC5774AF866BFFA0FF5BC81C727C5",
+      "orig": "Eh... It doesn't really matter, does it?",
+      "trans": "呃……这重要吗？"
+    },
+    {
+      "key": "5CB02B554A1D8BD22BFAB1BB5AAB270D",
+      "orig": "You're a lot friendlier than before.",
+      "trans": "你比以前友善多了啊。"
+    },
+    {
+      "key": "BEEE31B8422A25C5425D9FBE17891B0F",
+      "orig": "Don't get me wrong. You're still a freak. But you're our freak.",
+      "trans": "别误会，你依然是个怪胎。不过你是咱们自己这边的怪胎。"
+    },
+    {
+      "key": "B129790C4CBE849C66A604AD43664C63",
+      "orig": "So you're still guarding the gate, huh?",
+      "trans": "所以你还在守大门啊？"
+    },
+    {
+      "key": "7439A9414DF0F646978B9FBFA65586B5",
+      "orig": "Yeah, I am. Fewer monsters still means there are monsters.",
+      "trans": "是啊，还在守。怪物变少了也不代表没有怪物。"
+    },
+    {
+      "key": "3B03526946F16CAF416CB29DCA25C0DD",
+      "orig": "I thought you said they never came this far?",
+      "trans": "我记得你说过它们从来没跑这么远过？"
+    },
+    {
+      "key": "524787C348F8A88280BDD5BB0254D0C8",
+      "orig": "No, but it's the best way to justify my pay.",
+      "trans": "是没有，但这是拿这份薪水最好的理由。"
+    },
+    {
+      "key": "DE0766AC4A24A406C82BFABFC75EAE38",
+      "orig": "Good to know.",
+      "trans": "算你实诚。"
+    }
+  ],
+  "Data/Dialogue/DS_Molly": [
+    {
+      "key": "C46743B547BE8FFA21DE1288D5C99105",
+      "orig": "Well, well, well... Hello there, handsome.",
+      "trans": "哎呀呀……你好呀，大帅哥。"
+    },
+    {
+      "key": "E5385E3640C1370ED8F8E496D3308F82",
+      "orig": "Handsome?",
+      "trans": "大帅哥？"
+    },
+    {
+      "key": "21AD297A4B3F919FA9882C90A6264069",
+      "orig": "Hi.",
+      "trans": "你好。"
+    },
+    {
+      "key": "6B1C52564E16AC3B99BE9BA8B5B5E377",
+      "orig": "I was not expecting that voice.",
+      "trans": "没想到你的声音是这样的。"
+    },
+    {
+      "key": "0DD67CC94066B2EDF838A9AB9AD0C9D8",
+      "orig": "...And goodbye.",
+      "trans": "……那再见。"
+    },
+    {
+      "key": "E88A80BE41D91A5DB6D4249599087173",
+      "orig": "Hey, wait...! What's the rush, green boy?",
+      "trans": "哎，等等……！急什么呀，绿皮小哥？"
+    },
+    {
+      "key": "19D879BF4A69DFBD049F368321DD7B91",
+      "orig": "I have many ways of surprising people...",
+      "trans": "我让人意外的地方可多着呢……"
+    },
+    {
+      "key": "1AE592824C560331CD49FD85AC4593DA",
+      "orig": "Tall, brooding... dead. Very handsome.",
+      "trans": "高大、阴郁……死气沉沉。非常帅气嘛。"
+    },
+    {
+      "key": "698A98D34DEEAF4468CB7583B1D932D4",
+      "orig": "You're kinda freakin' me out.",
+      "trans": "你让我有点毛骨悚然的。"
+    },
+    {
+      "key": "07D94B4B47BE45EA9F5C058D30D51EB0",
+      "orig": "Well, I'm flattered.",
+      "trans": "那我可真受宠若惊。"
+    },
+    {
+      "key": "5B7F65584A339269E693C89A582CDE7A",
+      "orig": "Hmm... very... civilized, aren't you?",
+      "trans": "嗯……你还挺……斯文的嘛，是不是？"
+    },
+    {
+      "key": "61B7C9614699BA4381A3F496D7D48517",
+      "orig": "What can I say? I was raised a gentleman.",
+      "trans": "怎么说呢？我从小受的可是绅士教育。"
+    },
+    {
+      "key": "2350BA4646B4EC0A140ED2B3F587D9B0",
+      "orig": "But I bet you're not gentle at all, are you?",
+      "trans": "但我打赌你骨子里一点也不温柔，对吧？"
+    },
+    {
+      "key": "5E831FD848DBDFE4BFC436BAFFD9A298",
+      "orig": "And flattered you should be.",
+      "trans": "你确实该受宠若惊。"
+    },
+    {
+      "key": "924FE73146C58441688CC194BA02DF6D",
+      "orig": "Oh, you're back. Finally gonna talk to me or are you gonna be a greenie meanie?",
+      "trans": "哦，你回来啦。这回总算肯跟我聊聊了，还是打算继续当个冷酷绿大个？"
+    },
+    {
+      "key": "9217759740ACFBAD1ADD309B867DF07D",
+      "orig": "You're comin' off a bit strong.",
+      "trans": "你这也太主动了吧。"
+    },
+    {
+      "key": "50A1E88E4C5D171B80E8AF8066FB0F01",
+      "orig": "Hehehehe....",
+      "trans": "呵呵呵呵……"
+    },
+    {
+      "key": "8484A08B4FCB693A64D7609A2AFAC001",
+      "orig": "My name is Molly. People call me 'Mumbling Molly'. ",
+      "trans": "我叫莫莉。大家都叫我“喃喃莫莉”。"
+    },
+    {
+      "key": "2CBC11624F018D7158050FAA44871C92",
+      "orig": "Why do they call you that?",
+      "trans": "大家为什么这么叫你？"
+    },
+    {
+      "key": "852232344114FAA5DD80E9ABE46C755D",
+      "orig": "Right... Nice to meet you Molly.",
+      "trans": "好吧……很高兴认识你，莫莉。"
+    },
+    {
+      "key": "B02BD0844413F9081C08B898CE7C17A9",
+      "orig": "Who knows?",
+      "trans": "谁知道呢？"
+    },
+    {
+      "key": "35A8B7814135CC29FB73CF82B5A6CB01",
+      "orig": "You do?",
+      "trans": "你不知道？"
+    },
+    {
+      "key": "EBC8CB4B45B4945CF7527A96B34AEC87",
+      "orig": "Hehehehe....",
+      "trans": "呵呵呵呵……"
+    },
+    {
+      "key": "0BDFFF2F48CA2A573D035382526DE713",
+      "orig": "Likewise, Richard 'The Revenant' Vermont...",
+      "trans": "彼此彼此，理查德·“亡魂归来者”·佛蒙特……"
+    },
+    {
+      "key": "1C0AF528474E683C4EBB2096E642E90F",
+      "orig": "Word travels fast.",
+      "trans": "消息传得真快。"
+    },
+    {
+      "key": "A5ADB4AD41D22B406C2F0E9EB58F37EE",
+      "orig": "You know me?",
+      "trans": "你认识我？"
+    },
+    {
+      "key": "910CC456430406D39AFD03B23BD9524E",
+      "orig": "Let's just cut to the chase.",
+      "trans": "咱们直接进入正题吧。"
+    },
+    {
+      "key": "FDFF6B6D4330CF9A0200EBA5E82F0F05",
+      "orig": "Mhm...",
+      "trans": "嗯哼……"
+    },
+    {
+      "key": "4E1036E94FBB680C349F0FBD97C40F5A",
+      "orig": "Especially when the word is spoken from the other side of the room.",
+      "trans": "尤其是当有人从房间另一头就听见的时候。"
+    },
+    {
+      "key": "35243AF54E7DD7ADED30DEB3CF87C6B3",
+      "orig": "Oh, so you don't like... foreplay?",
+      "trans": "哦，原来你不喜欢……前戏呀？"
+    },
+    {
+      "key": "47E394E341EFBF3389E49AA88B5EBDFD",
+      "orig": "What the hell?",
+      "trans": "搞什么鬼？"
+    },
+    {
+      "key": "59219D904C1B2F6DC085EBB8C09F1D0E",
+      "orig": "Yeah, sure.",
+      "trans": "行吧，随你。"
+    },
+    {
+      "key": "6564AC254ED20F66363216B75CE5A8B7",
+      "orig": "Alright, smartass.",
+      "trans": "行了，少贫嘴。"
+    },
+    {
+      "key": "4ED44DFF4A3FE9EA53F768BCC1B67017",
+      "orig": "Hehehehe....",
+      "trans": "呵呵呵呵……"
+    },
+    {
+      "key": "C50B045E46054D930A49FBA8069FCB8F",
+      "orig": "It's my job to stay informed. That and working minor miracles.",
+      "trans": "打听消息本来就是我的工作，外加施展点小奇迹。"
+    },
+    {
+      "key": "574115F04334B60CFA9239BAC14255BB",
+      "orig": "I'm an Alchemist. Freelance, despite what mister-monocle-even-though-it's-no-longer-in-fashion would tell you.",
+      "trans": "我是个炼金术士。自由职业的那种——虽然那个都什么年代了还戴单片眼镜的先生可能不会这么跟你说。"
+    },
+    {
+      "key": "084911834EA8E73C9DADE894E38A5EAF",
+      "orig": "An Alchemist?",
+      "trans": "炼金术士？"
+    },
+    {
+      "key": "7C9C7D684DBABCB5C04D188247B3F039",
+      "orig": "Yes... potions, elixirs, turning lead into gold...",
+      "trans": "没错……魔药、灵药、点铅成金……"
+    },
+    {
+      "key": "6C5FF47F4442BE0AE50176BB05242E84",
+      "orig": "I can brew you things, if you'd like. Or, if you're feeling a little adventurous, I can read your fortune.",
+      "trans": "你要是愿意，我可以帮你调配点药剂。或者，如果你手痒想冒点险，我也可以帮你占卜运势。"
+    },
+    {
+      "key": "904B45DD4BFFD6D04F61EDAC43C30F42",
+      "orig": "So, you're a witch?",
+      "trans": "这么说，你是个女巫？"
+    },
+    {
+      "key": "23DC9FDD40046A77D0D423AD2F05BE72",
+      "orig": "So you're a wizard.",
+      "trans": "这么说，你是个巫师。"
+    },
+    {
+      "key": "F745C648421325ACDDBFC5B4B13725AD",
+      "orig": "So, you're a kook.",
+      "trans": "这么说，你是个神棍。"
+    },
+    {
+      "key": "C7802D824F186C125A3514987399279E",
+      "orig": "Yes... any one of those options if that's what turns you on.",
+      "trans": "是啊……只要能让你兴奋，你想叫我哪种都行。"
+    },
+    {
+      "key": "9B73C8324A54611DE1CC83B5D5E981E7",
+      "orig": "Huh?",
+      "trans": "啊？"
+    },
+    {
+      "key": "85A7E38F41350D66418A9FB8FD81D425",
+      "orig": "Pay it no mind.",
+      "trans": "别在意。"
+    },
+    {
+      "key": "4F714BFA44FE0312DB5F03BFDC691E2B",
+      "orig": "Whenever you feel like having your future read... and maybe getting cursed in the process... just come by... Say hi.",
+      "trans": "什么时候想算算前程……顺便可能挨个诅咒什么的……随时过来打声招呼。"
+    },
+    {
+      "key": "E515A4334FCE7D65A54BFEB5CA0A20A0",
+      "orig": "I'll always be happy to see you, Richipoos.",
+      "trans": "我随时都欢迎你，小理查宝贝。"
+    },
+    {
+      "key": "B1DDA3A241F54651251E0AAF2F1797B8",
+      "orig": "Ah, Richard... What can I do you for?",
+      "trans": "啊，理查德……今天需要我为你效劳什么？"
+    },
+    {
+      "key": "17C7218A42BB54E0E992B78BD1C5CEF6",
+      "orig": "Need something, handsome?",
+      "trans": "需要点什么吗，大帅哥？"
+    },
+    {
+      "key": "9F8630254F425A473E16F6B4652C2C2E",
+      "orig": "My fortune?",
+      "trans": "算算我的运势？"
+    },
+    {
+      "key": "A4A549B64C58FBC09B63AEAC486A61FD",
+      "orig": "Mhm. See what the stars have in store for you. Maybe even... nudge them a little.",
+      "trans": "嗯哼。看看星辰为你安排了什么。说不定还能……稍微拨动一下它们。"
+    },
+    {
+      "key": "E6497F9B4B0761D819EF609171C03785",
+      "orig": "Though, there may be downsides.",
+      "trans": "不过嘛，可能会有点副作用。"
+    },
+    {
+      "key": "BACF6B904605ED04B0D2EF96F45B37E6",
+      "orig": "What kind of downsides?",
+      "trans": "什么副作用？"
+    },
+    {
+      "key": "1AE7E0AC43E12A2DD476C39AEB083075",
+      "orig": "...No idea...",
+      "trans": "……我也不知道……"
+    },
+    {
+      "key": "7C2876374A1C645B0F0FECB7C60BEF49",
+      "orig": "Options?",
+      "trans": "哪种都行？"
+    },
+    {
+      "key": "5B9E43C043B43804A884D78A62EDF65E",
+      "orig": "Turns me on?",
+      "trans": "让我兴奋？"
+    },
+    {
+      "key": "A7E856ED4C02377F60C58AAB05CF72C9",
+      "orig": "Tell me again how this... divination stuff works...",
+      "trans": "再跟我讲讲你这……占卜到底是怎么回事……"
+    },
+    {
+      "key": "B899C8C54BFBA9D9F9A0BAB2EC8E7988",
+      "orig": "Oh, well that's simple. You probably wouldn't understand it, though.",
+      "trans": "哦，那很简单呀。不过说了你大概也听不懂。"
+    },
+    {
+      "key": "608E1F214E35E0D5DEEF6FA363C34D15",
+      "orig": "Try me.",
+      "trans": "试试看呗。"
+    },
+    {
+      "key": "0D67E59B4A199B03FB28E79F36714DA0",
+      "orig": "You're so cute when you're cocky.",
+      "trans": "你装腔作势的样子真可爱。"
+    },
+    {
+      "key": "FF9975E642726BDC2AE4D3A2561E694A",
+      "orig": "Don't call me cute.",
+      "trans": "别叫我可爱。"
+    },
+    {
+      "key": "0D89428A402E94BD1C5256911813F3B7",
+      "orig": "Now he's getting embarrassed~",
+      "trans": "哎呀，他还害羞了呢～"
+    },
+    {
+      "key": "1BB53F7E43010B4407202C99C408A601",
+      "orig": "Just tell me, dammit.",
+      "trans": "少废话，快说。"
+    },
+    {
+      "key": "56B9FC064F0698261AD0A88ED3DDDD57",
+      "orig": "Why? You gonna pounce me? Teach me who's boss~?",
+      "trans": "怎么？你要扑上来吗？教教我谁才是老大～？"
+    },
+    {
+      "key": "02996A6643EB15E59040E89C7F5AAA01",
+      "orig": "Could you shut the fuck up?",
+      "trans": "你能闭嘴吗？"
+    },
+    {
+      "key": "1EFE907C4386F72D596213B18996B084",
+      "orig": "Yeah, sure, I'm adorable. How does it work?",
+      "trans": "行行行，我可爱死了。到底怎么弄？"
+    },
+    {
+      "key": "B0B03732499E9BC653BADD9117C16E01",
+      "orig": "You're right. I won't. But what can I expect if I let you do that?",
+      "trans": "你说得对，我不闹了。不过我要是让你算，会有什么结果？"
+    },
+    {
+      "key": "F48C3C2543BC6DD26F186381590A7326",
+      "orig": "Well, I'll perform a ritual and... poof!",
+      "trans": "很简单，我举行一个仪式，然后……噗！"
+    },
+    {
+      "key": "66C96EDF4CD2795732E10197A0D616CA",
+      "orig": "...poof?",
+      "trans": "……噗？"
+    },
+    {
+      "key": "1A672F2B48F9FABCFDA98197FAC841EC",
+      "orig": "We can shift the stars in your favor... so long as you're prepared for the consequences of messing with the natural order.",
+      "trans": "我们可以把星象拨向对你有利的方向……只要你做好心理准备，承受扰乱自然秩序的代价。"
+    },
+    {
+      "key": "60E3311B4B0249EDEEE21BAD6C9984F8",
+      "orig": "Those consequences being?",
+      "trans": "代价具体是指？"
+    },
+    {
+      "key": "51ACABB049BC9B3DDEE8A89D6D526997",
+      "orig": "A curse.",
+      "trans": "一道诅咒。"
+    },
+    {
+      "key": "62D9500D452191FECDC1798634A6F0BC",
+      "orig": "You know, never mind. I'm not interested.",
+      "trans": "算了，我没兴趣。"
+    },
+    {
+      "key": "94B8A9344E5592BB2D0FDCB8D034EB41",
+      "orig": "Aww... don't pout.",
+      "trans": "哎呀……别撅嘴嘛。"
+    },
+    {
+      "key": "B7EC0FF840E5096FAD910F91F4F050A1",
+      "orig": "The natural order?",
+      "trans": "自然秩序？"
+    },
+    {
+      "key": "C1D92CA14D89E6D78F13E082B3E3A522",
+      "orig": "Well... I guess the wording is a bit funny huh? You're very... supernatural.",
+      "trans": "嗯……这个词用在你身上确实有点滑稽，对吧？毕竟你本身就够……超自然的了。"
+    },
+    {
+      "key": "DB09987D40C129837501AB9E7D76224A",
+      "orig": "I'll do more than that if you keep playing around.",
+      "trans": "你再这样调戏我，我可不止扑上来那么简单。"
+    },
+    {
+      "key": "11ACDB3942730957AD5C9B8EF95B185A",
+      "orig": "Hehe... Is it just me or is it gettin' kinda hot in here?",
+      "trans": "呵呵……是我错觉，还是这屋里突然有点燥热起来了？"
+    },
+    {
+      "key": "8CB908244A4C7A01A1FB25808F00B6D4",
+      "orig": "Well... I could, but then I wouldn't be able to read your future.",
+      "trans": "唔……我是可以闭嘴啦，不过那样我就没法帮你占卜未来了。"
+    },
+    {
+      "key": "1DD144C64612142528C5D3BFB43B1326",
+      "orig": "Supernatural, huh? Is there a supernatural order?",
+      "trans": "超自然是吧？那还有“超自然秩序”吗？"
+    },
+    {
+      "key": "B59768BB4FF63302D5E3758786707974",
+      "orig": "Yes. It's part of the natural order.",
+      "trans": "有啊。那也是自然秩序的一部分。"
+    },
+    {
+      "key": "86BEC8FA41E8038D1FB09286DF22133B",
+      "orig": "...Never mind.",
+      "trans": "……算了。"
+    },
+    {
+      "key": "21E8E0A5410AFCF4F38B7AB2178C6F0E",
+      "orig": "I'm already shirtless.",
+      "trans": "我本来就没穿衣服。"
+    },
+    {
+      "key": "249132094D0CDC2A280FCB9690089F93",
+      "orig": "That you are... that you are...",
+      "trans": "确实……确实是这样呢……"
+    },
+    {
+      "key": "EB6C45674745C4451CAC239B1823AAA3",
+      "orig": "Eheh.... umm... anyway.",
+      "trans": "呃呵……嗯……不管怎样。"
+    },
+    {
+      "key": "A42128E14600D28842367A8D39D1F4BB",
+      "orig": "I'm tired of this.",
+      "trans": "我受够了。"
+    },
+    {
+      "key": "06C883D4429DBBA98820988702B261FB",
+      "orig": "Fine... Can you just tell me about divination?",
+      "trans": "行吧……你就直接跟我说说占卜的事行吗？"
+    },
+    {
+      "key": "C6D71A3E48DF3B795605B2B9D0FA0748",
+      "orig": "So you... brew stuff?",
+      "trans": "所以你还会……调制药水？"
+    },
+    {
+      "key": "8AAE09D1486913A6251FCB966885E6E0",
+      "orig": "I brew elixirs, potions, toxins... concoctions. ",
+      "trans": "我调配灵药、魔药、毒剂……各种合剂。"
+    },
+    {
+      "key": "E0D6153140946A8E9A689FADE69D3E2E",
+      "orig": "Concoctions. Right.",
+      "trans": "合剂，懂了。"
+    },
+    {
+      "key": "B9DC1E164BCBF2365CED3E90F7C58706",
+      "orig": "If you'd like, I can make some for you. I think you'll find them quite... effective... temporarily.",
+      "trans": "你要是想要，我可以给你做点。我想你会发现它们相当……有效……虽然只是暂时的。"
+    },
+    {
+      "key": "629DE77747930DA37AD26C98C1F1D3C1",
+      "orig": "Temporary?",
+      "trans": "暂时的？"
+    },
+    {
+      "key": "55773C174FE3A5A05A9BA2920BBABEF5",
+      "orig": "What was that?",
+      "trans": "你刚才说什么？"
+    },
+    {
+      "key": "6F687AF44C33398250F696BCAD03A944",
+      "orig": "Oh, you heard that?",
+      "trans": "哦，你听见了呀？"
+    },
+    {
+      "key": "BBB73F794E03D94476DF1D9028F3A25B",
+      "orig": "My concoctions can give you abilities similar to those you'd get in artifacts... but it only lasts a little while. ",
+      "trans": "我的合剂能赋予你类似于神器的能力……但只能持续一小会儿。"
+    },
+    {
+      "key": "A06C409F4942ED22EEE4FFB867009B3E",
+      "orig": "What's the point in that?",
+      "trans": "那有什么意义？"
+    },
+    {
+      "key": "C8F98C7840630950214C559207887D6E",
+      "orig": "Sounds good.",
+      "trans": "听起来不错。"
+    },
+    {
+      "key": "02E975704368A47C52A8F68326E4E5DC",
+      "orig": "If you could be Superman for a few hours, you wouldn't take it?",
+      "trans": "如果你能当几个小时的超人，你会不想要吗？"
+    },
+    {
+      "key": "E08225E44C038A8287B01AB548D61220",
+      "orig": "Superman?",
+      "trans": "超人？"
+    },
+    {
+      "key": "F7F79F62444D8EE5D9C4509EE1C01F17",
+      "orig": "I knew you'd catch on quick. Let me know if you want any.",
+      "trans": "我就知道你一点就通。想要的时候随时告诉我。"
+    },
+    {
+      "key": "24E054D14339EF1DCF30A59785902830",
+      "orig": "I guess?",
+      "trans": "大概吧？"
+    },
+    {
+      "key": "A4958EE242712A452BBCE983302D2D49",
+      "orig": "No, that sounds like a scam.",
+      "trans": "不要，听着像骗局。"
+    },
+    {
+      "key": "CBA8F5C74C6D9588BB0F3CB34FC1DF6D",
+      "orig": "Scams are rarely so upfront, Richipoos. Some men would kill for my potions. Even if most can't handle them very well.",
+      "trans": "骗子可不会像我这么坦白，小理查。有些人为了抢我的药水连命都不要，哪怕大多数人根本消受不起。"
+    },
+    {
+      "key": "E6EF549D4F5C5DA668C67FA481AE3A6F",
+      "orig": "Hehehe... How funny.",
+      "trans": "呵呵呵……真有意思。"
+    },
+    {
+      "key": "C268B89D499061B560F67E9494C3A4A2",
+      "orig": "You're good at guessing, Richipoos. ",
+      "trans": "你猜得真准，小理查。"
+    },
+    {
+      "key": "9585BA904C31969D9401ACB942D6BE03",
+      "orig": "You'll be fine. You're practically made for alchemy.",
+      "trans": "你不会有事的。你的身体简直就是为炼金术而生的。"
+    },
+    {
+      "key": "0E547AEC4C9AB825CBB80993323E8DD4",
+      "orig": "What do you mean by that?",
+      "trans": "你这话什么意思？"
+    },
+    {
+      "key": "10E2E4DF4FAE2FD3AAC1DD98328FC31C",
+      "orig": "How long's a little while?",
+      "trans": "一小会儿是多久？"
+    },
+    {
+      "key": "E0B7ACAC42E4C8772B82DFA049B88BD4",
+      "orig": "I dunno.",
+      "trans": "我不知道。"
+    },
+    {
+      "key": "B78EEE044C0D1C4B8A52FA9F78673EDD",
+      "orig": "I need a Curse.",
+      "trans": "我想要一道诅咒。"
+    },
+    {
+      "key": "8B03F1F9405F42D0BACF44A96D184720",
+      "orig": "What have you got brewing?",
+      "trans": "你最近在熬什么药？"
+    },
+    {
+      "key": "28B328A841C6246102FE3ABCC12A4FA8",
+      "orig": "[Curse Menu]",
+      "trans": "[诅咒菜单]"
+    },
+    {
+      "key": "B8DA3A3E4B13CE725FE783AD3F5327E9",
+      "orig": "[Concoction Shop not available in current version]",
+      "trans": "[合剂商店在当前版本暂未开放]"
+    },
+    {
+      "key": "CF4BBBD24C2AB535B17C138721C62B7D",
+      "orig": "Oh?",
+      "trans": "哦？"
+    },
+    {
+      "key": "E314C5B840AC88112EC8BE8CFCC9995C",
+      "orig": "I'm shifting your fate, Richipoos. Not cursing you... on purpose.",
+      "trans": "我是在替你改命呢，小理查。才不是……故意诅咒你。"
+    },
+    {
+      "key": "06F742D1450FB3BF208FCEAED8FAF04E",
+      "orig": "You also said I'll get cursed in the process.",
+      "trans": "你刚才明明说过程中我会挨诅咒。"
+    },
+    {
+      "key": "8B83E872448B561013002F8593D92B61",
+      "orig": "Yeah, well I was right.",
+      "trans": "是啊，结果我还真说中了。"
+    },
+    {
+      "key": "590391C04AB09F93EB3E588CAC9EDADB",
+      "orig": "Still, it's... interesting that you refer to the whole thing as a curse when that's simply a side effect... Really illustrates what kind of person you are.",
+      "trans": "不过呢……诅咒明明只是个副作用，你却把整件事都叫成诅咒，这还挺耐人寻味的……真是充分说明了你是什么样的人。"
+    },
+    {
+      "key": "E76F3E4D49DC99DE37AF419DF7422A84",
+      "orig": "In what way?",
+      "trans": "怎么说？"
+    },
+    {
+      "key": "E5AFF9D34A65C994F513C08A0D3E562C",
+      "orig": "Hehehe...",
+      "trans": "呵呵呵……"
+    },
+    {
+      "key": "F980BC364F1C8889C2F2BCBE0067AD60",
+      "orig": "You're so negative...",
+      "trans": "你这人真消极……"
+    },
+    {
+      "key": "9DF70AD747FE3A1641085C92F6621C51",
+      "orig": "Let's just get on with it.",
+      "trans": "少废话，赶紧开始吧。"
+    },
+    {
+      "key": "429411E84EC0F6E9BE96F1B7DFF466B6",
+      "orig": "Okie dokie!",
+      "trans": "好嘞好嘞！"
+    },
+    {
+      "key": "846DDF5844B18C6E240822A9E9444B60",
+      "orig": "Look, you said it.",
+      "trans": "你看，这话是你自己说的。"
+    },
+    {
+      "key": "6FC705E245FEBDB358FA2CB698881B4D",
+      "orig": "It was part of what I said... but regardless.",
+      "trans": "那只是我话里的一小部分……不过算了。"
+    },
+    {
+      "key": "A69E30844DAC76E2A69DE0BD41A23591",
+      "orig": "Shall we, Mister Negative?",
+      "trans": "那我们开始吧，消极先生？"
+    },
+    {
+      "key": "D8E7F1A9438E1F9C392269BA35E1E9DF",
+      "orig": "Buh-bye!",
+      "trans": "拜拜咯！"
+    },
+    {
+      "key": "11AC25FF43507F98585C3197B3587582",
+      "orig": "I want to remove this curse.",
+      "trans": "我想解除这个诅咒。"
+    },
+    {
+      "key": "C7548D5045FA4893D1A40FAB7AAD2B21",
+      "orig": "Oh? Second thoughts?",
+      "trans": "哦？后悔了？"
+    },
+    {
+      "key": "97C333434E134B57910B8AB845B64B6C",
+      "orig": "Yes, I'm sure.",
+      "trans": "嗯，我确定。"
+    },
+    {
+      "key": "4361AAC140282D53A01FBEB9D1202824",
+      "orig": "Never mind.",
+      "trans": "算了。"
+    },
+    {
+      "key": "264528EA47AF4E2FF12EFCA904916ABA",
+      "orig": "You have good ears.",
+      "trans": "你耳朵还挺灵。"
+    },
+    {
+      "key": "8E27037C4970BA52CB3358BAF3F60F73",
+      "orig": "I know.",
+      "trans": "我知道。"
+    },
+    {
+      "key": "5B55C1F4428A0C70F3771E8D27FD772C",
+      "orig": "I heard that.",
+      "trans": "我听见了。"
+    },
+    {
+      "key": "B15AED8C4865B1F198E47E9A2B530BB3",
+      "orig": "...You have good ears. ",
+      "trans": "……你耳朵还挺灵。"
+    }
+  ],
+  "Data/Dialogue/DS_Rebby_Saloon": [
+    {
+      "key": "047767C147B22D86C3AE56BE7FE2AE80",
+      "orig": "Oh, hey. Wanna chat?",
+      "trans": "哦，嗨。想聊会儿吗？"
+    },
+    {
+      "key": "E8E384294181D6996CF14D83E482D5E7",
+      "orig": "Hi.",
+      "trans": "嗨。"
+    },
+    {
+      "key": "2F09012646702AC17875B18F126A77E7",
+      "orig": "Rest easy... Not in that way.",
+      "trans": "好好休息……不是那种意义的。"
+    },
+    {
+      "key": "35854CAA4F1793ED2272AAAD08757326",
+      "orig": "See you.",
+      "trans": "回头见。"
+    },
+    {
+      "key": "B425E6F742D59F2F0504BDB86A09B5D0",
+      "orig": "What's up?",
+      "trans": "怎么了？"
+    },
+    {
+      "key": "46FC4150485E0E95D33E2598D367E281",
+      "orig": "Why \"Rebby\"?",
+      "trans": "为什么叫“丽贝”？"
+    },
+    {
+      "key": "CEF1E4414B3B6AB0EA5E458F47C4C7D2",
+      "orig": "Well... back at the academy there was Rebecca, a Becca, a Becky and a Reb. I didn't choose it, it's just what everyone started calling me.",
+      "trans": "呃……以前在学院的时候，班里已经有个丽贝卡、一个贝卡、一个贝琪，还有一个丽布。这外号不是我自己选的，大家叫着叫着就这样了。"
+    },
+    {
+      "key": "3232B7304F67EC02BA4D25846D93AF7F",
+      "orig": "What happened?",
+      "trans": "后来怎么了？"
+    },
+    {
+      "key": "1B2E495A4289D3AE4FE661B7CF43720D",
+      "orig": "The Professor happened.",
+      "trans": "教授来了之后就这样了。"
+    },
+    {
+      "key": "E94D6B6E446590088DAE319042339611",
+      "orig": "Rupert?",
+      "trans": "鲁珀特？"
+    },
+    {
+      "key": "3F76023E4A84268613429F9220400790",
+      "orig": "He taught at the academy. He already knew me as Rebby. Once I started working under him, everyone else picked it up too.",
+      "trans": "他在学院教过书，那时候就叫我丽贝。后来我开始在他手下做事，其他人也就跟着这么叫了。"
+    },
+    {
+      "key": "D630B34D4246D8E078F57A83D0C6195B",
+      "orig": "So it's his fault.",
+      "trans": "所以都怪他咯。"
+    },
+    {
+      "key": "EBEE6F844567966250D5B391C6CA63B6",
+      "orig": "Working under him, huh?",
+      "trans": "在他“手下”做事，嗯？"
+    },
+    {
+      "key": "E8D6075F46780B27879EBB965AF7195C",
+      "orig": "...What is wrong with you?",
+      "trans": "……你脑子里都在想什么啊？"
+    },
+    {
+      "key": "046582B046312E7047A09BABF1E1644A",
+      "orig": "There's nothing wrong with the nickname.",
+      "trans": "这昵称挺好的，没什么毛病。"
+    },
+    {
+      "key": "50535F684F98618BE5A7FCA4F21BE889",
+      "orig": "I... I know. It's just... Rebecca sounds more refined. Rebby sounds like a little kid.",
+      "trans": "我……我知道。只是……丽贝卡听起来更优雅点，丽贝听着像个小孩子。"
+    },
+    {
+      "key": "79589BB54043BB80C9F073835DAC4B0B",
+      "orig": "Tell me about yourself.",
+      "trans": "跟我说说你自己吧。"
+    },
+    {
+      "key": "438CD9694B5BDE44F611D285E0725E6E",
+      "orig": "Me? What do you wanna know?",
+      "trans": "我？你想知道什么？"
+    },
+    {
+      "key": "ADCC2EB945FA95168686C1A531B4A79B",
+      "orig": "Plenty.",
+      "trans": "多着呢。"
+    },
+    {
+      "key": "4D517A32492B2C62EC23C4A715735A61",
+      "orig": "You don't say.",
+      "trans": "那还真是。"
+    },
+    {
+      "key": "956A78D14EC7543AB2B7479A121B082D",
+      "orig": "I already stopped correcting people a long time ago. I didn't want everyone thinking I was stuck-up.",
+      "trans": "我很早以前就不纠正别人了，不想让大家觉得我太端着架子。"
+    },
+    {
+      "key": "2F6474B94839742D1D45ADA07C79AF50",
+      "orig": "If it helps, some people call me Dick.",
+      "trans": "如果能让你好受点的话，有些人还叫我迪克（老二）呢。"
+    },
+    {
+      "key": "C588A9C04D79E2D67E75A5B929C0EA08",
+      "orig": "...Right...",
+      "trans": "……好吧……"
+    },
+    {
+      "key": "CE2B346F4DAC6FAABA65CB94D6D99BD7",
+      "orig": "...I guess I can see how that's worse.",
+      "trans": "……这么一比，你那个确实惨多了。"
+    },
+    {
+      "key": "21BA7A6D42A50F186B51C9A1F821BC32",
+      "orig": "Let's talk about something else.",
+      "trans": "咱们聊点别的吧。"
+    },
+    {
+      "key": "EB2662314BE58458617982A167CD6E7C",
+      "orig": "There were that many Rebeccas?",
+      "trans": "当时有那么多叫丽贝卡的人吗？"
+    },
+    {
+      "key": "4FA02AB54067F546D3B720B06F8891CE",
+      "orig": "Yeah... Guess there's something about the supernatural that attracts us, you know?",
+      "trans": "是啊……大概是超自然事物特别吸引我们吧，谁知道呢？"
+    },
+    {
+      "key": "1B64D342439470E62F870F9B0DC37B81",
+      "orig": "Rebeccas, that is.",
+      "trans": "我是说，吸引叫丽贝卡的女孩。"
+    },
+    {
+      "key": "52CA30CD415B90CD9B43AB81BAC6DD47",
+      "orig": "I want to ask you something else.",
+      "trans": "我想问你点别的事。"
+    },
+    {
+      "key": "DC0A23F4444AB8AD5324D5BE5AC9C018",
+      "orig": "Guess that answers that, then.",
+      "trans": "那这就算解答了。"
+    },
+    {
+      "key": "5B238BEE4DD56CBA214E8DB82D4732DF",
+      "orig": "Good to know.",
+      "trans": "涨知识了。"
+    },
+    {
+      "key": "036507E14B12D594297A40936A6A8EB4",
+      "orig": "I do say. I actually wanted to ask you something else.",
+      "trans": "确实。其实我还想问你点别的。"
+    },
+    {
+      "key": "DA76292D4B502645599E7390BB8B54E6",
+      "orig": "I like Rebby.",
+      "trans": "我觉得“丽贝”挺好听的。"
+    },
+    {
+      "key": "E29CB7784FDE5C16EFA358AFF2DA710E",
+      "orig": "Well... I like me too. But I'd still prefer if people called me Rebecca.",
+      "trans": "唔……我也挺喜欢自己的。不过我还是更希望别人叫我丽贝卡。"
+    },
+    {
+      "key": "36AA3BAA40C5508CD4CA41A7E61BFB97",
+      "orig": "What's with the outfit?",
+      "trans": "你这身打扮是怎么回事？"
+    },
+    {
+      "key": "84A5A73F42670443688F2C8DCC4D8930",
+      "orig": "W-what's wrong with my outfit?",
+      "trans": "我、我这身衣服怎么了？"
+    },
+    {
+      "key": "180BAAEE4FA7F6AA9A4D91BE4FD62667",
+      "orig": "It's quite revealing, not that I'm complaining.",
+      "trans": "露得挺多的，倒不是我在抱怨就是了。"
+    },
+    {
+      "key": "F1355EBF478962EB777133A543BB48A1",
+      "orig": "Doesn't seem practical.",
+      "trans": "看着不太实用啊。"
+    },
+    {
+      "key": "96D8A5684A45168C8DF25D939AD0BC41",
+      "orig": "Mm.. Well... I guess?",
+      "trans": "嗯……好吧，大概是吧？"
+    },
+    {
+      "key": "67717B334634FE0A6A6017A5653738ED",
+      "orig": "I-I mean, the skirt's short enough that I have complete freedom of movement.",
+      "trans": "我、我是说，裙子够短的话，跑跳起来活动空间很大啊。"
+    },
+    {
+      "key": "139EA1BB44605C89D9C0C5BCDF9A2754",
+      "orig": "Shouldn't you be dressed more modestly?",
+      "trans": "你不该穿得稍微保守一点吗？"
+    },
+    {
+      "key": "2E4A648C4A5AB164A9BF11B071A408E1",
+      "orig": "I like it. It suits you.",
+      "trans": "我很喜欢，挺衬你的。"
+    },
+    {
+      "key": "514A0F204459158D7F33819ED85FB0EF",
+      "orig": "W-why's that?",
+      "trans": "为、为什么这么说？"
+    },
+    {
+      "key": "DE19D6DB4BD059514BAE8189CECC9DED",
+      "orig": "I dunno... Someone might pounce on you.",
+      "trans": "不知道……可能会有人忍不住扑上去吧。"
+    },
+    {
+      "key": "A32D4ED646027479ED9D8FBCF8041B62",
+      "orig": "You're such a perv.",
+      "trans": "你真是个大色狼。"
+    },
+    {
+      "key": "E78D60CF4C5D671983C8309DDBEF0FA5",
+      "orig": "You're the one dressed like that.",
+      "trans": "穿成这样的人可是你自己。"
+    },
+    {
+      "key": "F9BDD3BA4229A9336EDB51B1564A1752",
+      "orig": "It's not for you. It's for me.",
+      "trans": "我又不是穿给你看的，是为了我自己。"
+    },
+    {
+      "key": "0E959C5D445BBA8A158B64ACFBA74BFD",
+      "orig": "Pardon?",
+      "trans": "什么？"
+    },
+    {
+      "key": "888968C44496C1B7719C54999D3A48DF",
+      "orig": "I used to dress very conservatively, but I wanted to do a bit of a rebrand. Not remain the shy and nervous girl I was before...",
+      "trans": "我以前穿得可保守了，但我想换个形象。不想再像以前那样当个胆小害羞的书呆子女生……"
+    },
+    {
+      "key": "BE6D85764E867D64AA1173B1B504B8F4",
+      "orig": "So, now you're a sexy shy and nervous girl.",
+      "trans": "所以，现在你成了一个性感的胆小害羞女生。"
+    },
+    {
+      "key": "0078D8094B76AC8F65EB239A3089543F",
+      "orig": "S-s-sexy!?",
+      "trans": "性、性、性感！？"
+    },
+    {
+      "key": "DC7124F744FAACA711751C81FDE38147",
+      "orig": "Oh, come on. You're telling me you don't feel a bit sexy mooning the world with your chest.",
+      "trans": "得了吧。你胸前都露成这样了，难道自己不觉得挺性感的？"
+    },
+    {
+      "key": "B201CF6047648BCF1CD0C29D14958842",
+      "orig": "That's... crude. But yes, I do feel a bit more bold now.",
+      "trans": "你说话真……粗俗。不过没错，我现在确实觉得自己大胆多了。"
+    },
+    {
+      "key": "639DB1484D96F6F2BE9C1992B848C13E",
+      "orig": "Oh...! Uhh... thanks. I appreciate it.",
+      "trans": "哦……！呃……谢谢，我很高兴。"
+    },
+    {
+      "key": "D81210A74E699E6D66897095F0E645BA",
+      "orig": "You're right, I'm sorry.",
+      "trans": "你说得对，抱歉。"
+    },
+    {
+      "key": "6F43EC984C4F3C863ADAE3A53D80453B",
+      "orig": "Showing too much skin might be dangerous you know?",
+      "trans": "露这么多皮肤在外面可是很危险的，知道吗？"
+    },
+    {
+      "key": "2C5DE7464DF94C32C8B2278A88F9CF33",
+      "orig": "You're literally shirtless!",
+      "trans": "你自己不也光着膀子吗！"
+    },
+    {
+      "key": "A296CDA64FE040E94737499D3D35274F",
+      "orig": "But I look good, right?",
+      "trans": "但我身材不错，对吧？"
+    },
+    {
+      "key": "A24F0B6449E79B077CB866B767BD6321",
+      "orig": "Are you saying I don't?",
+      "trans": "你的意思是我不好看咯？"
+    },
+    {
+      "key": "DF7FEDCF476D138881B700A28BF14C9C",
+      "orig": "Was that your intention?",
+      "trans": "你原本就是这么打算的？"
+    },
+    {
+      "key": "34CD1A99426EB68EB5F8EFA9C72117D3",
+      "orig": "Of course it is! Why wouldn't I want to look good?",
+      "trans": "那当然！谁不想打扮得好看点？"
+    },
+    {
+      "key": "1E396D354F0DCFFFDA1911AFF7225B03",
+      "orig": "Has no one ever called you sexy before?",
+      "trans": "以前从来没人夸过你性感吗？"
+    },
+    {
+      "key": "410AE6F44AA095B5E60099A631576A4A",
+      "orig": "I mean... yeah... but it never felt good before.",
+      "trans": "也不是……有人说过……只是以前听了总觉得别扭。"
+    },
+    {
+      "key": "B186A8FE4FF37958AFDB59B78B1279D1",
+      "orig": "You sayin' I make you feel good?",
+      "trans": "你是说，我让你觉得很舒服咯？"
+    },
+    {
+      "key": "CB4235BD46F4B85463E88BB3BE0028C0",
+      "orig": "No, you... green idiot. I mean that before, I wasn't trying and it just felt... off... I dunno.",
+      "trans": "才不是，你这个……绿皮笨蛋。我的意思是以前我没刻意打扮，被人那么说总觉得……怪怪的……我说不上来。"
+    },
+    {
+      "key": "10B638214CF433DFF222AC9ACBEB05A9",
+      "orig": "So, you're saying that you're sexy without trying.",
+      "trans": "所以你的意思是，你不用刻意打扮就已经很性感了。"
+    },
+    {
+      "key": "DBA4ACE647C66975309EC7A0BBDAA1CD",
+      "orig": "I hate the way you say things.",
+      "trans": "真讨厌你这种说话方式。"
+    },
+    {
+      "key": "58A1FDA644E477645E57F8ABC2F7EE9D",
+      "orig": "Was it because of who said it?",
+      "trans": "是因为说话的人不一样吗？"
+    },
+    {
+      "key": "0F2451F348E6AB8977B303A13192A2EE",
+      "orig": "Maybe? I dunno. I was so focused on studies that any... advances felt like intrusions to me.",
+      "trans": "也许吧？不知道。我以前满脑子都是学习，任何……示好对我来说都像是一种打扰。"
+    },
+    {
+      "key": "F083529B402AAEAA608DC9B346E72479",
+      "orig": "Now that you mention it, I could imagine you wearing a tight sweater, looking like it's about to rip.",
+      "trans": "经你这么一说，我倒是能想象出你穿着紧身毛衣、胸口快被撑爆的样子了。"
+    },
+    {
+      "key": "E76072BE449F3DF5EAA7EA8C3BB52CC9",
+      "orig": "Head. Gutter. Out. Now.",
+      "trans": "把你脑子里的黄色废料给我清出去，立刻。"
+    },
+    {
+      "key": "F025C3494241C2431C88C1BD54EED09C",
+      "orig": "You get a lot of those?",
+      "trans": "经常有人这么撩你吗？"
+    },
+    {
+      "key": "957E94D94A83C8A149490C9C37CB8F2D",
+      "orig": "Advances? I mean... sometimes. For a bunch of eggheads, us Newfield students had a lot of parties.",
+      "trans": "搭讪吗？嗯……偶尔吧。别看纽菲尔德的学生都是书呆子，我们那儿派对可不少。"
+    },
+    {
+      "key": "AC723D3E4104D7DFB6D5A1A6C2462DB7",
+      "orig": "You include yourself in that 'us'?",
+      "trans": "你把你自己也算在“书呆子”里了？"
+    },
+    {
+      "key": "7A1C4CBA452DBDA74BA6459D856CE3E2",
+      "orig": "...Not really, no. I was invited a lot but... getting drunk never appealed to me.",
+      "trans": "……其实不算吧。经常有人请我去，不过……我对喝醉实在没什么兴趣。"
+    },
+    {
+      "key": "152829534763D22EEAA468AA8E53420F",
+      "orig": "It appeals to you now, though?",
+      "trans": "那现在倒有兴趣了？"
+    },
+    {
+      "key": "E9C948B04E55E22AC9CF69AF7D9EBF0C",
+      "orig": "A little, but never enough to like... black out? ",
+      "trans": "有一点点吧，但绝对不会喝到……断片的程度？"
+    },
+    {
+      "key": "4C88A4F44DA225BC632CB190D0ED0949",
+      "orig": "You think someone might take advantage of you?",
+      "trans": "你怕有人会趁机占你便宜？"
+    },
+    {
+      "key": "5C2DB68641842B37F04B39A6F0223E0A",
+      "orig": "No! I just don't like being out of control of my own body. ",
+      "trans": "才不是！我只是不喜欢自己控制不了身体。"
+    },
+    {
+      "key": "F5F4BD2A4308C807C68C0BBB0C609F51",
+      "orig": "And wearing a bold outfit is taking control?",
+      "trans": "所以穿得大胆一点，就是在夺回控制权？"
+    },
+    {
+      "key": "D523711347F805EDBC34FDB80E656642",
+      "orig": "...Are you a shrink?",
+      "trans": "……你是心理医生吗？"
+    },
+    {
+      "key": "EEA1F345487949F26D657CAC741D2D92",
+      "orig": "I just tell it how I see it.",
+      "trans": "我只是实话实说。"
+    },
+    {
+      "key": "5701879645735A0A6A58D79DA84C691E",
+      "orig": "Parties, huh?",
+      "trans": "派对，嗯？"
+    },
+    {
+      "key": "E216364947462120B4772F8FE9BE7267",
+      "orig": "Yeah. I never went though. Was invited a bunch of times.",
+      "trans": "嗯。不过我一次也没去过，虽然被邀请了好多次。"
+    },
+    {
+      "key": "49A5526A4F83570C3E13AC87372004DE",
+      "orig": "So, you were quite popular?",
+      "trans": "看来你以前还挺受欢迎的？"
+    },
+    {
+      "key": "A841B4CC45D7FE0DB923BC93AF1C6914",
+      "orig": "I-I wouldn't say that.",
+      "trans": "也、也谈不上啦。"
+    },
+    {
+      "key": "7D105F194B1F2F8A27B3C8AF5B561CAB",
+      "orig": "Blacking out could be dangerous... especially for you.",
+      "trans": "喝断片确实挺危险的……尤其是对你这种姑娘。"
+    },
+    {
+      "key": "62B3670C4BA1A4FF4A58889C850DAF6E",
+      "orig": "Dangerous? Like I'd fall over or something?",
+      "trans": "危险？你是说我会摔倒之类的吗？"
+    },
+    {
+      "key": "3D4872FB439FB09B96ED80AD183A8B24",
+      "orig": "...Sure.",
+      "trans": "……对，摔倒。"
+    },
+    {
+      "key": "8D4A6BC744A983C77604F9BD0B1661E0",
+      "orig": "Right. Let's talk about something else.",
+      "trans": "好吧，咱们聊点别的。"
+    },
+    {
+      "key": "E68261B44E4062412A5BBAA021CE080E",
+      "orig": "Sorry, sorry. So, did you get a lot of advances?",
+      "trans": "抱歉抱歉。那后来呢，真的有很多人追你吗？"
+    },
+    {
+      "key": "834D5A244BDF585EA5F821875E2A91BC",
+      "orig": "Anyway. In a way I kind of hate the fact that I never really did anything outside of studying.",
+      "trans": "不管怎么说，有时候我真挺后悔自己除了学习之外什么正经事都没体验过。"
+    },
+    {
+      "key": "C4C719EB4B867D131127F3B72A21F3EA",
+      "orig": "And wearing the bolder outfit is... you taking control of yourself?",
+      "trans": "所以穿得大胆一些……就是你掌控自己的一种方式？"
+    },
+    {
+      "key": "69872CC74DEB0EA0F867F4AE44191ABE",
+      "orig": "That's what I'm getting. ",
+      "trans": "我听起来是这么个意思。"
+    },
+    {
+      "key": "E02C898C4AB5E592123990A21CEE9A20",
+      "orig": "...I guess...",
+      "trans": "……大概吧……"
+    },
+    {
+      "key": "B1FEB8C5426F7995A04038919AAE0012",
+      "orig": "Let's talk about something else.",
+      "trans": "咱们聊点别的吧。"
+    },
+    {
+      "key": "50769A004B3906C0F694D3959CB685BC",
+      "orig": "Well... I guess you got your answer.",
+      "trans": "好吧……看来你自己都想明白了。"
+    },
+    {
+      "key": "A1379F0B408812A896E84AAA3ACB3B59",
+      "orig": "I bet.",
+      "trans": "我敢打赌。"
+    },
+    {
+      "key": "D21BF4224B7AED1AC39F36911414D6E0",
+      "orig": "Do you have a boyfriend?",
+      "trans": "你有男朋友吗？"
+    },
+    {
+      "key": "A0F8EEF4495E74E6A25FC892CA3672DD",
+      "orig": "A-a boyfriend?",
+      "trans": "男、男朋友？"
+    },
+    {
+      "key": "6BD498734D27FB67861543A651892A6D",
+      "orig": "Yeah, that thing that girls sometimes have.",
+      "trans": "对啊，就是女孩子有时候会谈的那种东西。"
+    },
+    {
+      "key": "099355D44BB430DB75A03ABD89104890",
+      "orig": "I know what a boyfriend is...",
+      "trans": "我知道男朋友是什么……"
+    },
+    {
+      "key": "0302FF344E14317E08E660A602CD7EFB",
+      "orig": "Yeah, you got one?",
+      "trans": "那你有吗？"
+    },
+    {
+      "key": "15279E9749738627A6D34593660B4133",
+      "orig": "Actually, nevermind.",
+      "trans": "算了，当我没问。"
+    },
+    {
+      "key": "B3CC67594F31EE64FDA8B78A621E2521",
+      "orig": "O-okay?",
+      "trans": "好、好吧？"
+    },
+    {
+      "key": "11F288D448F4B87FA2108CB46537FABB",
+      "orig": "No, I don't... Why?",
+      "trans": "没，没有……干嘛这么问？"
+    },
+    {
+      "key": "CF1187B542176BA7BEA9C59CE6231692",
+      "orig": "Was just wonderin' if you had anyone waitin' for you?",
+      "trans": "就是好奇有没有人在外头等你回去。"
+    },
+    {
+      "key": "54603A7F44BB55C1BD1DFE9030F6474F",
+      "orig": "Hmm... Kind of? I have my grandma...",
+      "trans": "嗯……算有吧？我还有我奶奶……"
+    },
+    {
+      "key": "B235AD5346F9976E8A0DC9AF9C7E73C3",
+      "orig": "She's waiting for you?",
+      "trans": "她在等你？"
+    },
+    {
+      "key": "1A9FEFC64555EE2D932888A5240BA9EE",
+      "orig": "She's your boyfriend?",
+      "trans": "她就是你男朋友？"
+    },
+    {
+      "key": "F90283BC42FF4DD9AB9524A2BC682034",
+      "orig": "Don't be a moron, Richard.",
+      "trans": "别犯蠢了，理查德。"
+    },
+    {
+      "key": "C84AB1264416AA70E017239072D90E70",
+      "orig": "Yeah. I mean... no. She's got her own life... and lots of cats. I haven't talked to her much since joining Newfield.",
+      "trans": "嗯。其实……也不算。她有自己的生活……还养了一大堆猫。自从加入纽菲尔德之后，我跟她联系得很少了。"
+    },
+    {
+      "key": "512A8A5A4A48FF8B98D09A94CA2BD648",
+      "orig": "Nice to know.",
+      "trans": "了解。"
+    },
+    {
+      "key": "00EC775F4C9ECE3B95F9918E0F407EB5",
+      "orig": "Besides, she's not really waiting for me. We haven't spoken in a while.",
+      "trans": "再说了，她其实也不算在等我。我们很久没说过话了。"
+    },
+    {
+      "key": "DA14FCAD4DD08E93274FD2A0C14196EE",
+      "orig": "Did you two get along?",
+      "trans": "你们俩处得来吗？"
+    },
+    {
+      "key": "EE6931CC464C8A7CE20663A0610224F3",
+      "orig": "Haven't spoken in a while?",
+      "trans": "很久没说话了？"
+    },
+    {
+      "key": "B71DC39F48FAB044FD95C28053D4217B",
+      "orig": "Kinda? I mean... A little? Lots of people have a pretty clear idea of a grandma when they hear someone say the word but my grandma wasn't exactly a little old lady handing out cookies.",
+      "trans": "还行吧？大概……有一点？很多人一听“奶奶”这个词就会想到慈祥的老太太，但我奶奶可不是那种会烤饼干哄小孩的人。"
+    },
+    {
+      "key": "9BAA2ACF4EFCBEDF376DB7A65989E1EE",
+      "orig": "Yeah. We mostly just stayed out of each other's way as I grew up. She'd praise me when I did well on my studies but outside of that we didn't have much contact.",
+      "trans": "嗯。我长大的过程中，我们基本各过各的、互不打扰。我学习成绩好的时候她会夸我几句，除此之外就没什么交集了。"
+    },
+    {
+      "key": "8235BEF043981EE969DD12ADCD9AC605",
+      "orig": "What was she like?",
+      "trans": "她是个什么样的人？"
+    },
+    {
+      "key": "7215EAA541889224D39A48AB84B0C76E",
+      "orig": "...Disinterested?",
+      "trans": "……漠不关心？"
+    },
+    {
+      "key": "10FBBA1F4717A81E7C043285D8F22EA3",
+      "orig": "In you?",
+      "trans": "对你？"
+    },
+    {
+      "key": "A84279B6463595B975D2C487937EF2B8",
+      "orig": "Yeah.",
+      "trans": "是啊。"
+    },
+    {
+      "key": "E07A7803406A7008C0A4D080AA6A5E2D",
+      "orig": "Did she raise you?",
+      "trans": "是她把你拉扯大的吗？"
+    },
+    {
+      "key": "24F2C71C414E8BDADEA9DDBF45542266",
+      "orig": "Raise is a strong word. She provided meals, the occasional company. I had a closer relationship with Judith.",
+      "trans": "说“拉扯”太夸张了。她就管顿饭，偶尔陪我待一会儿。我跟朱迪思的关系倒还更亲近些。"
+    },
+    {
+      "key": "51E4C1B241BABB34E3210CB8F8C88430",
+      "orig": "Who's Judith?",
+      "trans": "朱迪思是谁？"
+    },
+    {
+      "key": "7D94DAC44618C0FD1AD1B39C9D1F03D9",
+      "orig": "An American Shorthair.",
+      "trans": "一只美国短毛猫。"
+    },
+    {
+      "key": "8D3C5953426CE18097E05EB5661E17EB",
+      "orig": "A cat?",
+      "trans": "一只猫？"
+    },
+    {
+      "key": "5D33629B4963255B41A9BEA90F194D87",
+      "orig": "A cat.",
+      "trans": "对，一只猫。"
+    },
+    {
+      "key": "EA4FF9264F008B783B8F1E9AE2A176D6",
+      "orig": "You like cats?",
+      "trans": "你喜欢猫？"
+    },
+    {
+      "key": "CA3E21644A6BB849085AE89A7320FD78",
+      "orig": "Yeah... They're friendly but distant enough to not be overbearing. I wouldn't ever take care of one myself, but it's nice when they're around.",
+      "trans": "嗯……它们挺友好的，但又保持着距离，不会让人觉得烦。我自己肯定不会养，不过有猫在旁边待着感觉挺好的。"
+    },
+    {
+      "key": "9DAD00F241002DCAF310C28FC609EE2F",
+      "orig": "What about you?",
+      "trans": "你呢？"
+    },
+    {
+      "key": "8377D5B740BAEB95F2BE998F2856DEE8",
+      "orig": "Do I like cats?",
+      "trans": "问我喜不喜欢猫？"
+    },
+    {
+      "key": "D15D5D0E4763065675BE21AE512C8064",
+      "orig": "Have you ever... you know. Been in a relationship.",
+      "trans": "你以前……那个，谈过恋爱吗？"
+    },
+    {
+      "key": "F86A9F2747AF21C7CF20D89953C2D4DB",
+      "orig": "Yeah.",
+      "trans": "是啊。"
+    },
+    {
+      "key": "10DF51D34342EE8A70C38F979A7A3C6D",
+      "orig": "H-how did that go?",
+      "trans": "后、后来怎么样了？"
+    },
+    {
+      "key": "1778C94744F400F79589448667B87845",
+      "orig": "Well... take a look at me and guess.",
+      "trans": "嗯……看看我现在这副德行，你猜呢。"
+    },
+    {
+      "key": "C8A5973840BB8303C1A55D9F5C12F7F5",
+      "orig": "Right... I'm sorry.",
+      "trans": "也是……抱歉。"
+    },
+    {
+      "key": "8CE05FA34588AC0A48BF29B8F7F202C1",
+      "orig": "Don't be. It's ancient history.",
+      "trans": "别道歉，都是陈年旧事了。"
+    },
+    {
+      "key": "44053E6348773C3BE5AC558FE8B4326C",
+      "orig": "But for you it feels recent doesn't it?",
+      "trans": "但对你来说，感觉就像是刚发生没多久的事吧？"
+    },
+    {
+      "key": "F4092CA14C5678793BAE059394D26AA1",
+      "orig": "Don't rub it in.",
+      "trans": "别往伤口上撒盐。"
+    },
+    {
+      "key": "622B147B4BCC4EDE07E66DA3F9190CE2",
+      "orig": "With a cat?",
+      "trans": "跟一只猫吗？"
+    },
+    {
+      "key": "5A9EAEBA41476C3DBB1BF298275A0D33",
+      "orig": "Stop joking around, you know what I mean...!",
+      "trans": "别开玩笑了，你知道我问的是什么……！"
+    },
+    {
+      "key": "C89BE72E440E0CAB5DFB1A9936C04A89",
+      "orig": "I think that's enough of this topic.",
+      "trans": "这个话题就到此为止吧。"
+    },
+    {
+      "key": "A15A9A854E802C39752BD7BC6055668F",
+      "orig": "...Okay...",
+      "trans": "……好吧……"
+    },
+    {
+      "key": "F90558E54A76604BDEBBC9BB65CCF546",
+      "orig": "Alright. Sorry, can I change the subject?",
+      "trans": "好，抱歉。能换个话题吗？"
+    },
+    {
+      "key": "7545F62B4943A6D50FE889A86A22F57C",
+      "orig": "S-sure.",
+      "trans": "可、可以。"
+    },
+    {
+      "key": "23066CCC44B93DA3A4AAF1910EE41F3C",
+      "orig": "It's fine.",
+      "trans": "没事。"
+    },
+    {
+      "key": "94A7E0D34D10856445E2EC800011E933",
+      "orig": "Actually, never mind.",
+      "trans": "其实算了。"
+    },
+    {
+      "key": "D12629724CFD172134DB259536587B23",
+      "orig": "I see. Can I ask something else?",
+      "trans": "明白了。我能问点别的吗？"
+    },
+    {
+      "key": "B38934AB408F3A265CC52BBCE1C29471",
+      "orig": "...Go on.",
+      "trans": "……问吧。"
+    },
+    {
+      "key": "52993CE248D3899E8D669D9E0F4E51D9",
+      "orig": "Hey, you alright?",
+      "trans": "喂，你还好吗？"
+    },
+    {
+      "key": "087C7A2345559751D5896C969CE19F1C",
+      "orig": "Huh, me? Why wouldn't I be alright?",
+      "trans": "啊，我？我能有什么事？"
+    },
+    {
+      "key": "1466AAC84133569D525F559AF1591353",
+      "orig": "Well, after the Graveyard you seemed a bit freaked out.",
+      "trans": "嗯，从墓园回来之后，你看起来有点吓坏了。"
+    },
+    {
+      "key": "A3CBC7144E402469E11C9CBAC05AE878",
+      "orig": "I mean... yeah. I still am. But I'm also in one piece.",
+      "trans": "我是说……对，现在还是有点惊魂未定。不过至少我还全须全尾的。"
+    },
+    {
+      "key": "1ACF68854F04CC3045D947B0CACB6ACC",
+      "orig": "So, you saw me do the deed?",
+      "trans": "所以，你看见我办那事儿了？"
+    },
+    {
+      "key": "3B4A442F40C78702DA055EB632A9E24D",
+      "orig": "Kind of hard not to. At first, I had no idea what was going on and then... The moans... and not the kind of I typically expect from the undead.",
+      "trans": "想看不见都难吧。起初我还不知道发生了什么，然后就听见……那些呻吟声……而且完全不是我以为亡灵会发出的那种声音。"
+    },
+    {
+      "key": "E7AFD184473669363A0DCDB2AB7E9BA2",
+      "orig": "Any thoughts?",
+      "trans": "有什么感想？"
+    },
+    {
+      "key": "656597DF455F004ECBD3BF85D4757543",
+      "orig": "Thoughts? You mean beyond you being a sexual deviant?",
+      "trans": "感想？你是说除了觉得你是个性变态之外的感想吗？"
+    },
+    {
+      "key": "A0DE12E34D43564919324A82948A98C3",
+      "orig": "You know, you're a lot bolder than I thought. Weren't you scared of me?",
+      "trans": "说真的，你比我想象中胆子大得多。你之前不是怕我吗？"
+    },
+    {
+      "key": "77671348469855E889C5F3A0B2B3231F",
+      "orig": "Yes. Terrified. And still am. But the Professor was right, you don't seem to be malicious.",
+      "trans": "是啊，怕得要死，现在也怕。不过教授说得对，你看起来并不像个坏人。"
+    },
+    {
+      "key": "23ACF29E4544DB4EE497818F4BDC0EB3",
+      "orig": "And that gives you an excuse to rip into me?",
+      "trans": "这就是你这样损我的理由？"
+    },
+    {
+      "key": "332BA436494F7D90D192278B27D31E03",
+      "orig": "Are... you angry?",
+      "trans": "你……生气了吗？"
+    },
+    {
+      "key": "76CDB1A9483DA5899CC7678BC88C96C5",
+      "orig": "I just didn't expect you to be so judgemental. I thought you were more shy.",
+      "trans": "我只是没想到你嘴这么毒，我还以为你挺害羞的。"
+    },
+    {
+      "key": "50A7928348CA875FD6D9F3A732B30667",
+      "orig": "You mean, you thought I was spineless. Just because I'm bad at socializing doesn't mean I won't knock some sense into you if I need to.",
+      "trans": "你的意思是，你以为我软弱可欺吧？我只是不擅长社交，不代表真需要的时候我不敢把你打醒。"
+    },
+    {
+      "key": "7402368541F95A11E23AAAA53086AE42",
+      "orig": "Oh, I can get malicious.",
+      "trans": "哦，我真要坏起来可是很吓人的。"
+    },
+    {
+      "key": "8D347DF9433FF0D1F29CC18A838E9135",
+      "orig": "Doesn't mean I tolerate disrespect.",
+      "trans": "那也不代表我会容忍别人的无礼。"
+    },
+    {
+      "key": "6C7BAD834AE364A2AA9FD696FB128BFC",
+      "orig": "Oh, you want to knock some sense into me?",
+      "trans": "哦？你想把我打醒？"
+    },
+    {
+      "key": "DAABEE9F47A639CE19E91CBF29943F5D",
+      "orig": "...I... I could. I have a mean right hook.",
+      "trans": "……我、我真敢的。我的右勾拳可狠了。"
+    },
+    {
+      "key": "B556BF7A4D81DD91E69ED59A3F36D826",
+      "orig": "I'm tougher than Rupert you know.",
+      "trans": "我可比鲁珀特抗揍多了。"
+    },
+    {
+      "key": "E003354D475A1E287709FA8C5439A9DC",
+      "orig": "I-I can see that. But you don't seem like the type to hit a girl.",
+      "trans": "这、这我看得出来。但你看着也不像是会打女人的类型。"
+    },
+    {
+      "key": "F8F54C7442255229CF9C5BB797809615",
+      "orig": "...Seriously?",
+      "trans": "……认真的？"
+    },
+    {
+      "key": "70B9F4D6484487C1580FCB81CE104699",
+      "orig": "Uhh... a... living one?",
+      "trans": "呃……活、活着的女人？"
+    },
+    {
+      "key": "68880531415C2112601EB8AB7E3D2A8F",
+      "orig": "We'll see about that.",
+      "trans": "那咱们走着瞧。"
+    },
+    {
+      "key": "B3F1D5174C46F42B32F0739D0634414B",
+      "orig": "Do you know anything about that Vampire Lady?",
+      "trans": "你知道那个吸血鬼女人的事吗？"
+    },
+    {
+      "key": "2A3FF3944A528EC2AB5467BDCD7C8789",
+      "orig": "The Vampire Queen?",
+      "trans": "吸血鬼女王？"
+    },
+    {
+      "key": "8327A55446A103316B4C00924A2BC3B2",
+      "orig": "She's a queen now?",
+      "trans": "她还成女王了？"
+    },
+    {
+      "key": "D18238C640AC5B35E22EDBB073F4ACDB",
+      "orig": "We've received reports of various... leaders? Generals?",
+      "trans": "我们收到过不少报告，说有各种……头目？还是将军？"
+    },
+    {
+      "key": "BF0A934C4F564606B5D829AEB057B2D4",
+      "orig": "Bosses?",
+      "trans": "Boss 吗？"
+    },
+    {
+      "key": "54439F94485A887F6E9F658846E74611",
+      "orig": "Yeah... something like that. Particularly powerful creatures with the ability to control the more mindless monsters roaming around.",
+      "trans": "嗯……差不多那个意思。特别强大的怪物，能操控周围游荡的那些没脑子的杂兵。"
+    },
+    {
+      "key": "E9F76C274D87BD37189386AA3C208F7F",
+      "orig": "Well, I don't think she'll be a problem anymore.",
+      "trans": "好吧，我想她以后不会再是个麻烦了。"
+    },
+    {
+      "key": "0DB18B03445C65348DC4C1AFDB9E31A8",
+      "orig": "I don't know about that. I mean, yeah she disappeared but... I dunno I get this feeling that we've not seen the last of her.",
+      "trans": "那可不好说。虽然她确实消失了，但……说不上来，我总觉得咱们以后还会再见到她。"
+    },
+    {
+      "key": "CB962DC74CFC8B3AB9099B806900F9AB",
+      "orig": "That some kind of \"women's intuition\" thing?",
+      "trans": "这就是所谓的“女人的直觉”吗？"
+    },
+    {
+      "key": "CD56461A456C3FAD2888E0BC3B916D22",
+      "orig": "Just a gut feeling.",
+      "trans": "只是直觉罢了。"
+    }
+  ],
+  "Data/Dialogue/DS_TestDialogue": [
+    {
+      "key": "93F8EB8F491E0A8A727E10B68489B728",
+      "orig": "Ah, Richie! Are you ready for off? Or did you just want to have a chat?",
+      "trans": "啊，里奇！准备好出发了吗？还是只是想聊聊天？"
+    },
+    {
+      "key": "0E61BF0743C1515E4E89C9A1C11632F9",
+      "orig": "Bye",
+      "trans": "再见"
+    },
+    {
+      "key": "9B5457094B6F53EFECDF8C86ABE29448",
+      "orig": "Spaghetti",
+      "trans": "意大利面"
+    },
+    {
+      "key": "0E38CEFD420621203AD0D6A5D9724EF5",
+      "orig": "Sp... Spaghetti, old boy?  Alright, let me know when you're good to go! Ah, Richie! Are you ready for off? Or did you just want to have a chat? Alright, let me know when you're good to go! Ah, Richie! Are you ready for off? Or did you just want to have a chat?",
+      "trans": "意……意大利面，老弟？好吧，准备好了随时告诉我！"
+    },
+    {
+      "key": "8C650B654B41C242910552B4F0B857F7",
+      "orig": "Alright, let me know when you're good to go!",
+      "trans": "好吧，准备好了随时告诉我！"
+    },
+    {
+      "key": "08CCFCD64EFA727BBEA0CA88A0601A18",
+      "orig": "Nevermind.",
+      "trans": "算了。"
+    },
+    {
+      "key": "08F03D6346608FCDB26471B8602346C8",
+      "orig": "MeatBalls",
+      "trans": "肉丸子"
+    },
+    {
+      "key": "FD4F9CC24A559D586C0B4290EDFC3CB2",
+      "orig": "Nallds",
+      "trans": "纳尔兹"
+    },
+    {
+      "key": "52DF1F9D471917C372F4FCB5E59FA59A",
+      "orig": "Meh.",
+      "trans": "一般般。"
+    },
+    {
+      "key": "724DEE0F47F6D31FEF3927B0E51F1782",
+      "orig": "Let's go.",
+      "trans": "走吧。"
+    }
+  ]
+}

@@ -3,6 +3,7 @@
 - **适用游戏版本**：`v0.0.1b` Alpha Supporter Build (Windows / Unreal Engine 5.6)
 - **当前发布版本**：`0.0.1`
 - **翻译方式**：使用 AI 进行翻译（翻译模型：`gemini4h` 和 `gemini4he`）
+- **开源协议**：MIT License（仅针对本仓库的汉化工具源码、脚本与译文映射数据）
 
 ## 下载与安装说明
 
@@ -11,15 +12,10 @@
 **解压之后替换游戏文件就可以玩了。**
 
 具体步骤：
-1. 将压缩包解压到游戏根目录（即包含 `LustNLead` 文件夹和 `LustNLead.exe` 的目录）。
-2. 如系统提示是否替换文件，选择替换即可。
-3. 启动游戏即可体验中文版。
-
-## 补丁内容
-
-- 完整简体中文汉化（主菜单、公告、设置、HUD、武器轮盘、门锁/解锁提示、商店交易、教程、对话、任务与结算提示等）。
-- 内置中文字体兼容重定向（重定向至引擎自带 `DroidSansFallback`，无需额外字体包）。
-- 仅包含 3 个补丁文件（`LustNLead-Windows_99_CHS_P.pak` / `.ucas` / `.utoc`），不修改任何原版文件与游戏代码逻辑。
+1. 下载 `LustNLead_v0.0.1b_CHS_Patch.zip`。
+2. 将压缩包解压到游戏根目录（即包含 `LustNLead` 文件夹和 `LustNLead.exe` 的目录）。
+3. 如果系统提示是否替换文件，选择替换即可。
+4. 直接启动游戏即可体验中文版。
 
 ## 卸载方法
 
@@ -28,29 +24,81 @@
 - `LustNLead-Windows_99_CHS_P.ucas`
 - `LustNLead-Windows_99_CHS_P.utoc`
 
+## 补丁内容
+
+- 完整简体中文汉化（主菜单、公告、设置、HUD、武器轮盘、门锁/解锁提示、商店交易、教程、对话、任务与结算提示等）。
+- 内置中文字体兼容重定向（重定向至引擎自带 `DroidSansFallback`，无需额外字体包）。
+- 仅包含 3 个补丁文件，不修改任何原版游戏文件与代码逻辑。
+
+## 仓库目录结构
+
+```text
+LustNLead-CHS/
+├── data/
+│   └── patch_plan_all.json           # 全量 FText / 字符串汉化映射表（154 文件，1,084 条）
+├── scripts/
+│   ├── extract_texts.py              # 从提取后的 uasset/uexp 扫描待译文本
+│   ├── build_batch1.py               # 批次 1 翻译映射生成脚本（UI/菜单/系统/道具等）
+│   ├── build_batch2.py               # 批次 2 翻译映射生成脚本（对话/剧情/结算等）
+│   └── patch_kismet_textconst.py     # 蓝图 Kismet 字节码 EX_TextConst 等长替换脚本（35 条）
+├── tools/
+│   ├── uasset_tool/                  # 基于 UAssetAPI (UE 5.6) 的批量 FText 补丁工具
+│   └── font_redirect_tool/           # 基于 UAssetAPI (UE 5.6) 的 IoStore 字体资产重定向工具
+├── LICENSE                           # MIT 开源许可证
+└── README.md
+```
+
+## 从源码自行构建
+
+依赖环境：
+- .NET 10 SDK（自动还原 NuGet 包 `UAssetAPI 1.1.0`）
+- Python 3.x
+- `retoc`（用于 UE 5.6 Zen IoStore 与 Legacy 资产互转）
+
+构建步骤：
+```powershell
+# 1. 提取原版资产（UE 5.6）
+retoc to-legacy --version UE5_6 "<游戏目录>\LustNLead\Content\Paks" .\legacy_ue56
+
+# 2. 编译工具
+dotnet build .\tools\uasset_tool\uasset_tool.csproj -c Release
+dotnet build .\tools\font_redirect_tool\font_redirect_tool.csproj -c Release
+
+# 3. 批量写入 FText 汉化
+.\tools\uasset_tool\bin\Release\net10.0\uasset_tool.exe patch-batch `
+    .\legacy_ue56\LustNLead\Content `
+    .\data\patch_plan_all.json `
+    .\mod_chs_ue56\LustNLead\Content
+
+# 4. 重定向游戏字体至引擎自带 DroidSansFallback
+.\tools\font_redirect_tool\bin\Release\net10.0\font_redirect_tool.exe redirect-to-droid `
+    .\legacy_ue56\LustNLead\Content\Textures\UI\Font\BebasNeue-Regular_Font.uasset `
+    .\mod_chs_ue56\LustNLead\Content\Textures\UI\Font\BebasNeue-Regular_Font.uasset
+
+.\tools\font_redirect_tool\bin\Release\net10.0\font_redirect_tool.exe redirect-to-droid `
+    .\legacy_ue56\LustNLead\Content\Textures\UI\Font\BarlowCondensed-Light_Font.uasset `
+    .\mod_chs_ue56\LustNLead\Content\Textures\UI\Font\BarlowCondensed-Light_Font.uasset
+
+# 5. 修补蓝图 Kismet 字节码中的 EX_TextConst 文本
+python .\scripts\patch_kismet_textconst.py `
+    .\legacy_ue56\LustNLead\Content `
+    .\mod_chs_ue56\LustNLead\Content
+
+# 6. 打包为 UE 5.6 Zen IoStore 补丁（_99_CHS_P）
+retoc to-zen --version UE5_6 .\mod_chs_ue56 .\out\LustNLead-Windows_99_CHS_P.utoc
+```
+
 ## 更新日志
 
 ### 0.0.1
 - 首次发布，适配 UE 5.6。
 - 修复主菜单与公告缺失中文字体的问题（IoStore 字体资产重定向至 `DroidSansFallback`）。
-- 补全武器轮盘（`Fists` -> `拳头`）及门锁/解锁（`Unlocked` -> `已解锁` / `Locked` -> `已锁定`）、交易、商店、波次、提示等蓝图字节码文本汉化。
+- 补全武器轮盘（`Fists` -> `拳头`）及门锁/解锁（`Unlocked` -> `已解锁` / `Locked` -> `已锁定`）、商店交易、波次提示等蓝图字节码文本汉化。
+- 开源全部汉化脚本、工具源码与译文映射表，新增 MIT 许可证与构建说明。
 
+## 开源与版权声明
 
-
-## 有bug请及时反馈 
-
-## 本汉化项目为个人/社区爱好者制作的非官方翻译项目，与游戏原作者、开发商及发行商不存在任何官方合作、授权或隶属关系。
-
-## 本项目仅对游戏文本进行翻译和本地化处理，旨在方便中文玩家理解和体验游戏内容，不代表原作者或开发团队的观点。
-
-## 游戏原始内容，包括但不限于游戏名称、角色、剧情、美术资源、音乐、程序及相关知识产权，均归原版权持有者所有。本项目不主张拥有上述内容的任何版权或所有权。
-
-## 本汉化补丁仅供个人学习、交流及非商业用途使用。未经版权持有者许可，不得将本项目用于商业销售、收费分发或其他营利性活动。
-
-## 汉化内容可能存在翻译偏差、术语不统一、文本遗漏或显示异常等问题。欢迎玩家反馈和提出修正建议，但请理解汉化质量无法保证完全准确。
-
-## 本项目不包含游戏本体，不鼓励或提供任何未经授权的游戏资源传播。请通过官方及合法渠道获取游戏。
-
-## 如版权持有者或相关权利人认为本项目侵犯了其合法权益，请通过项目发布页面提供的联系方式与维护者联系。经核实后，维护者将积极配合处理相关内容。
-
-## 本项目为非官方粉丝汉化，所有原始作品版权均归其合法权利人所有。支持正版游戏，尊重原创作者。
+1. 本仓库内由作者编写的工具源码、Python 脚本、译文映射 JSON 及文档遵循 **MIT License** 开源，欢迎自由学习、修改、二次创作与提交 PR。
+2. 本仓库**不包含**任何《Lust & Lead》原版游戏本体、贴图、模型、音频、字体二进制文件或受版权保护的 `.pak` / `.ucas` / `.utoc` 原版资源。
+3. 《Lust & Lead》及相关商标、美术与游戏内容版权均归原作者所有；本汉化补丁仅为非商业性质的爱好者本地化研究与交流作品，请支持正版游戏。
+4. 译文由 AI 模型（`gemini4h`、`gemini4he`）辅助翻译并经本地测试封装，如有漏译或表述不当欢迎通过 Issue 反馈。
