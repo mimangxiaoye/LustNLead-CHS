@@ -5,6 +5,10 @@
 - **翻译方式**：使用 AI 进行翻译（翻译模型：`gemini4h` 和 `gemini4he`）
 - **开源协议**：MIT License（仅针对本仓库的汉化工具源码、脚本与译文映射数据）
 
+## 目前已知问题
+1.尚未在其他电脑上测试，本人的电脑是win10。我没有另外一台设备进行测试。所以说如果下载出了报错请及时反馈我。
+2.未参与人工精校，全程都在使用ai进行翻译，如介意请不要游玩
+
 ## 下载与安装说明
 
 前往本仓库右侧 **[Releases](https://github.com/mimangxiaoye/LustNLead-CHS/releases)** 页面下载最新压缩包 `LustNLead_v0.0.1b_CHS_Patch.zip`。
