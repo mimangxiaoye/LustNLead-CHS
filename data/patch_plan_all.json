@@ -469,13 +469,6 @@
       "trans": "缩小"
     }
   ],
-  "Blueprints/UI/BPW_VersionNumber": [
-    {
-      "key": "3826BB2E487933F0AD9A88AB5DF6BAB9",
-      "orig": "Lust & Lead Version Number 0.0.1b Alpha Supporter Build - 12/10/2026",
-      "trans": "《Lust & Lead》汉化版 v0.0.1b Alpha 支持者测试版 - 2026/12/10"
-    }
-  ],
   "Blueprints/UI/CommonUI/DT_UIInput": [
     {
       "key": "8084A76B406445708FAEB7A2D156A540",
@@ -851,7 +844,7 @@
     {
       "key": "9580BB9B4532F9C08F35C88D9A55C817",
       "orig": "Version 0.0.1b Alpha Supporter Build - 12/10/2026",
-      "trans": "v0.0.1b Alpha 支持者测试版 - 2026/12/10"
+      "trans": "v0.0.1b Alpha 支持者测试版 - 2026/12/10 社区中文翻译补丁 by 迷茫小业 制作"
     }
   ],
   "Blueprints/UI/Menu/WBP_Menu": [
@@ -5725,6 +5718,13 @@
       "key": "724DEE0F47F6D31FEF3927B0E51F1782",
       "orig": "Let's go.",
       "trans": "走吧。"
+    }
+  ],
+  "Blueprints/UI/BPW_VersionNumber": [
+    {
+      "key": "3826BB2E487933F0AD9A88AB5DF6BAB9",
+      "orig": "Lust & Lead Version Number 0.0.1b Alpha Supporter Build - 12/10/2026",
+      "trans": "《Lust & Lead》汉化版 v0.0.1b Alpha 支持者测试版 - 2026/12/10"
     }
   ]
 }

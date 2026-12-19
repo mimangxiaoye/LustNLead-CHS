@@ -1,8 +1,9 @@
 # Lust & Lead 简体中文汉化补丁
 
 - **适用游戏版本**：`v0.0.1b` Alpha Supporter Build (Windows / Unreal Engine 5.6)
-- **当前发布版本**：`0.0.1`
+- **当前发布版本**：`0.0.2`
 - **翻译方式**：使用 AI 进行翻译（翻译模型：`gemini4h` 和 `gemini4he`）
+- **制作署名**：社区中文翻译补丁 by 迷茫小业 制作
 - **开源协议**：MIT License（仅针对本仓库的汉化工具源码、脚本与译文映射数据）
 
 ## 更新0.0.2版本，在主界面上的版本号后面增加了我的水印，避免出现某些问题。如果你不喜欢水印版本，可以在标签页面下载0.0.1版本
@@ -13,12 +14,12 @@
 
 ## 下载与安装说明
 
-前往本仓库右侧 **[Releases](https://github.com/mimangxiaoye/LustNLead-CHS/releases)** 页面下载最新压缩包 `LustNLead_v0.0.1b_CHS_Patch.zip`。
+前往本仓库右侧 **[Releases](https://github.com/mimangxiaoye/LustNLead-CHS/releases)** 页面下载最新压缩包 `LustNLead_v0.0.1b_CHS_Patch_0.0.2.zip`。
 
 **解压之后替换游戏文件就可以玩了。**
 
 具体步骤：
-1. 下载 `LustNLead_v0.0.1b_CHS_Patch.zip`。
+1. 下载 `LustNLead_v0.0.1b_CHS_Patch_0.0.2.zip`。
 2. 将压缩包解压到游戏根目录（即包含 `LustNLead` 文件夹和 `LustNLead.exe` 的目录）。
 3. 如果系统提示是否替换文件，选择替换即可。
 4. 直接启动游戏即可体验中文版。
@@ -98,6 +99,10 @@ retoc to-zen --version UE5_6 .\mod_chs_ue56 .\out\LustNLead-Windows_99_CHS_P.uto
 这是我的爱发电 https://afdian.com/a/mimangxiaoye 请我喝杯咖啡。当然，这并非强制，你完全可以不赞助。
 
 ## 更新日志
+
+### 0.0.2
+- 首页主菜单版本栏（`BPW_MenuVersion`）末尾添加署名：`社区中文翻译补丁 by 迷茫小业 制作`（仅在首页显示）。
+- 局内右下角版本号（`BPW_VersionNumber`）保持原有汉化文本显示，不添加上述署名后缀。
 
 ### 0.0.1
 - 首次发布，适配 UE 5.6。

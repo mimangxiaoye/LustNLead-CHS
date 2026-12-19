@@ -236,10 +236,10 @@ GLOBAL_UI = {
 
 PER_FILE = {
     "Blueprints/UI/BPW_VersionNumber": {
-        "Lust & Lead Version Number 0.0.1b Alpha Supporter Build - 12/10/2026": "《Lust & Lead》汉化版 v0.0.1b Alpha 支持者测试版 - 2026/12/10"
+        "Lust & Lead Version Number 0.0.1b Alpha Supporter Build - 12/10/2026": "Lust & Lead Version Number 0.0.1b Alpha Supporter Build - 12/10/2026 社区中文翻译补丁 by 迷茫小业 制作"
     },
     "Blueprints/UI/Menu/BPW_MenuVersion": {
-        "Version 0.0.1b Alpha Supporter Build - 12/10/2026": "v0.0.1b Alpha 支持者测试版 - 2026/12/10"
+        "Version 0.0.1b Alpha Supporter Build - 12/10/2026": "v0.0.1b Alpha 支持者测试版 - 2026/12/10 社区中文翻译补丁 by 迷茫小业 制作"
     },
     "Blueprints/UI/Menu/BPW_MOTD": {
         "KNOWN ISSUES": "已知问题",
