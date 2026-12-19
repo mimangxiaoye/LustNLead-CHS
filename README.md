@@ -88,6 +88,9 @@ python .\scripts\patch_kismet_textconst.py `
 retoc to-zen --version UE5_6 .\mod_chs_ue56 .\out\LustNLead-Windows_99_CHS_P.utoc
 ```
 
+## 赞助
+这是我的爱发电 https://afdian.com/a/mimangxiaoye 请我喝杯咖啡。当然，这并非强制，你完全可以不赞助。
+
 ## 更新日志
 
 ### 0.0.1
