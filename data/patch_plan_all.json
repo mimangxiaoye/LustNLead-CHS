@@ -5666,6 +5666,11 @@
       "key": "CD56461A456C3FAD2888E0BC3B916D22",
       "orig": "Just a gut feeling.",
       "trans": "只是直觉罢了。"
+    },
+    {
+      "key": "84AF43E44EAADDA3B815818CFBF5CB42",
+      "orig": "Never mind.",
+      "trans": "算了，没事。"
     }
   ],
   "Data/Dialogue/DS_TestDialogue": [
@@ -5725,6 +5730,3610 @@
       "key": "3826BB2E487933F0AD9A88AB5DF6BAB9",
       "orig": "Lust & Lead Version Number 0.0.1b Alpha Supporter Build - 12/10/2026",
       "trans": "《Lust & Lead》汉化版 v0.0.1b Alpha 支持者测试版 - 2026/12/10"
+    }
+  ],
+  "Animations/Cinematics/Bandit/VO/S_Ban_00_1-01": [
+    {
+      "key": "C708E3284F306775F049449F7C5CF45E",
+      "orig": "Stop right there! Don't you be turnin' around!",
+      "trans": "站住别动！不许转过头来！"
+    }
+  ],
+  "Animations/Cinematics/Bandit/VO/S_Ban_00_1-02": [
+    {
+      "key": "AC16E4C64248817541451AA94A9EB3D7",
+      "orig": "That's it, that's it... Now, you're gonna give me all your shit! Money, guns, clothes, I don't give a fuck, I want it.",
+      "trans": "就这样，就这样……现在，把你身上的东西全给我交出来！钱、枪、衣服，老子不管，我全都要。"
+    }
+  ],
+  "Animations/Cinematics/Bandit/VO/S_Ban_00_1-03": [
+    {
+      "key": "79949D5644E3E0E4FC838FB2FE742DE1",
+      "orig": "I ain't your friend...! Now gimme your shit. Raise your hands. Slowly, now!",
+      "trans": "我不是你朋友……！现在把你身上的东西全交出来。把手举起来，慢点！"
+    }
+  ],
+  "Animations/Cinematics/Bandit/VO/S_Ban_00_1-04": [
+    {
+      "key": "7EA6C3E746311FEAEC29839A6E506938",
+      "orig": "Good, good. Now turn around.",
+      "trans": "很好，很好。现在转过身去。"
+    }
+  ],
+  "Animations/Cinematics/Bandit/VO/S_Ban_00_1-05": [
+    {
+      "key": "DC2D62A044476104F1553FA1F559FAA2",
+      "orig": "Wha... What the fuck? What are you!?",
+      "trans": "什……我靠？你到底是什么怪物！？"
+    }
+  ],
+  "Animations/Cinematics/Bandit/VO/S_Ban_00_1-06": [
+    {
+      "key": "255B25E141F81C87C5DAA19A83B29879",
+      "orig": "What the fuck are you!?",
+      "trans": "你他妈到底是什么东西！？"
+    }
+  ],
+  "Animations/Cinematics/Bandit/VO/S_Ban_00_1-07": [
+    {
+      "key": "115BF55546B8334F210F0E84D8BD97D2",
+      "orig": "You... You're with them! You're with them devils! I ain't gonna listen to no devil bullshit!",
+      "trans": "你……你跟它们是一伙的！你跟那帮魔鬼是一伙的！老子才不听什么魔鬼鬼话！"
+    }
+  ],
+  "Animations/Cinematics/Bandit/VO/S_Ban_00_1-08": [
+    {
+      "key": "437EEB8649E72048E05787A08C047534",
+      "orig": "Shut the fuck up!",
+      "trans": "给我闭上臭嘴！"
+    }
+  ],
+  "Animations/Cinematics/Bandit/VO/S_Ban_00_1-09": [
+    {
+      "key": "9E53E73446BDBC462917BE8B1602E8E1",
+      "orig": "W-what the fu--",
+      "trans": "什、什么鬼——"
+    }
+  ],
+  "Animations/Cinematics/Bandit/VO/S_Rich_00_1-01": [
+    {
+      "key": "044B94E24A7D4FDCA2BF75AD27EE0486",
+      "orig": "Friend, I don't think you want this.",
+      "trans": "朋友，我觉得你不会想这样做的。"
+    }
+  ],
+  "Animations/Cinematics/Bandit/VO/S_Rich_00_1-02": [
+    {
+      "key": "7911A86F41DE214F326BA49C9E802B65",
+      "orig": "Look, it's been a rough day. Why don't you lower the gun and we can talk things out.",
+      "trans": "听着，今天已经够糟心的了。不如你先把枪放下，我们好好谈谈。"
+    }
+  ],
+  "Animations/Cinematics/Bandit/VO/S_Rich_00_1-03": [
+    {
+      "key": "C1FC1D0248970345A2444A8FB76647B3",
+      "orig": "You're gonna wanna turn around.",
+      "trans": "你最好转过身去。"
+    }
+  ],
+  "Animations/Cinematics/Bandit/VO/S_Rich_00_1-04": [
+    {
+      "key": "4E30ACD54F901F7C80996B9104F754F1",
+      "orig": "I ain't joking, turn around!",
+      "trans": "我没在开玩笑，转过身去！"
+    }
+  ],
+  "Animations/Cinematics/Bandit/VO/S_Rich_00_1-05": [
+    {
+      "key": "661EC3F8454D34F13054289EB1452BF1",
+      "orig": "Alright, lady... or whatever you are. Should I be thanking you for that or...?",
+      "trans": "好吧，女士……或者不管你是什么东西。刚才那一下我该谢你，还是……？"
+    }
+  ],
+  "Animations/Cinematics/Bandit/VO/S_Rich_00_1-06": [
+    {
+      "key": "E6D03E66463A2A455F6DB89869A7FF05",
+      "orig": "...We just met.",
+      "trans": "……我们才刚认识。"
+    }
+  ],
+  "Animations/Cinematics/Bandit/VO/S_Warrior_00_1-03": [
+    {
+      "key": "E17ADFE7467F953CD967B18B6C5F5A0C",
+      "orig": "Like what you see?",
+      "trans": "喜欢你看到的吗？"
+    }
+  ],
+  "Animations/Cinematics/Bandit/VO/S_Warrior_00_1-04": [
+    {
+      "key": "C70228E74DD87E830CC4CBA489024C28",
+      "orig": "Too bad, big boy... Because your friend was just the beginning...",
+      "trans": "真可惜啊，大个子……因为你的朋友只是个开始……"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Reb_01_1-01": [
+    {
+      "key": "067088F7473762540018109300514AB8",
+      "orig": "I hate it when you combine my name with that word.",
+      "trans": "我最讨厌你把我的名字和那个词放一块儿说。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Reb_01_1-02": [
+    {
+      "key": "193AF237480384F383D3769B656051E6",
+      "orig": "Oh uh... Supplies. I'm coming with.",
+      "trans": "哦，呃……补给品。我也跟你们一起去。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Reb_01_1-03": [
+    {
+      "key": "4875C850498E811842C8F0968B10B71E",
+      "orig": "I-I've been authorized by the professor to provide weapons and gear. On behalf of Newfield of course.",
+      "trans": "我、我得到了教授的授权，为你提供武器和装备。当然，是代表纽菲尔德。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Reb_01_1-04": [
+    {
+      "key": "5E0BA28043C26EACE0EB989CC175C679",
+      "orig": "H-haha. Y-yeah... I mean... I'm safe, right? I have this artifact specifically for... scared girls like me... haha...",
+      "trans": "哈、哈哈。是、是啊……我是说……我很安全，对吧？我还有这件神器，专门用来保护……像我这样胆小的女孩……哈哈……"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Rich_01_1-01": [
+    {
+      "key": "8000EC73404950DFD0858ABEE8AEE5D7",
+      "orig": "And where is here, exactly?",
+      "trans": "这里到底是哪儿？"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Rich_01_1-02": [
+    {
+      "key": "0A730F9B489EA6AF437BCEA0127E758C",
+      "orig": "I can see that, why are we here?",
+      "trans": "我看得出来，我们为什么来这里？"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Rich_01_1-03": [
+    {
+      "key": "AC1307FA440FD2E9029187901B293367",
+      "orig": "Unblock it? What, am I looking for a key?",
+      "trans": "打通？怎么，我得找把钥匙吗？"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Rich_01_1-04": [
+    {
+      "key": "8ECA7CFB471214ED751BA7B7A919895A",
+      "orig": "What's that?",
+      "trans": "那是什么？"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Rich_01_1-05": [
+    {
+      "key": "B8B0A95E4B4DD99238E013951C6BB822",
+      "orig": "You are?",
+      "trans": "你是？"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Rich_01_1-06": [
+    {
+      "key": "F679A78E4707EA0BF07D378E59E0F7C9",
+      "orig": "Right... You gonna be okay?",
+      "trans": "行……你没事吧？"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Rich_01_1-07": [
+    {
+      "key": "7007AFBA40AAB60DC01DEEB9FDDB647C",
+      "orig": "She has?",
+      "trans": "她去过？"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Rich_01_1-08": [
+    {
+      "key": "8F8777A84DB533F4103D428A96B1381F",
+      "orig": "So... she saw them all get slaughtered?",
+      "trans": "所以……她亲眼看着他们全被屠杀了？"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Rich_01_1-09": [
+    {
+      "key": "B9F5A67B43BA799D6A12D1BC60ACED47",
+      "orig": "...I see.",
+      "trans": "……我明白了。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Rup_01_1-01": [
+    {
+      "key": "006CD6C74981C9882DBBF586DFFA1148",
+      "orig": "Looks like we're here.",
+      "trans": "看来我们到了。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Rup_01_1-02": [
+    {
+      "key": "98D19D0E43064870AD55C2ADA8D5905F",
+      "orig": "The Graveyard.",
+      "trans": "墓园。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Rup_01_1-03": [
+    {
+      "key": "98754937453FBF3E93F9B1B5B28AB384",
+      "orig": "The route to the Shadow Queen's castle is blocked. The only way to unblock it... is through here.",
+      "trans": "通往暗影女王城堡的路被封死了。唯一能打通它的办法……就是从这里过去。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Rup_01_1-04": [
+    {
+      "key": "29A26B854C188B8C348F0E8CCD07B3F1",
+      "orig": "To be honest, I'm not certain. Are you Rebby, ready?",
+      "trans": "老实说，我也不太确定。丽贝，你准备好了吗？"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Rup_01_1-05": [
+    {
+      "key": "E646E82B43229E28EA1E9D8E2A15517E",
+      "orig": "Indeed, no need to be nervous. You've already been through this after all.",
+      "trans": "确实，没必要紧张。毕竟你都已经经历过一次了。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Rup_01_1-06": [
+    {
+      "key": "4EAAE15249A8788559AADCAAF648C481",
+      "orig": "Yes, she entered with a group of hunters once and came out completely unscathed!",
+      "trans": "是的，她曾经和一群猎人一起进去过，结果毫发无损地出来了！"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Rup_01_1-07": [
+    {
+      "key": "A0548C1140FE599CE1EB89BEE569C868",
+      "orig": "Dramatic phrasing... But yes.",
+      "trans": "说得挺戏剧化的……但没错。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Enter/VO/S_Rup_01_1-08": [
+    {
+      "key": "23A022C345150CA08D0406A0DBD86004",
+      "orig": "I'll be staying behind as I have no such protections, myself. But please do tell me if you feel... aroused again at any point. I'll have to make note.",
+      "trans": "我就留在这儿了，毕竟我自己没有那种防护。不过如果之后你再感到……兴奋的话，请务必告诉我，我得记录下来。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Reb_01_2-01": [
+    {
+      "key": "181C888847467209C21ECEA38F0A22AE",
+      "orig": "A... Riot...?",
+      "trans": "一场……暴动……？"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Reb_01_2-02": [
+    {
+      "key": "26A2D1BD41292078FE684E895C5D7331",
+      "orig": "He-- it-- they-- wha--",
+      "trans": "他——它——他们——什么——"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Reb_01_2-03": [
+    {
+      "key": "855A936D42529EF0694471B81E90D1C3",
+      "orig": "He's a perverted lunatic!",
+      "trans": "他是个变态疯子！"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Reb_01_2-04": [
+    {
+      "key": "EC2B0CE44023A68035301882D4C4AFA7",
+      "orig": "He... I don't... I don't get it... He... had sex... and...",
+      "trans": "他……我……我不明白……他……做了那种事……然后……"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Reb_01_2-05": [
+    {
+      "key": "722A7B8E433A8DDB3CCEECAA0EA0CBE4",
+      "orig": "You first!",
+      "trans": "你先来！"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Reb_01_2-06": [
+    {
+      "key": "EA6B675648A141E99C2722BCAA0B9386",
+      "orig": "No! Don't you dare!",
+      "trans": "不！你敢！"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Reb_01_2-08": [
+    {
+      "key": "373CE6524E08543C2B171AB500426B15",
+      "orig": "M-maybe...",
+      "trans": "也、也许吧……"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Reb_01_2-09": [
+    {
+      "key": "3CE89FB145D5FAD7CF89FF902D625D5A",
+      "orig": "Maybe your resurrection was like some kind of... maybe it gave you that power. To... purify, evil.",
+      "trans": "也许你的复活就像某种……也许它赋予了你那种力量。去……净化邪恶的力量。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Reb_01_2-10": [
+    {
+      "key": "97B5C2D74C86F618CB99B2A5370104B9",
+      "orig": "I... I'm sorry I just... Not gonna lie, it freaked me out. My heart was thumping, I could feel my blood rush to my face, I thought I was going to faint.",
+      "trans": "我……抱歉，我只是……说真的，刚才吓死我了。我心跳狂飙，能感觉到血直往脸上涌，还以为自己要晕过去了。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Reb_01_2-12": [
+    {
+      "key": "FA245FE44625A67059D1A580D57BAA86",
+      "orig": "It's okay... I've calmed down now. Sorry for calling you a... perverted, evil, sexual deviant, lecherous, lunatic.",
+      "trans": "没事了……我现在冷静下来了。抱歉刚才骂你是个……变态、邪恶、性癖扭曲、好色、疯子。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Reb_01_2-13": [
+    {
+      "key": "E5F725684847C6FA7745B68AD71BF2AE",
+      "orig": "...Okay.",
+      "trans": "……好吧。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rich_01_2-01": [
+    {
+      "key": "207CDEAC47EDDBF5C0B06C8BE7ACB6CE",
+      "orig": "It was a riot.",
+      "trans": "刚才真是闹翻天了。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rich_01_2-02": [
+    {
+      "key": "36A5EE2B4BEE7302B0E8518867D1966E",
+      "orig": "Just act normal for once.",
+      "trans": "就正常点一回吧。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rich_01_2-03": [
+    {
+      "key": "1FD13D8B4CFA9E58756BC99937EB8B99",
+      "orig": "Calm down. I didn't. It was... strange. Like I... felt this power flowing through me. Like I was somehow... banishing the evil from their bodies.",
+      "trans": "冷静点，我没有。那感觉……很奇怪。就像我……感觉到有股力量流经我的身体。就像我在以某种方式……驱逐它们体内的邪恶。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rich_01_2-04": [
+    {
+      "key": "6DFB125A44910A633EE95D9BB5766A9C",
+      "orig": "...Expired.",
+      "trans": "……过期了。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rich_01_2-05": [
+    {
+      "key": "08FC0A294968D2702D4C56835C202669",
+      "orig": "...I don't know what's happening to me.",
+      "trans": "……我不知道自己怎么了。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rich_01_2-06": [
+    {
+      "key": "2CCDF1A5419943E6FE34DAA5444B0611",
+      "orig": "Maybe?",
+      "trans": "也许？"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rich_01_2-07": [
+    {
+      "key": "C198F50A4297C0FA2EF898B4A6E8B708",
+      "orig": "Look... Sorry you had to see that.",
+      "trans": "听着……抱歉让你看到那一幕。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rich_01_2-08": [
+    {
+      "key": "0CECD28E42D4B449E1F0429CD80CFE15",
+      "orig": "I... don't think that's what you said.",
+      "trans": "我……不觉得你刚才是这么说的。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rich_01_2-09": [
+    {
+      "key": "66C60A0D464395FD12272CBBEB5AA427",
+      "orig": "Are you ever getting up?",
+      "trans": "你到底还起不起来了？"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rich_01_2-10": [
+    {
+      "key": "C118BCC040C6111B1CDC66832CA85358",
+      "orig": "In that position?",
+      "trans": "用那种姿势？"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rich_01_2-11": [
+    {
+      "key": "D72F5C644795BA3D21B9B3A57A48EEA7",
+      "orig": "Look, you can think back at the Saloon, we need to leave before anything nasty appears.",
+      "trans": "听着，你可以回酒馆再慢慢想，我们得在什么恶心东西冒出来之前离开这里。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rup_01_2-01": [
+    {
+      "key": "EB3C195D4E7AA5DB135C0C900C70B4D9",
+      "orig": "Haha! Bravo, you both lived!",
+      "trans": "哈哈！干得漂亮，你们俩都活下来了！"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rup_01_2-02": [
+    {
+      "key": "3DAA5ED04F276E0D67B8A2BF5AC2E197",
+      "orig": "Sort of. How was it?",
+      "trans": "算是吧。感觉怎么样？"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rup_01_2-03": [
+    {
+      "key": "81B2545F45CCB5CDC3629181CFE25124",
+      "orig": "Jolly good. I knew you could do it. So, tell me, what happened?",
+      "trans": "太好了，我就知道你能行。快告诉我，刚才发生什么了？"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rup_01_2-04": [
+    {
+      "key": "54614E704EF5530EBB83DDBF4A6A471F",
+      "orig": "Words, Rebby, I remember you being able to speak them.",
+      "trans": "说话啊，丽贝，我记得你是会说话的。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rup_01_2-05": [
+    {
+      "key": "8310891244CDAFF57995E7A4E02B97E2",
+      "orig": "...Okay, I think I know what's going on. Never mind, I'm confused.",
+      "trans": "……好吧，我想我明白是怎么回事了。算了，我又迷糊了。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rup_01_2-06": [
+    {
+      "key": "64754CC04D8839FECED8E2809F452E05",
+      "orig": "Really, now? Richie, care to explain?",
+      "trans": "真的假的？里奇，能解释一下吗？"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rup_01_2-07": [
+    {
+      "key": "FB4911944733A25DA1A5EEB521FD3AE6",
+      "orig": "So, let me get this straight. You had... intercourse, with a monster and they...",
+      "trans": "等等，让我理一理。你跟一个怪物……发生了性关系，然后它们就……"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rup_01_2-08": [
+    {
+      "key": "30C065DA407FABF8013B46871D6B722B",
+      "orig": "Well... that's certainly new.",
+      "trans": "好吧……这倒真是新鲜事。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rup_01_2-09": [
+    {
+      "key": "BF7A981F47ADDE6379A2289FEC51E442",
+      "orig": "Interesting hypothesis...",
+      "trans": "有趣的假说……"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rup_01_2-10": [
+    {
+      "key": "10990CEB456D0D826F1257AF53021988",
+      "orig": "Hmm... Could it be that you were aroused, Rebby?",
+      "trans": "嗯……难道你刚才兴奋起来了吗，丽贝？"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rup_01_2-12": [
+    {
+      "key": "BB5BA5EF4E7869BCBFDFD6B6F95D2F34",
+      "orig": "I'm just thinking.",
+      "trans": "我只是在想事情。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rup_01_2-13": [
+    {
+      "key": "650CE6304E84AB8C4F4B3F9AC2790FA2",
+      "orig": "The mind never rests.",
+      "trans": "思绪从未停歇。"
+    }
+  ],
+  "Animations/Cinematics/Graveyard_Exit/VO/S_Rup_01_2-14": [
+    {
+      "key": "8B0C5674431B46D03F83AB904BE5151D",
+      "orig": "Fair point. Let's go.",
+      "trans": "说得有理。走吧。"
+    }
+  ],
+  "Animations/Cinematics/Intro/VO/00_0_CantBeGood": [
+    {
+      "key": "BBF5733D47D50D819A2215932093FBC2",
+      "orig": "Well... That can't be good.",
+      "trans": "好吧……这肯定不是什么好事。"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Reb_00_3-01": [
+    {
+      "key": "A8409C1F4E4B9A3654D72EA17AAEE576",
+      "orig": "You said he was dead!",
+      "trans": "你说过他死了！"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Reb_00_3-02": [
+    {
+      "key": "A1E5F9A04010112D36F0A7BDF1838FD9",
+      "orig": "Don't look at me.",
+      "trans": "别看我。"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Reb_00_3-03": [
+    {
+      "key": "FDEBAC5C48F6292ECAAAD39AA0406F8E",
+      "orig": "I said don't look at me!",
+      "trans": "我说了别看我！"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Reb_00_3-04": [
+    {
+      "key": "D4E8CB5442019B70D5CCBBBE66280D97",
+      "orig": "I-it's Rebecca!",
+      "trans": "是、是丽贝卡！"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Reb_00_3-05": [
+    {
+      "key": "8686430E4F12118A3F1B79A48D0DBF58",
+      "orig": "Cut--",
+      "trans": "停——"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Reb_00_3-06": [
+    {
+      "key": "DA20F04D418A19F1FA59BBBEDF410148",
+      "orig": "I-I think this is a bad idea. He's a...! I don't know what he is but he's not human...! P-plus I think he was ogling me.",
+      "trans": "我、我觉得这是个坏主意。他是个……！我不知道他是什么，但他肯定不是人类……！而、而且我觉得他刚才在偷看我。"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Reb_00_3-07": [
+    {
+      "key": "3F48F16846606FBD7AC6FCA357D0BD4E",
+      "orig": "Professor!",
+      "trans": "教授！"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rich_00_3-01": [
+    {
+      "key": "ED619F5E49D7DFAF110589A1F1CA88B6",
+      "orig": "Friendly? Do I look friendly?",
+      "trans": "友善？我看起来像友善的样子吗？"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rich_00_3-02": [
+    {
+      "key": "A4A2E54D4029C7BC0A28CFAE0D7DC438",
+      "orig": "I'm not dead.",
+      "trans": "我没死。"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rich_00_3-03": [
+    {
+      "key": "53709F6C4A7114A120A2EAA04A8DDA74",
+      "orig": "Who are you two?",
+      "trans": "你们两个是谁？"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rich_00_3-04": [
+    {
+      "key": "990363994B7F8DFDE189B09C0BA6B071",
+      "orig": "How come you two are out here? I just saw someone get his head cut off.",
+      "trans": "你们两个怎么会在外面？我刚看见有人的头被砍下来了。"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rich_00_3-05": [
+    {
+      "key": "AF03EFC047E956A002E64DA695993B57",
+      "orig": "Do you even have guns?",
+      "trans": "你们连枪都有吗？"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rich_00_3-06": [
+    {
+      "key": "B4433D9A451232F1A1588CAB9D28FB56",
+      "orig": "Newfield?",
+      "trans": "纽菲尔德？"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rich_00_3-07": [
+    {
+      "key": "0483D0E04DD135AD11AB158E7742D49B",
+      "orig": "A lift? Wait, town you mean...",
+      "trans": "搭便车？等等，你是说去镇上……"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rich_00_3-08": [
+    {
+      "key": "A12E15BF4AA21638469889B53B8FAB7C",
+      "orig": "...Yeah... Yeah, okay, I'll join you.",
+      "trans": "……好……行吧，我加入你们。"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rich_00_3-09": [
+    {
+      "key": "14916255470DF22D5350BA99B1DF0384",
+      "orig": "Richard... Richard Vermont.",
+      "trans": "理查德……理查德·佛蒙特。"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rich_00_3-11": [
+    {
+      "key": "639DF6C24EC872B8B331C7A11FC74428",
+      "orig": "No idea.",
+      "trans": "不知道。"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rup_00_3-01": [
+    {
+      "key": "6B91ED11409D1D2C77CF36A5C2030F47",
+      "orig": "G-good heavens! H-he appears to have... woken up!",
+      "trans": "天、天哪！他、他好像……醒过来了！"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rup_00_3-02": [
+    {
+      "key": "066C6C3A46811AD73534F8B32496A7B2",
+      "orig": "I-I mean yes, I had... I had thought as much. I-I say old boy, are you friendly perchance?",
+      "trans": "我、我是说对，我……我早就这么觉得了。我说老兄，你该不会是友善的吧？"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rup_00_3-03": [
+    {
+      "key": "35B26F804CFCF6022B50718DD9ACDF56",
+      "orig": "Well... To be honest, old chap, it's hard to tell. You look rather... dead.",
+      "trans": "嗯……老实说，老兄，很难判断。你看起来相当……像个死人。"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rup_00_3-04": [
+    {
+      "key": "F01FBE88423AFC33EAFFE48131B346CA",
+      "orig": "I-indeed, dead men aren't the best talkers are they, right Rebby?",
+      "trans": "确、确实，死人不太擅长聊天，对吧丽贝？"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rup_00_3-05": [
+    {
+      "key": "AA5455B2403002800E48929D4A4A3F71",
+      "orig": "Me? Oh, well I'm Professor Evergreen. Rupert Evergreen... The Third.",
+      "trans": "我？哦，我是埃弗格林教授。鲁珀特·埃弗格林……三世。"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rup_00_3-06": [
+    {
+      "key": "D16C8D684326EFDB2CEC2AA835E66E64",
+      "orig": "And this young lady is Rebby.",
+      "trans": "这位年轻女士是丽贝。"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rup_00_3-07": [
+    {
+      "key": "656CAD9D49C8BE6AEC348AAACB7C42F1",
+      "orig": "That certainly sounds unfortunate.",
+      "trans": "听起来确实挺倒霉的。"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rup_00_3-08": [
+    {
+      "key": "D0A2049544E8735A89B42BB4DA5F63BF",
+      "orig": "Guns? No, no, no. Well, actually yes but not to use. We're researchers with Newfield.",
+      "trans": "枪？不不不。好吧，其实是有，但不是拿来用的。我们是纽菲尔德的研究人员。"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rup_00_3-09": [
+    {
+      "key": "853BC95547906D9BCAE9A983CF872EBC",
+      "orig": "It's a... Well, probably best not to talk out here. We're heading into town, if you'd like a lift?",
+      "trans": "那是个……嗯，在外面还是别细说了。我们正准备进镇，你要搭个便车吗？"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rup_00_3-10": [
+    {
+      "key": "C03208BA407CF244D278B6B2F7DC2B4B",
+      "orig": "Bellemort.",
+      "trans": "贝尔莫特。"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rup_00_3-11": [
+    {
+      "key": "0C9692EC4607E69C054905BA74578C4B",
+      "orig": "Jolly good! Come along now, Mister...?",
+      "trans": "太好了！快跟上吧，这位……先生？"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rup_00_3-12": [
+    {
+      "key": "705DC824489B705D3FAFFB8ED2BFA970",
+      "orig": "Well, you are very oglable.",
+      "trans": "嗯，你确实很养眼嘛。"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rup_00_3-13": [
+    {
+      "key": "27ABC9874615F0BF2083B083FB9D0F51",
+      "orig": "I jest! There's nothing oglable about you at all. Besides, he probably only likes green women...or some such. I get the feeling the chap's harmless.",
+      "trans": "我开玩笑的！你身上根本没什么可偷看的。再说了，他大概只喜欢绿皮肤的女人……之类的。我觉得这小伙子没什么害处。"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rup_00_3-14": [
+    {
+      "key": "FDFFF60B4B9EED7589EBDBB057FE3CBB",
+      "orig": "And this is our company-issued Rupert Mobile. She's a beauty, eh?",
+      "trans": "这辆是我们公司配发的“鲁珀特座驾”。很漂亮吧，嗯？"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rup_00_3-15": [
+    {
+      "key": "6D0CF3B44E8FCF4238A426B44A95235A",
+      "orig": "Never seen a car before?",
+      "trans": "以前没见过汽车吗？"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rup_00_3-16": [
+    {
+      "key": "59B9EB114A5395DD5FBF47BDAA6912AB",
+      "orig": "You're... Quite the old boy, aren't you?",
+      "trans": "你……真是个老资格啊，不是吗？"
+    }
+  ],
+  "Animations/Cinematics/Intro_RebRup/Dialogue/S_Rup_00_3-17": [
+    {
+      "key": "9BFCD3F84ACC1702933F28A5A215585F",
+      "orig": "Well... Hop in, perhaps there'll be answers in town.",
+      "trans": "好吧……上车吧，也许镇上会有答案。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-01": [
+    {
+      "key": "4550157A416AA61240B48AAC34B19A33",
+      "orig": "No! No, he's talking to me.",
+      "trans": "不！不，他是在跟我说话。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-02": [
+    {
+      "key": "6674538844D44E1604DE1DBE34A111F2",
+      "orig": "Yeah.",
+      "trans": "嗯。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-03": [
+    {
+      "key": "A7E0290D4529F9D232E0E6AEA839957E",
+      "orig": "Just sit down.",
+      "trans": "坐下吧。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-04": [
+    {
+      "key": "8526FEC94491306204E0B595444B6DB9",
+      "orig": "Howdy, Rupert. I see you...",
+      "trans": "哟，鲁珀特。我看到你……"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-05": [
+    {
+      "key": "B155DE8D4AE645E16B3DC7B4D83C494D",
+      "orig": "Brought... a friend?",
+      "trans": "带了个……朋友？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-06": [
+    {
+      "key": "2489EA9C49B241A96A2E46A0471ECB7E",
+      "orig": "Alright, y'all, either enjoy yourselves or get out. Everyone is welcome here, and I mean everyone.",
+      "trans": "行了各位，要么好好享受，要么就滚出去。这里欢迎所有人，我是说真正意义上的所有人。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-07": [
+    {
+      "key": "B3BF4CEA483D6EE730BFCA8FDE46C12C",
+      "orig": "Why do you always talk about me like I'm some kinda wild animal.",
+      "trans": "你为什么总把我当成什么野生动物一样谈论？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-08": [
+    {
+      "key": "67665EDB4BE1A2E4A08F49A42C0AE895",
+      "orig": "...No.",
+      "trans": "……不。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-09": [
+    {
+      "key": "B2B56473493A75AC487D699CADDB15EE",
+      "orig": "I appointed myself, thank you very much. And you. What are you?",
+      "trans": "我自己封的，多谢关心。还有你，你又是什么东西？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-10": [
+    {
+      "key": "C7F5EBA74D7D057090DB17906E027972",
+      "orig": "Yeah. You some kinda... burn victim?",
+      "trans": "是啊。你是那种……烧伤患者吗？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-11": [
+    {
+      "key": "19AFD3C74A741CF4A70A2BAADC3BE7B6",
+      "orig": "Cause I ain't never seen a burn victim turn green but I've also never seen whatever the hell you are.",
+      "trans": "因为我从没见过烧伤的人变成绿色的，但也从没见过你这种鬼东西。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-12": [
+    {
+      "key": "396E9EBD45FADEE80E050B9BF962E04B",
+      "orig": "Everyone is welcome. Doesn't mean I won't grill you for information. Start with your name. Who are you?",
+      "trans": "欢迎所有人，但这不代表我不会盘问你们打听消息。先报上名字吧，你们是谁？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-13": [
+    {
+      "key": "531D60C0481D408EEC66978162868EB1",
+      "orig": "Richard, huh... Wait... Vermont?",
+      "trans": "理查德是吧……等等……佛蒙特？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-14": [
+    {
+      "key": "2E99BF9F49A039897D0EFC9259E3F6FE",
+      "orig": "Richard Vermont... Richard Vermont... I know that name for some reason.",
+      "trans": "理查德·佛蒙特……理查德·佛蒙特……不知怎么的，我总觉得在哪儿听过这名字。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-15": [
+    {
+      "key": "E9025AA44AC96068CFCEBC8A3A0E4822",
+      "orig": "I got it! You... You're \"The Revenant\" right!?",
+      "trans": "我明白了！你……你就是“亡魂归来者”，对吧！？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-16": [
+    {
+      "key": "73EDAF0146B539B01D33EFA9299B8443",
+      "orig": "An old legend, folk story. Yeah, I read about you. Apparently you died... A lot.",
+      "trans": "一个古老的传说，民间故事。是啊，我读到过关于你的记载。听说你死过……很多次。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-17": [
+    {
+      "key": "B5CBDFA64C8F11BB09D0F0AB8BFD0396",
+      "orig": "Well, I guess the legends are true.You really do always come back. Hell, that must've been, what, fifty years ago?",
+      "trans": "看来传说果然是真的。你真的总能死而复生。见鬼，那次得有……差不多五十年前了吧？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-19": [
+    {
+      "key": "84820EA44B53C2E4FA609FA6163FC83B",
+      "orig": "Well... If it's any consolation, you look pretty good for... what, eighty?",
+      "trans": "好吧……如果这能让你好受点的话，你这年纪……差不多八十了吧？保养得挺不错。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Ciss_00_4-20": [
+    {
+      "key": "EBBC01834A9807D27F12BA948B5F336D",
+      "orig": "Oh, you don't like whiskey, darlin'?",
+      "trans": "哦，你不喜欢威士忌吗，亲爱的？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Math_00_4-01": [
+    {
+      "key": "D2455A77409D348552FD469A93267C0C",
+      "orig": "Wha... who.. who the fuck are you calling \"Sissy\" you--",
+      "trans": "什……你、你他妈叫谁“茜茜”呢你这——"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Math_00_4-02": [
+    {
+      "key": "D25137174544DDAA61171CA8E3B7D43B",
+      "orig": "You're Cissy?",
+      "trans": "你就是茜茜？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Reb_00_4-01": [
+    {
+      "key": "90897DB54BD675E44BE0DE9602A51A16",
+      "orig": "I told you this was a bad idea.",
+      "trans": "我就说过这是个馊主意。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Reb_00_4-02": [
+    {
+      "key": "EC65ECB740A652BDEFBE85AE2F067163",
+      "orig": "Uhh... are you... Alright?",
+      "trans": "呃……你……还好吗？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Reb_00_4-03": [
+    {
+      "key": "8C68FA0F48B7739D974B47AE4175FC45",
+      "orig": "What?",
+      "trans": "什么？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Reb_00_4-04": [
+    {
+      "key": "34F07E3B4C49A54DC8CF1981D3C45C15",
+      "orig": "You... know this place?",
+      "trans": "你……认识这个地方？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Reb_00_4-05": [
+    {
+      "key": "461AC2754C31D5B7BE4E76A2B135F32F",
+      "orig": "Um...",
+      "trans": "嗯……"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Reb_00_4-06": [
+    {
+      "key": "A0FD45D64BF9376811A2189259BCAED6",
+      "orig": "\"The Revenant\"?",
+      "trans": "“亡魂归来者”？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rich_00_4-01": [
+    {
+      "key": "E32078934ADA68B952BC08860AB6B556",
+      "orig": "\"Richie\"...?",
+      "trans": "“里奇”……？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rich_00_4-02": [
+    {
+      "key": "FD71245B419D070BDB322B9F039F24DF",
+      "orig": "That shouldn't be there.",
+      "trans": "那东西不该在那儿。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rich_00_4-03": [
+    {
+      "key": "5825F4DB4CB37C547113FA9A0854D6C3",
+      "orig": "That piano. It's meant to go over there.",
+      "trans": "那架钢琴。它本来应该放在那边。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rich_00_4-04": [
+    {
+      "key": "542D8670423AF49A76A66C93883C8BCC",
+      "orig": "Yeah. Yeah, I do.",
+      "trans": "嗯。嗯，我知道。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rich_00_4-05": [
+    {
+      "key": "23E6DD4C4A981FC8A4FACCB28D823E47",
+      "orig": "Me?",
+      "trans": "我？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rich_00_4-06": [
+    {
+      "key": "FA47BF2C42325ABE0CC2F9B7F9628A6C",
+      "orig": "No, I--",
+      "trans": "不，我——"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rich_00_4-07": [
+    {
+      "key": "50011C0B4B5DBA75B1C5F7B25C5D58A5",
+      "orig": "What happened to \"everyone is welcome\"?",
+      "trans": "说好的“欢迎所有人”呢？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rich_00_4-08": [
+    {
+      "key": "947ADABA42C8EC86A37C2E90B38533C3",
+      "orig": "Richard... Vermont.",
+      "trans": "理查德……佛蒙特。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rich_00_4-09": [
+    {
+      "key": "5FB9269B428641E2A6B2C2A535B09BE5",
+      "orig": "...Yeah.",
+      "trans": "……嗯。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rich_00_4-10": [
+    {
+      "key": "7E51372A460F7954A793CF94C61D57BD",
+      "orig": "I didn't die.",
+      "trans": "我没死。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rich_00_4-11": [
+    {
+      "key": "AD166A8C4D2E58C53024FD96A95B5DE1",
+      "orig": "Right.",
+      "trans": "行。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rich_00_4-13": [
+    {
+      "key": "60B89CF64426871743A8509F3F1B24EE",
+      "orig": "It's been fifty... years...?",
+      "trans": "已经过了……五十年了……？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rup_00_4-01": [
+    {
+      "key": "D2F2A8294A1B5F4C207C2994B82AD7F2",
+      "orig": "Aha! We're here.",
+      "trans": "啊哈！我们到了。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rup_00_4-02": [
+    {
+      "key": "2B6DDE9349D3ED957E0FA2B7D690C419",
+      "orig": "Richie, old boy, are you coming?",
+      "trans": "里奇，老兄，你过来吗？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rup_00_4-03": [
+    {
+      "key": "BD96E084473DD815F80CDBA109FA935B",
+      "orig": "Hello Cissy!",
+      "trans": "你好，茜茜！"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rup_00_4-05": [
+    {
+      "key": "F4D9949544682CA9AEAEB385E1177510",
+      "orig": "Come on over! It's safe. She won't bite.",
+      "trans": "过来吧！很安全的，她不咬人。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rup_00_4-06": [
+    {
+      "key": "84FF5BCD411898509011EEA13DFA9D6B",
+      "orig": "Do you really want me to answer that?",
+      "trans": "你真想让我回答这个问题吗？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rup_00_4-07": [
+    {
+      "key": "D39081B049777BAF2F88A99178A4857B",
+      "orig": "Richie, meet Cissy. She's the Newfield appointed--",
+      "trans": "里奇，认识一下茜茜。她是纽菲尔德指派的——"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rup_00_4-08": [
+    {
+      "key": "C0230AB44FA0C61D934B8D81B116F37C",
+      "orig": "Do you know something?",
+      "trans": "你知道些什么吗？"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rup_00_4-12": [
+    {
+      "key": "ADA72C4C490B2D2121406AA712F6F92E",
+      "orig": "Counterpoint, old chap.",
+      "trans": "我持相反意见，老兄。"
+    }
+  ],
+  "Animations/Cinematics/Intro_Saloon/VO/S_Rup_00_4-13": [
+    {
+      "key": "0140B4C64B732C449D6D78A4F68629C2",
+      "orig": "I think we'll need a couple of whiskeys... And a gin and tonic for Rebby.",
+      "trans": "我想我们需要两杯威士忌……再给丽贝来一杯金汤力。"
+    }
+  ],
+  "Animations/Cinematics/Intro_ShadowQueen/VO/S_Clar_00_3-01": [
+    {
+      "key": "E25398E6467365E90F97E7801523D001",
+      "orig": "Stop!",
+      "trans": "住手！"
+    }
+  ],
+  "Animations/Cinematics/Intro_ShadowQueen/VO/S_Clar_00_3-02": [
+    {
+      "key": "2DA7E71A4ECAB1E1FD08F4B4745F78B8",
+      "orig": "...Quiet.",
+      "trans": "……安静。"
+    }
+  ],
+  "Animations/Cinematics/Intro_ShadowQueen/VO/S_Clar_00_3-03": [
+    {
+      "key": "86B817C444706FEFA11BA2ABC9ABED69",
+      "orig": "What are you doing here?",
+      "trans": "你在这儿干什么？"
+    }
+  ],
+  "Animations/Cinematics/Intro_ShadowQueen/VO/S_Clar_00_3-04": [
+    {
+      "key": "491847CF462EB292DE4B63A9FDF0AD3C",
+      "orig": "You shouldn't be here... Not now... Not ever.",
+      "trans": "你不该来这里……现在不该……永远都不该。"
+    }
+  ],
+  "Animations/Cinematics/Intro_ShadowQueen/VO/S_Clar_00_3-05": [
+    {
+      "key": "D826BE9B462195676F2980A45E69E038",
+      "orig": "Leave. Leave this place at once.",
+      "trans": "离开。立刻离开这个地方。"
+    }
+  ],
+  "Animations/Cinematics/Intro_ShadowQueen/VO/S_Clar_00_3-06": [
+    {
+      "key": "BF479FFF459039FAE65F9F9E7A391999",
+      "orig": "I said leave!",
+      "trans": "我说了滚出去！"
+    }
+  ],
+  "Animations/Cinematics/Intro_ShadowQueen/VO/S_Rich_00_2-01": [
+    {
+      "key": "FD9D36984FF5A9603076C5928D5EFBDE",
+      "orig": "Sightseeing.",
+      "trans": "观光的。"
+    }
+  ],
+  "Animations/Cinematics/Intro_ShadowQueen/VO/S_Rich_00_2-02": [
+    {
+      "key": "76EAC0C142F0C62A68EBC38193F140AC",
+      "orig": "And why is that?",
+      "trans": "那是为什么？"
+    }
+  ],
+  "Animations/Cinematics/Intro_ShadowQueen/VO/S_Rich_00_2-03": [
+    {
+      "key": "7819A4904EDE00473CC8CAA872B69C98",
+      "orig": "...What?",
+      "trans": "……什么？"
+    }
+  ],
+  "Animations/Cinematics/Intro_ShadowQueen/VO/S_Rich_00_2-04": [
+    {
+      "key": "96889E0241D9A33714A11B85AE4F4227",
+      "orig": "Who the hell are you?",
+      "trans": "你他妈是谁？"
+    }
+  ],
+  "Animations/Cinematics/Intro_ShadowQueen/VO/S_Warrior_00_2-02": [
+    {
+      "key": "CF33BB244372AFFB30FAC194D987843C",
+      "orig": "Naughty, Naughty~",
+      "trans": "坏孩子，真不乖～"
+    }
+  ],
+  "Animations/Cinematics/Intro_ShadowQueen/VO/S_Warrior_00_2-05": [
+    {
+      "key": "9F2FCCCE4C0EBDCA7ED43CA2BC6D9922",
+      "orig": "Let me rip his green guts out! I wanna ride him until he croaks!",
+      "trans": "让我把他的绿肠子扯出来！我要骑到他断气为止！"
+    }
+  ],
+  "Animations/Drama/enum_DramaSpeaker": [
+    {
+      "key": "DEA0AD024A05B6663FFA4487AB130688",
+      "orig": "Richard",
+      "trans": "理查德"
+    },
+    {
+      "key": "4A1924FB420F4F746014FE93AE5FF245",
+      "orig": "Rebby",
+      "trans": "丽贝"
+    },
+    {
+      "key": "19C7242C4A4E37DC10B9B3AB95F0D098",
+      "orig": "Rupert",
+      "trans": "鲁珀特"
+    },
+    {
+      "key": "D923E4394478FF518040B9913F2C93E7",
+      "orig": "Cissy",
+      "trans": "茜茜"
+    },
+    {
+      "key": "62BF8CAA438FF23A750E7B836B45091E",
+      "orig": "Shadow Queen",
+      "trans": "暗影女王"
+    },
+    {
+      "key": "546FE64842D794F9C3C53DAED1587025",
+      "orig": "Clarice",
+      "trans": "克拉丽丝"
+    },
+    {
+      "key": "A4C93BFD4CF5CB7EF92E0CA2A430A118",
+      "orig": "Molly",
+      "trans": "莫莉"
+    }
+  ],
+  "Animations/Drama/CarGraveyard/DCut_GraveyardCarJourney": [
+    {
+      "key": "D1ADC56C4CB3548A1AB53A8BF0264A9B",
+      "orig": "U-um...",
+      "trans": "呃、嗯……"
+    },
+    {
+      "key": "EBCFDB7D4EFC1F18F558C6A3AE3507D6",
+      "orig": "Yeah?",
+      "trans": "嗯？"
+    },
+    {
+      "key": "42AC8BD0469813A919A361A5F4E8569C",
+      "orig": "But nothing. I'm just heading in this direction, that's all.",
+      "trans": "没什么但是的。我只是刚好往这个方向走，仅此而已。"
+    },
+    {
+      "key": "1BC2398145164090FEF5509B020DD444",
+      "orig": "Huh?",
+      "trans": "嗯？"
+    },
+    {
+      "key": "44956E0B49E9A9363916DEA7E7A9F502",
+      "orig": "There's a place, by the coast. I need to get to it.",
+      "trans": "海边有个地方，我得去一趟。"
+    },
+    {
+      "key": "57ED565749E011F41D990D90E91356F6",
+      "orig": "By the coast? It wouldn't be the Shadow Queen's castle, would it?",
+      "trans": "在海边？不会是暗影女王的城堡吧？"
+    },
+    {
+      "key": "48C6AEBA40D8257DA2E01AA8F66D32D9",
+      "orig": "Castle?",
+      "trans": "城堡？"
+    },
+    {
+      "key": "E194D4EC4A25250BAA0739BA8DB370D8",
+      "orig": "A lot of demonic activity has been traced to a fairly intimidating castle. Ever seen it?",
+      "trans": "很多恶魔活动都被追踪到了一座相当吓人的城堡。你见过吗？"
+    },
+    {
+      "key": "5C944B1F4C049A5650783EB68E8DD8FB",
+      "orig": "No... there's no castle by the coast.",
+      "trans": "不……海边没有什么城堡。"
+    },
+    {
+      "key": "C71989DE4E1373380A8D74B2C264CB17",
+      "orig": "Hm... Curious.",
+      "trans": "嗯……真有意思。"
+    },
+    {
+      "key": "3A701DF444B98DF4AEF47C9F36F15524",
+      "orig": "By the way, there's something else I forgot to say...",
+      "trans": "对了，还有件事我忘了说……"
+    },
+    {
+      "key": "9D951A4D456A2F16F0FE499DA8B486BE",
+      "orig": "What's that?",
+      "trans": "那是什么？"
+    },
+    {
+      "key": "2926D9D046E55A6ACA5E87A10B35C2AA",
+      "orig": "H-how did you know I was talking to you?",
+      "trans": "你、你怎么知道我在跟你说话？"
+    },
+    {
+      "key": "566D06C34019907FD31EA694735085F6",
+      "orig": "When I saw the monster from before, I... I'm gonna be blunt. I felt aroused.",
+      "trans": "刚才看到那个怪物的时候，我……我就直说了。我感觉自己兴奋了。"
+    },
+    {
+      "key": "EF975AB943600D42F5E842B82C329862",
+      "orig": "That's... interesting. So you still have good blood circulation?",
+      "trans": "那……真有意思。所以你的血液循环还挺正常的？"
+    },
+    {
+      "key": "5543112146C2E6606B0173A8DF046DC0",
+      "orig": "P-professor! I-I told you th-this guy is...!",
+      "trans": "教、教授！我、我就跟你说过这、这家伙是……！"
+    },
+    {
+      "key": "708549164E151EA626C6C38398DDEFDA",
+      "orig": "Calm down, Rebby. I don't think it's whatever you think.",
+      "trans": "冷静点，丽贝。我觉得事情不是你想的那样。"
+    },
+    {
+      "key": "39619FEF4E02391A0979B9915E254DB5",
+      "orig": "It's weird, I don't know. It's like something... took control of me for a moment.",
+      "trans": "很奇怪，我不知道。感觉好像有什么东西……那一瞬间控制了我。"
+    },
+    {
+      "key": "410287D4498EBEBC0A1740B27F703493",
+      "orig": "Hmm... Well, I can't say I'm familiar but...",
+      "trans": "嗯……好吧，我不能说自己有多熟悉，不过……"
+    },
+    {
+      "key": "02A1A4484154B07C87287198FB148F40",
+      "orig": "But...?",
+      "trans": "但是……？"
+    },
+    {
+      "key": "EDBF0A2842ACB9454689D59A36447B7C",
+      "orig": "Sexual manifestations aren't unheard of in the supernatural.",
+      "trans": "在超自然现象中，出现性方面的具象表现也并非闻所未闻。"
+    },
+    {
+      "key": "5428C2304CBA92080AED188D97256293",
+      "orig": "...They aren't?",
+      "trans": "……它们不是吗？"
+    },
+    {
+      "key": "40325F1647D9615D7E12C69720F8D041",
+      "orig": "Because he's off in his own little world.",
+      "trans": "因为他正沉浸在自己的小世界里。"
+    },
+    {
+      "key": "3A9BB3EF470A29E02A4CA8AE395CBD9B",
+      "orig": "No. Most cases are nonsense, though I did once meet an exorcist who insisted he'd had relations with a ghost...",
+      "trans": "没有。大多数案子都是胡扯，不过我确实见过一个驱魔人，他坚称自己跟鬼有过一腿……"
+    },
+    {
+      "key": "052FB77D4BDC08A115ED5FAD40931E99",
+      "orig": "...You're joking.",
+      "trans": "……你在开玩笑吧。"
+    },
+    {
+      "key": "EBDD0C984DA1121F297298B9ED23FAD3",
+      "orig": "I thought so too... at first. But after further research, I found there was some merit in the approach...",
+      "trans": "我一开始也这么想……但经过进一步研究，我发现这种方法确实有几分道理……"
+    },
+    {
+      "key": "0A1234064C73DED48B3F2CB7E29741E8",
+      "orig": "Professor.",
+      "trans": "教授。"
+    },
+    {
+      "key": "C1EC2C1F4FFF5E97F03F3EA93837F73E",
+      "orig": "Yes, Rebby?",
+      "trans": "怎么了，丽贝？"
+    },
+    {
+      "key": "8EA3123D463E3BF81FA85194A1644BD3",
+      "orig": "If you weren't driving, I'd hit you.",
+      "trans": "要不是你在开车，我真想揍你。"
+    },
+    {
+      "key": "54D9C8884B81D43C4B989E810D499911",
+      "orig": "Oh- sorry, did you say something? I was off in my own little world.",
+      "trans": "哦——抱歉，你刚才说什么了吗？我刚走神沉浸在自己的小世界里了。"
+    },
+    {
+      "key": "44D9D6A64433A1EB7082079B83EC8BDC",
+      "orig": "I-it's fine, Professor.",
+      "trans": "没、没事的，教授。"
+    },
+    {
+      "key": "ED65FD13433F639CA915CC81E6A36C23",
+      "orig": "Hm... Okay.",
+      "trans": "嗯……好吧。"
+    },
+    {
+      "key": "678B8FCA457A3224701771A577DB46A2",
+      "orig": "So... Richard... You seemed eager to join us. We didn't have to bribe you or anything.",
+      "trans": "那个……理查德……你似乎挺乐意加入我们的。我们连贿赂你都不用呢。"
+    },
+    {
+      "key": "CE1102664D26A18BB85F5A83F3A7B47C",
+      "orig": "You were gonna bribe me?",
+      "trans": "你本来打算贿赂我？"
+    },
+    {
+      "key": "130407EF4C5DAEBBCFE3B7B0254B62AB",
+      "orig": "No... but--",
+      "trans": "不是……但——"
+    }
+  ],
+  "Animations/Drama/ReturnToSaloon/DCut_ReturnToSaloon": [
+    {
+      "key": "F615F8F34A4D69B8509FB4935F4F95EA",
+      "orig": "Holy shit.",
+      "trans": "我靠。"
+    },
+    {
+      "key": "9D89E81C4E7AE9D0D19D6F885EC1B506",
+      "orig": "You fuckers actually survived!?",
+      "trans": "你们这帮家伙居然活下来了！？"
+    },
+    {
+      "key": "922968824D17F9E430DC7AB12BCA7838",
+      "orig": "Huh? What?",
+      "trans": "嗯？什么？"
+    },
+    {
+      "key": "6E95052B4AE28C6CF66E15A91BBE83F5",
+      "orig": "Well, you were there, you witnessed the whole thing right?",
+      "trans": "嗯，当时你就在那儿，亲眼目睹了全过程，对吧？"
+    },
+    {
+      "key": "EBBD6DBE4C023C9FCA3E039B498E0965",
+      "orig": "...Right... Yeah, I did. Sorry, I- I'll help.",
+      "trans": "……对……是啊，我是说过。抱歉，我……我会帮忙的。"
+    },
+    {
+      "key": "42AC7A0940F023906C370885D24BFE6C",
+      "orig": "...Yes? Why wouldn't we?",
+      "trans": "……是啊？为什么不呢？"
+    },
+    {
+      "key": "04F5281B4CC5AEB4B5C0C290749459A9",
+      "orig": "Alright, don't get cocky. Still, I guess the legend is real, huh?",
+      "trans": "行了，别得意忘形。不过话说回来，传说看来是真的，嗯？"
+    },
+    {
+      "key": "61859C4748B6737990E77DB1C8AD2118",
+      "orig": "Yeah... real big... I mean! Strong. Tall!... muscular.",
+      "trans": "是啊……真大……我是说！强壮。高大！……肌肉结实。"
+    },
+    {
+      "key": "4F9F43FB45ED678701A6988210AA3BAE",
+      "orig": "So, Zombo, how'd it go?",
+      "trans": "那么，小丧尸，进展如何？"
+    },
+    {
+      "key": "E6A5EC50466528D68E8AE7B973BD333D",
+      "orig": "We're alive, aren't we?",
+      "trans": "我们还活着，不是吗？"
+    },
+    {
+      "key": "86F66F4A48CFAD08AB7184918869D14A",
+      "orig": "Yeah, but what I wanna know is how.",
+      "trans": "是啊，但我想知道的是怎么做。"
+    },
+    {
+      "key": "B8747E9046B2EB39FF015087B7634133",
+      "orig": "I'll tell you once I've had a drink.",
+      "trans": "等我喝上一口再告诉你。"
+    },
+    {
+      "key": "7C054F42460BEAC27476A5BE0E7F5B74",
+      "orig": "Yes, fair shout, I need to go start jotting all this down. Rebby?",
+      "trans": "说得对，有道理，我得去把这些都记下来了。丽贝？"
+    }
+  ],
+  "Animations/Drama/SaloonIntro/DCut_SaloonBriefing": [
+    {
+      "key": "73E092994BB5F9679766CB91FAAD70F7",
+      "orig": "The \"Shadow Queen\"?",
+      "trans": "“暗影女王”？"
+    },
+    {
+      "key": "066D68F64915803F2B315B86D5FF094C",
+      "orig": "We also document and research the causes behind supernatural phenomena. We can then potentially use this information for the betterment of humanity. Quite simple really.",
+      "trans": "我们还会记录并研究超自然现象背后的成因，之后或许能把这些信息用来造福人类。其实挺简单的。"
+    },
+    {
+      "key": "BCDBB5C04284CF81C94A988A937A0499",
+      "orig": "So... Ghosts and monsters are just...",
+      "trans": "所以……鬼魂和怪物都只是……"
+    },
+    {
+      "key": "7C47B2F845D362F64D20CF81B994B4B5",
+      "orig": "Matter-of-fact.",
+      "trans": "就事论事罢了。"
+    },
+    {
+      "key": "7592DEE24456D55D90E7A0B60E79BB3E",
+      "orig": "Great. I woke up in Loonsville. ",
+      "trans": "太棒了，我醒在疯子镇了。"
+    },
+    {
+      "key": "5AA286CB4BBFC05A349B0EB17B34B03E",
+      "orig": "What's curious though, is you. You appear to have all your mental faculties, much unlike everything else.",
+      "trans": "不过奇怪的是你。你看起来神智完全清醒，跟其他那些东西完全不一样。"
+    },
+    {
+      "key": "54C2502A4F7C8A5F45D874B11B6B74BF",
+      "orig": "Plus, Professor, the reports stated only women got reanimated in Bellemort.",
+      "trans": "而且，教授，报告里说在贝尔莫特只有女性会被复活。"
+    },
+    {
+      "key": "1F6AE8C74FF71FA089A259A3D82DB9D8",
+      "orig": "That too. This man is very much a man.",
+      "trans": "那也是。这位老兄确实很有男人味。"
+    },
+    {
+      "key": "4B998C13457CACAB59F8EDA59B536097",
+      "orig": "Anyway, quite the pickle for your first assignment, eh?",
+      "trans": "不管怎么说，你的第一次任务就碰上这么棘手的事，够刺激吧？"
+    },
+    {
+      "key": "66A3FEFD4BB8A266CB9288A04FDD85AA",
+      "orig": "Y-yeah.",
+      "trans": "嗯、嗯。"
+    },
+    {
+      "key": "764416D44D0F6FC01AA5C7B51254A3E5",
+      "orig": "So... How do we stop it? Can we kill this... Shadow Queen?",
+      "trans": "那么……我们该怎么阻止这一切？能干掉这个……暗影女王吗？"
+    },
+    {
+      "key": "BC17C1554107CCE86F0B91B5307987D7",
+      "orig": "Kill? Well...",
+      "trans": "杀？这个嘛……"
+    },
+    {
+      "key": "0C17535F40B09CE0D315429A2694CA63",
+      "orig": "She's likely already dead. Curses are powerful things and for something of this scale? It could be a grudge. ",
+      "trans": "她多半已经死了。诅咒的力量很强大，而这种规模的诅咒？很可能是出于某种怨念。"
+    },
+    {
+      "key": "03268E2D435EB6E36AEEE89D036E1105",
+      "orig": "But, that's currently just a guess. I personally think it's black magic. Some practitioners of the dark arts can bring forth demonic entities and considering what we've been hearing, the Shadow Queen could be a witch. Though, an oddly powerful one if so.",
+      "trans": "不过，那目前还只是猜测。我个人认为那是黑魔法。有些黑暗法术的施法者能召唤出恶魔实体，考虑到我们听到的传闻，暗影女王很可能是个女巫。如果真是这样，她也是个强得离谱的女巫。"
+    },
+    {
+      "key": "B151921846C9444B2B130CA451A98C2C",
+      "orig": "Well... Okay, so what are the options? Let's say it's this... death curse. How do we stop it?",
+      "trans": "好吧……那我们有什么选择？假设真是这个……死亡诅咒，我们该怎么阻止它？"
+    },
+    {
+      "key": "AC04CD7F46AF76357DDF38BE270D6204",
+      "orig": "Well, that's quite simple. Rebby?",
+      "trans": "嗯，那很简单。丽贝？"
+    },
+    {
+      "key": "194194984F27F81B15D8278C0B367C44",
+      "orig": "We bury the body.",
+      "trans": "我们把尸体埋了。"
+    },
+    {
+      "key": "9CDC0A724B0919CC5F1F51B4B6DD2567",
+      "orig": "The body?",
+      "trans": "尸体？"
+    },
+    {
+      "key": "F5B9C29B4FBD34A1B5D33C99DE2185EB",
+      "orig": "Yeah. We lay the body to rest and then the curse should ease.",
+      "trans": "是的。只要让尸体安息，诅咒应该就会缓解。"
+    },
+    {
+      "key": "EDBC912F4B6DBA44C43314A78F0BF50B",
+      "orig": "She appeared decades ago and, since then, odd phenomena started occurring.",
+      "trans": "她是几十年前出现的，从那以后，怪事就开始频频发生了。"
+    },
+    {
+      "key": "CABD88144918694BFE5C11A699101644",
+      "orig": "Right... And if she was a witch?",
+      "trans": "行……那如果她是个女巫呢？"
+    },
+    {
+      "key": "773167B949EB15D8EE2BD3ACF581E188",
+      "orig": "Then you make the body.",
+      "trans": "那你就得先制造一具尸体。"
+    },
+    {
+      "key": "A566347848926B74CA4D769D0D4CF856",
+      "orig": "So... Shoot her... Then bury her.",
+      "trans": "所以……开枪干掉她……然后埋了她。"
+    },
+    {
+      "key": "178B22DE4978D201FE53C4AF7C1CF277",
+      "orig": "What you claim you saw likely wasn't her body. It could've been a projection.",
+      "trans": "你声称看到的很可能不是她的本体，那可能只是个投影。"
+    },
+    {
+      "key": "EB63591D443035F3BADE0296D2801309",
+      "orig": "Plus, she's all the way by the eastern coast. Regardless of her true nature, we're kind of stuck here at the border of her territory without a good gun at our side.",
+      "trans": "而且她远在东海岸那边。不管她真面目是什么，我们现在手边连把好枪都没有，基本算是被困在她领地的边缘了。"
+    },
+    {
+      "key": "42B1AE844E7112FB7E78169C40B27E30",
+      "orig": "So, you want my help?",
+      "trans": "所以，你们想让我帮忙？"
+    },
+    {
+      "key": "4535938A4D2E379485C2B0970B705234",
+      "orig": "Cissy did say you were a legend. Plus we have a lot of resources at our disposal. Guns and more.",
+      "trans": "茜茜确实说过你是个传奇。而且我们手头有大量资源可以调用，枪械之类的应有尽有。"
+    },
+    {
+      "key": "8122896B4A299D347456A6A9DD1DD21E",
+      "orig": "Alright, I'll help. You don't need to convince, I was likely heading that way anyway.",
+      "trans": "行吧，我帮忙。不用劝我，我本来大概也要往那边走。"
+    },
+    {
+      "key": "18E266874D475552B03C1AB96C4B6589",
+      "orig": "Good show, sir! It'll be a grand adventure. You, me and my lovely apprentice here.",
+      "trans": "好极了，先生！这将会是一场伟大的冒险。你、我，还有我这位可爱的学徒。"
+    },
+    {
+      "key": "195F231A498D132C6CEB7AA534A2D1CB",
+      "orig": "She's coming with?",
+      "trans": "她也要跟着去？"
+    },
+    {
+      "key": "17E307774DED3E8F240AE6A8B0253881",
+      "orig": "What kind of phe.. pheno-- what kind of stuff?",
+      "trans": "什么现……现——什么玩意儿？"
+    },
+    {
+      "key": "47BD9F654BF3714B01170691D18CB219",
+      "orig": "Hm? Rebby?",
+      "trans": "嗯？丽贝？"
+    },
+    {
+      "key": "6161F67C4E46AF3EE737C4BAADC9AF0B",
+      "orig": "W-what's wrong with me going?",
+      "trans": "我、我跟着去怎么了？"
+    },
+    {
+      "key": "00DA60ED4C68DE56438390B1AD96250F",
+      "orig": "It's just... it'll be dangerous.",
+      "trans": "只是……那会很危险。"
+    },
+    {
+      "key": "4C125AC846C326433DF379B8DC2D6D3F",
+      "orig": "You don't seem to mind me going.",
+      "trans": "你似乎不介意我跟着去。"
+    },
+    {
+      "key": "7DAA002D456CF4103B51C7B328277395",
+      "orig": "Well...",
+      "trans": "那个……"
+    },
+    {
+      "key": "56E809E2437EEAD23567179814BAD65F",
+      "orig": "I'll have you know that in a fight, I'll likely perish within seconds.",
+      "trans": "你要知道，真打起来的话，我大概几秒钟就交代了。"
+    },
+    {
+      "key": "151C46D3492DAE700487DCB0F4674A2D",
+      "orig": "I'll be fine. I have this.",
+      "trans": "我会没事的，我有这个。"
+    },
+    {
+      "key": "5447912240D43DB59779599FE50A885C",
+      "orig": "DEVELOPER",
+      "trans": "开发者"
+    },
+    {
+      "key": "4314295A4830C6EFD36CC584ED4CE32F",
+      "orig": "(Placeholder model)",
+      "trans": "（占位模型）"
+    },
+    {
+      "key": "3CC1C1FE4403C7550185DEB8D09D77BE",
+      "orig": "How's that supposed to help?",
+      "trans": "那能有什么用？"
+    },
+    {
+      "key": "C7CCEF1E4E59FAA37ADCE587E0B44D09",
+      "orig": "I-it's helped me so far.",
+      "trans": "目、目前为止它还挺管用的。"
+    },
+    {
+      "key": "8E903DC84648EF165E76649DD1DB7D8C",
+      "orig": "Dead rising, inanimate objects animating, portals to Hell. The usual.",
+      "trans": "死人复活、死物动起来、通往地狱的传送门。老一套了。"
+    },
+    {
+      "key": "20187C9B44676FFBB0C7F68A1A88FF30",
+      "orig": "Ah, yes... Artifacts. Another colorful mystery. And the reason why this place is still so lively. Don't worry, with that, Rebby is quite safe.",
+      "trans": "啊，是的……神器。另一个耐人寻味的谜团，也是这地方至今还这么“热闹”的原因。别担心，有那东西在，丽贝安全得很。"
+    },
+    {
+      "key": "FE1EF3DF4ABA10F7C172FD8E79A2B479",
+      "orig": "I'll have to take your word for it.",
+      "trans": "那我就姑且信你一回。"
+    },
+    {
+      "key": "8A4F60C14C29E5B4269D278FB05F2F0F",
+      "orig": "Oh, my word is... Mostly trustworthy.",
+      "trans": "哦，我的话……基本还是可信的。"
+    },
+    {
+      "key": "8C62B3F747155F73DC7B5D90036C9043",
+      "orig": "Just let me know when you're ready, I'll be standing by.",
+      "trans": "准备好了告诉我一声就行，我就在这儿待命。"
+    },
+    {
+      "key": "D9E34A384A2CCD2D014514B83685382C",
+      "orig": "The \"usual\"?",
+      "trans": "“老一套”？"
+    },
+    {
+      "key": "08CB480E49275B40ED3681915F12A5D7",
+      "orig": "Newfield deals with supernatural events, curses, possessions, hauntings--",
+      "trans": "纽菲尔德专门处理超自然事件、诅咒、附身、闹鬼——"
+    },
+    {
+      "key": "36D1BD5C42407288F83816B6B8862E9F",
+      "orig": "Alright, I get it. So you're ghosthunters.",
+      "trans": "好吧，我明白了。所以你们是捉鬼猎人。"
+    },
+    {
+      "key": "993C19E341F9AEBDB121748977B9BBA2",
+      "orig": "Not... quite. We provide help to locals, supplying weapons, scriptures... aid basically?",
+      "trans": "不……不太算。我们向当地人提供帮助，供应武器、经文……基本上就是提供援助吧？"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_BuyGeneric-01": [
+    {
+      "key": "979E31A1482DD4C202AFEFA47DD1FB5D",
+      "orig": "That should give you an edge.",
+      "trans": "这应该能给你带来点优势。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_BuyGeneric-02": [
+    {
+      "key": "FD1590C449DBC37396F445B2431B287A",
+      "orig": "Remember to spread the good word.",
+      "trans": "记得帮我们多多宣传啊。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_BuyGeneric-03": [
+    {
+      "key": "08977D764446678401144B89BB4478CF",
+      "orig": "Remember to spread the good word.",
+      "trans": "记得帮我们多多宣传啊。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_BuyGeneric-04": [
+    {
+      "key": "F53E944044C0B70437B433BC5904A417",
+      "orig": "You look ready for anything now.",
+      "trans": "你现在看起来准备好应对一切了。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_BuyGeneric-05": [
+    {
+      "key": "DADC9CDA410723B1D9AE879CFD7A70EB",
+      "orig": "You look ready for anything now.",
+      "trans": "你现在看起来准备好应对一切了。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_BuyGeneric-06": [
+    {
+      "key": "8EA8B16F4D2BD2E5D4EC5982D886CF1C",
+      "orig": "Thank you for your patronage.",
+      "trans": "感谢惠顾。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_BuyGeneric-07": [
+    {
+      "key": "5D0B20D0479FA39304116BBEF9909359",
+      "orig": "Thank you for your patronage.",
+      "trans": "感谢惠顾。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_BuyGeneric-08": [
+    {
+      "key": "DD43789B4B87953914A1D09342EBA74A",
+      "orig": "Thank you for your patronage.",
+      "trans": "感谢惠顾。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseApply-01": [
+    {
+      "key": "4184C50D40D380F0D8448885524C6AA0",
+      "orig": "There we go. Try not to worry about the aches, pains or burning smell.",
+      "trans": "好了。尽量别去管那些酸痛、刺痛，或者什么烧焦的味道。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseApply-02": [
+    {
+      "key": "A021A3D741BAD142D81CB0B9F2D3DB76",
+      "orig": "There we go. Try not to worry about the aches, pains or burning smell.",
+      "trans": "好了。尽量别去管那些酸痛、刺痛，或者什么烧焦的味道。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseApply-03": [
+    {
+      "key": "40A9C873452EE660FBBC3DA278A33012",
+      "orig": "Successfully cur-- I mean... blessed...?",
+      "trans": "成功诅——我是说……祝福了……？"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseApply-04": [
+    {
+      "key": "0C41C5564E7C0645B99C97A027C3D036",
+      "orig": "Successfully cur-- I mean... blessed...?",
+      "trans": "成功诅——我是说……祝福了……？"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseApply-05": [
+    {
+      "key": "18279C3549C2AF14E7C5C3817F27EE5A",
+      "orig": "Successfully cur-- I mean... blessed...?",
+      "trans": "成功诅——我是说……祝福了……？"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseApply-06": [
+    {
+      "key": "56BF4BC14CF5237FDE024F9019E24A60",
+      "orig": "Yep, black does suit your aura.",
+      "trans": "没错，黑色确实很配你的气场。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseApply-07": [
+    {
+      "key": "17FD2BC841EC0A8A97320E85D44E5EE6",
+      "orig": "Yep, black does suit your aura.",
+      "trans": "没错，黑色确实很配你的气场。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseApply-08": [
+    {
+      "key": "5100B8944329E8E91869F1895AA89776",
+      "orig": "Nudge, nudge.",
+      "trans": "挤挤眼，你懂的。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseApply-09": [
+    {
+      "key": "60BEB20F49F8EDB4876C83B2B64BD88D",
+      "orig": "Nudge, nudge.",
+      "trans": "挤挤眼，你懂的。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseApply-10": [
+    {
+      "key": "BFE7B4FA4F48E4AD3AA4BBA1662C1BFE",
+      "orig": "No refunds.",
+      "trans": "概不退款。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseApply-11": [
+    {
+      "key": "B9121139481CCF78A2D5C583A90FAF12",
+      "orig": "No refunds.",
+      "trans": "概不退款。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseApply-12": [
+    {
+      "key": "2F8954444D33E1F2BA1794ACDE4E320E",
+      "orig": "That'll do.",
+      "trans": "这样就行。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseRemoved-01": [
+    {
+      "key": "3BF4F0A5458AEF33BE4EEAAAB9099117",
+      "orig": "There we go, now you're just a normal dead guy.",
+      "trans": "好了，现在你就是个普通的死人了。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseRemoved-02": [
+    {
+      "key": "775BD70A4353ED736160DB9A7C48930C",
+      "orig": "There we go, now you're just a normal dead guy.",
+      "trans": "好了，现在你就是个普通的死人了。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseRemoved-03": [
+    {
+      "key": "55D1664741E2229AFE0C2885F70DF3AE",
+      "orig": "And poof, the curse is gone.",
+      "trans": "然后噗的一声，诅咒就没了。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseRemoved-04": [
+    {
+      "key": "BBFF7BD247CD1C788A64249714BA6B4C",
+      "orig": "And poof, the curse is gone.",
+      "trans": "然后噗的一声，诅咒就没了。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseRemoved-05": [
+    {
+      "key": "D6D0E62E4295C490C39C36B7874575D8",
+      "orig": "Shame... It suited your aura.",
+      "trans": "真可惜……它挺配你的气场的。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseRemoved-06": [
+    {
+      "key": "254715A04BBD7A56577239B101F22EBA",
+      "orig": "Another unsatisfied customer.",
+      "trans": "又一位不满意的顾客。"
+    }
+  ],
+  "Audio/VO/Molly/Gameplay/S_Mol_CurseRemoved-07": [
+    {
+      "key": "4049ACC44BE96C8350481B847430082C",
+      "orig": "Another unsatisfied customer.",
+      "trans": "又一位不满意的顾客。"
+    }
+  ],
+  "Audio/VO/NPC/VampireQueen/Dialogue/S_VQ_Intro-01": [
+    {
+      "key": "5E98A87D41F13127B528799AA669D93B",
+      "orig": "Well, well, well... what do we have here?",
+      "trans": "哟、哟、哟……看看这是谁来了？"
+    }
+  ],
+  "Audio/VO/NPC/VampireQueen/Dialogue/S_VQ_Intro-02": [
+    {
+      "key": "29A1DF044B5684413B5114A4F762E7C3",
+      "orig": "Oh my. A visitor? Good... I was feeling thirsty.",
+      "trans": "哎呀，有访客来了？太好了……我正觉得口渴呢。"
+    }
+  ],
+  "Audio/VO/NPC/VampireQueen/Dialogue/S_VQ_Intro-03": [
+    {
+      "key": "04504BD443D079C5FC0E58A47B67503D",
+      "orig": "Oh? Are you looking for me? Well, you found me.",
+      "trans": "哦？你在找我吗？那好，你找到我了。"
+    }
+  ],
+  "Audio/VO/NPC/VampireQueen/Dialogue/S_VQ_Intro-04": [
+    {
+      "key": "B7EFA63C400F00458D809B9F0B174FF2",
+      "orig": "Hello again. Ready for another round?",
+      "trans": "又见面了。准备好再来一轮了吗？"
+    }
+  ],
+  "Audio/VO/NPC/VampireQueen/Dialogue/S_VQ_Intro-05": [
+    {
+      "key": "72FBC1D94F0E6CEF5C4DEBBE1AFCBDB3",
+      "orig": "Well... I suppose I can play for a bit.",
+      "trans": "好吧……我想我可以陪你们玩一会儿。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-01": [
+    {
+      "key": "90BFBA4649AEB71134E43D860951C064",
+      "orig": "Uhh… Hello?",
+      "trans": "呃……喂？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-02": [
+    {
+      "key": "4AE28C784B35F8EA4498B4812CFE2D75",
+      "orig": "Uhh… Hello?",
+      "trans": "呃……喂？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-03": [
+    {
+      "key": "A231E6924C7F906E2712318407863966",
+      "orig": "Uhh… Hello?",
+      "trans": "呃……喂？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-04": [
+    {
+      "key": "EE2CBBD947C5FE239FF6C5B82D8FD17E",
+      "orig": "Are you… are you okay?",
+      "trans": "你……你还好吗？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-05": [
+    {
+      "key": "2C7F0D7948695B6103D722A4A429E049",
+      "orig": "Are you… are you okay?",
+      "trans": "你……你还好吗？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-06": [
+    {
+      "key": "21F8378142FFC9CFF7510283019F4EA4",
+      "orig": "Are you… are you okay?",
+      "trans": "你……你还好吗？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-07": [
+    {
+      "key": "DC8E9BA54FF305257376A59047AE08DF",
+      "orig": "Just… enjoying the company, I guess?",
+      "trans": "只是……享受有人陪着的感觉吧，我猜？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-08": [
+    {
+      "key": "560B712345B2A5103374E58C38080BB4",
+      "orig": "Just… enjoying the company, I guess?",
+      "trans": "只是……享受有人陪着的感觉吧，我猜？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-09": [
+    {
+      "key": "0ED7A75B41C974052C76438545057A21",
+      "orig": "Just… enjoying the company, I guess?",
+      "trans": "只是……享受有人陪着的感觉吧，我猜？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-10": [
+    {
+      "key": "0FCA9444468DD26E768C6AA65E414FA6",
+      "orig": "Yep… It sure is nice out, huh? …Considering.",
+      "trans": "嗯……外面天气真不错啊，嗯？……就眼下这情况而言。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-11": [
+    {
+      "key": "F42FFE414B4D60D16B631B91157A804F",
+      "orig": "Yep… It sure is nice out, huh? …Considering.",
+      "trans": "嗯……外面天气真不错啊，嗯？……就眼下这情况而言。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-12": [
+    {
+      "key": "9611903145B17C5F8898FEB45487971D",
+      "orig": "Yep… It sure is nice out, huh? …Considering.",
+      "trans": "嗯……外面天气真不错啊，嗯？……就眼下这情况而言。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-13": [
+    {
+      "key": "350CA85A4585210D24969287B38DF123",
+      "orig": "Uhm… Gonna… you know… do something?",
+      "trans": "嗯……你打算……那个……做点什么吗？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-14": [
+    {
+      "key": "9CCB42B24C131FC3834DCE8770C71FCB",
+      "orig": "Uhm… Gonna… you know… do something?",
+      "trans": "嗯……你打算……那个……做点什么吗？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-15": [
+    {
+      "key": "3B4365434879BF70EB1C538AE0061448",
+      "orig": "Uhm… Gonna… you know… do something?",
+      "trans": "嗯……你打算……那个……做点什么吗？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-16": [
+    {
+      "key": "D3FC2C9B47742D2C1AD7059C23B649FC",
+      "orig": "You’re pretty scary when you’re quiet.",
+      "trans": "你安静的时候还挺吓人的。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-17": [
+    {
+      "key": "6600C4874832E537F04E96B9C5F55E17",
+      "orig": "You’re pretty scary when you’re quiet.",
+      "trans": "你安静的时候还挺吓人的。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-18": [
+    {
+      "key": "AC8703EE49C28AAE0CDA52AFED52A5BD",
+      "orig": "You’re pretty scary when you’re quiet.",
+      "trans": "你安静的时候还挺吓人的。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-19": [
+    {
+      "key": "7798C05A4797BDC406E2DBB2E34510BE",
+      "orig": "I-is there something on my face? Aside from my glasses…",
+      "trans": "我、我脸上有什么东西吗？除了眼镜之外……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-20": [
+    {
+      "key": "A093386340E5E428FB3DD29E87BD1DAD",
+      "orig": "I-is there something on my face? Aside from my glasses…",
+      "trans": "我、我脸上有什么东西吗？除了眼镜之外……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-21": [
+    {
+      "key": "7D4BEFFD4CDB5CCF0E160BBD72733265",
+      "orig": "I-is there something on my face? Aside from my glasses…",
+      "trans": "我、我脸上有什么东西吗？除了眼镜之外……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-22": [
+    {
+      "key": "82BBDA9D412BBC47B22CE6A894841592",
+      "orig": "Knock knock!... No? Okay…",
+      "trans": "咚咚！……没反应？好吧……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-23": [
+    {
+      "key": "83EAF19B448F48E480B8ECBF605B0413",
+      "orig": "Knock knock!... No? Okay…",
+      "trans": "咚咚！……没反应？好吧……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-24": [
+    {
+      "key": "D45785064EE8708A11B6989D47457FF3",
+      "orig": "Knock knock!... No? Okay…",
+      "trans": "咚咚！……没反应？好吧……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-25": [
+    {
+      "key": "2407079F4A78BBB446B973B821CD7209",
+      "orig": "I guess you get lonely too, huh?",
+      "trans": "我猜你也会觉得孤单吧，嗯？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-26": [
+    {
+      "key": "712A1596424920D5F0998690B42B8A07",
+      "orig": "I guess you get lonely too, huh?",
+      "trans": "我猜你也会觉得孤单吧，嗯？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_Idle-27": [
+    {
+      "key": "F53C0D764F319E55CFF902B37CBD38D4",
+      "orig": "I guess you get lonely too, huh?",
+      "trans": "我猜你也会觉得孤单吧，嗯？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_SellItem-01": [
+    {
+      "key": "19B64BA540F1F571FE93CF99F8EF18C0",
+      "orig": "Did you not like it?",
+      "trans": "你不喜欢吗？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_SellItem-02": [
+    {
+      "key": "C0431B994965CDC5FF544D81500267A0",
+      "orig": "Did you not like it?",
+      "trans": "你不喜欢吗？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_SellItem-03": [
+    {
+      "key": "692656EA4A31700F8C15799C28699B01",
+      "orig": "I guess it wasn't a good fit, huh?",
+      "trans": "我猜它不太适合你，嗯？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_SellItem-04": [
+    {
+      "key": "C0EE90664D1FB946B315B994ADAC042E",
+      "orig": "I guess it wasn't a good fit, huh?",
+      "trans": "我猜它不太适合你，嗯？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_SellItem-05": [
+    {
+      "key": "71171F5E45614BF21CFD638D589E7EAF",
+      "orig": "I guess it wasn't a good fit, huh?",
+      "trans": "我猜它不太适合你，嗯？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_SellItem-06": [
+    {
+      "key": "C83568014C496E075806E0A69156DDA4",
+      "orig": "Here's a refund.",
+      "trans": "这是退款。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_SellItem-07": [
+    {
+      "key": "6561E84044C83631B8C25B9722670B9C",
+      "orig": "Here's a refund.",
+      "trans": "这是退款。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_SellItem-08": [
+    {
+      "key": "CBD5A1794F7ADDBCE7D54FAF2343540B",
+      "orig": "Changed your mind?",
+      "trans": "改变主意了？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_SellItem-09": [
+    {
+      "key": "9F2E79904D4A23BC509DD2A2BC8346FE",
+      "orig": "Changed your mind?",
+      "trans": "改变主意了？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_SellItem-10": [
+    {
+      "key": "36416FB343AB25BB87B61FA3F91FBA8B",
+      "orig": "I suppose I can take it back.",
+      "trans": "我想我可以收回来。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Rebby_SellItem-11": [
+    {
+      "key": "FB46DCC0465D0FE3F26E09A93D23F453",
+      "orig": "I suppose I can take it back.",
+      "trans": "我想我可以收回来。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_AimAt-01": [
+    {
+      "key": "7304A5C44014E46BB3DD4494A6AD2BA2",
+      "orig": "You wouldn't actually shoot me, right?",
+      "trans": "你不会真的朝我开枪，对吧？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_AimAt-02": [
+    {
+      "key": "0BE640054A77C9AAD2AFC8AEAE251C0D",
+      "orig": "You wouldn't actually shoot me, right?",
+      "trans": "你不会真的朝我开枪，对吧？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_AimAt-03": [
+    {
+      "key": "54C7F98840D7080E8D5540B16DA689C8",
+      "orig": "You wouldn't actually shoot me, right?",
+      "trans": "你不会真的朝我开枪，对吧？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_AimAt-04": [
+    {
+      "key": "BDC66E924BD9DDDC4D29C58410644E56",
+      "orig": "Oh... uhh... yeah... uhh...",
+      "trans": "哦……呃……是啊……呃……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_AimAt-05": [
+    {
+      "key": "C19EC3F84F3AB90A397FA4A8B247BE7A",
+      "orig": "Oh... heh... yeah... umm...",
+      "trans": "哦……嘿……是啊……嗯……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_AimAt-06": [
+    {
+      "key": "80E4807C43C0F091A0AB69AB0C4DDF45",
+      "orig": "Oh! Uhh... heh... yeah... uhh...",
+      "trans": "哦！呃……嘿……是啊……呃……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_AimAt-07": [
+    {
+      "key": "5AFDBCB747B7B684B3700DA92D19FC8E",
+      "orig": "Can you point that somewhere else?",
+      "trans": "你能把那玩意儿指到别处去吗？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_AimAt-08": [
+    {
+      "key": "719F4C8A4F55FC4BE97A448FDFF2EAE3",
+      "orig": "Can you point that somewhere else?",
+      "trans": "你能把那玩意儿指到别处去吗？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_AimAt-09": [
+    {
+      "key": "59F58AB443EE283B516B63B03313A41B",
+      "orig": "Yep… Barrel’s looking… pretty clean.",
+      "trans": "嗯……枪管看起来……挺干净的。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_AimAt-10": [
+    {
+      "key": "71BD68D84BE9B6075C7A35A4F378B6FF",
+      "orig": "Yep… Barrel’s looking… pretty clean.",
+      "trans": "嗯……枪管看起来……挺干净的。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_AimAt-11": [
+    {
+      "key": "4FDF50734A71A3BD907026A448832112",
+      "orig": "Yep… Barrel’s looking… pretty clean.",
+      "trans": "嗯……枪管看起来……挺干净的。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_AimAt-12": [
+    {
+      "key": "5EE1200749841CECA3C67FB6B58C26E9",
+      "orig": "…Hi… Standing here… I am…",
+      "trans": "……嗨……我正……站在这儿……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_AimAt-13": [
+    {
+      "key": "84BBDD4B43DEF100CE1116B7B715FF16",
+      "orig": "…Hi… Standing here… I am…",
+      "trans": "……嗨……我正……站在这儿……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-01": [
+    {
+      "key": "C48A829F4A66FAA7A78F96890C7415B2",
+      "orig": "Hey! W-what are you doing!?",
+      "trans": "喂！你、你在干什么！？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-02": [
+    {
+      "key": "22263580432269F0559645883DB203AD",
+      "orig": "Hey! W-what are you doing!?",
+      "trans": "喂！你、你在干什么！？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-03": [
+    {
+      "key": "E18FF529457C15F351ECD4BF858123A3",
+      "orig": "Hey! W-what are you doing!?",
+      "trans": "喂！你、你在干什么！？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-04": [
+    {
+      "key": "D190B4A645FF10531580E3B4EAF055E2",
+      "orig": "H-hey, stop it, Richard...",
+      "trans": "喂、喂，别这样，理查德……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-05": [
+    {
+      "key": "16C928DD4CF568BFE68FDE81CFFB23E0",
+      "orig": "H-hey, stop it, Richard...",
+      "trans": "喂、喂，别这样，理查德……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-06": [
+    {
+      "key": "EBCC752C418B8D89CFE0249098935872",
+      "orig": "H-hey, stop it, Richard...",
+      "trans": "喂、喂，别这样，理查德……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-07": [
+    {
+      "key": "C9310861420EECD8E5556D9DFF391EAC",
+      "orig": "Stop that! It's rude!",
+      "trans": "别那样！太没礼貌了！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-08": [
+    {
+      "key": "9F2F1F8747FA50B74C90369AE93F269F",
+      "orig": "Stop that! It's rude!",
+      "trans": "别那样！太没礼貌了！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-09": [
+    {
+      "key": "39A2F13648A6ECED4CCF84AEC7D061AB",
+      "orig": "Stop that! It's rude!",
+      "trans": "别那样！太没礼貌了！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-10": [
+    {
+      "key": "E8D9E8FD4FCB3A42F501F090A8D6BF50",
+      "orig": "Y-you could've killed me if I wasn't protected, do you know that?!",
+      "trans": "要、要不是我有防护，你刚才差点就把我杀掉了，你知道吗！？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-11": [
+    {
+      "key": "E1B68476427C84CD7CA04880DAD56899",
+      "orig": "Y-you could've killed me if I wasn't protected, do you know that?!",
+      "trans": "要、要不是我有防护，你刚才差点就把我杀掉了，你知道吗！？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-12": [
+    {
+      "key": "3B9C26B648F7BF214F6E6CBA7020034A",
+      "orig": "Y-you could've killed me if I wasn't protected, do you know that?!",
+      "trans": "要、要不是我有防护，你刚才差点就把我杀掉了，你知道吗！？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-13": [
+    {
+      "key": "29219F4649B5D2EEBED6B99120A25621",
+      "orig": "Ow! Richard!",
+      "trans": "哎呦！理查德！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-14": [
+    {
+      "key": "175BAA15450ADA33EA30BC90E5218CA9",
+      "orig": "Ow! Richard!",
+      "trans": "哎呦！理查德！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-15": [
+    {
+      "key": "C7896AE04A02A8A44EB10389C95405D9",
+      "orig": "Ow! Richard!",
+      "trans": "哎呦！理查德！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-16": [
+    {
+      "key": "E2594745458AB09F9E7EE3B9AD954D2A",
+      "orig": "That still hurts!",
+      "trans": "还是很疼啊！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-17": [
+    {
+      "key": "14FE953F463C270FAAC79DB719B11C47",
+      "orig": "That still hurts!",
+      "trans": "还是很疼啊！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-18": [
+    {
+      "key": "E44465CC4AC501B6B90C8EBD5E44B3DF",
+      "orig": "That still hurts!",
+      "trans": "还是很疼啊！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-19": [
+    {
+      "key": "9A68F81F4D62C52240D8D1841A3131EF",
+      "orig": "C-could you please stop!?",
+      "trans": "你、你能不能停下！？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-20": [
+    {
+      "key": "CA6991B542779CE1D7F806B4115E25F1",
+      "orig": "C-could you please stop!?",
+      "trans": "你、你能不能停下！？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-21": [
+    {
+      "key": "3C24429F47E1C9DF9439BDB93F366DED",
+      "orig": "C-could you please stop!?",
+      "trans": "你、你能不能停下！？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-22": [
+    {
+      "key": "1FAB425E4AB7FDE8C826618F4A350E48",
+      "orig": "Richard, please!",
+      "trans": "理查德，拜托了！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-23": [
+    {
+      "key": "0FC795A6465C654F3F9C3687E614C9D7",
+      "orig": "Richard, please!",
+      "trans": "理查德，拜托了！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-24": [
+    {
+      "key": "CE9B6EAC41E577C3F42B3C9F9C12BF50",
+      "orig": "Richard, please!",
+      "trans": "理查德，拜托了！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-25": [
+    {
+      "key": "60DA9ACD4A2D74B493E955A1F591FA01",
+      "orig": "Why do you keep doing that!?",
+      "trans": "你为什么老是这样！？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-26": [
+    {
+      "key": "0CF2CBCE444DD069C4076DA8094AEC8D",
+      "orig": "Why do you keep doing that!?",
+      "trans": "你为什么老是这样！？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-27": [
+    {
+      "key": "619B2CF946F421819F4C3F8D7F0D5CBD",
+      "orig": "Why do you keep doing that!?",
+      "trans": "你为什么老是这样！？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-28": [
+    {
+      "key": "834F2FFC4B31129A3252709B3754BB74",
+      "orig": "I’m one of the goodies!",
+      "trans": "我是好人这边的！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-29": [
+    {
+      "key": "385196864163EDBEDD145ABDA16C7C7F",
+      "orig": "I’m one of the goodies!",
+      "trans": "我是好人这边的！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Attacked-30": [
+    {
+      "key": "7BD4BBF04568B1268AAD60945FA74DB3",
+      "orig": "I’m one of the goodies!",
+      "trans": "我是好人这边的！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-01": [
+    {
+      "key": "B1F3E1CD41FC7EDECE8CD48B75490DCB",
+      "orig": "You should probably stock up while you can.",
+      "trans": "你最好趁现在赶紧补点货。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-02": [
+    {
+      "key": "77DBCD444F584FFA2E4109B0DDCBC2A2",
+      "orig": "You should probably stock up while you can.",
+      "trans": "你最好趁现在赶紧补点货。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-03": [
+    {
+      "key": "8847353D447FC43D7907C89F6BD646C4",
+      "orig": "You should probably stock up while you can.",
+      "trans": "你最好趁现在赶紧补点货。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-04": [
+    {
+      "key": "7AF9FC15488AC3707E8A22A81C68C112",
+      "orig": "I got a bad feeling about this…",
+      "trans": "我有种不好的预感……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-05": [
+    {
+      "key": "E0D7366C4C2B3B2D7A740FA39B8EB457",
+      "orig": "I got a bad feeling about this…",
+      "trans": "我有种不好的预感……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-06": [
+    {
+      "key": "5E50E1DA460574D7EDCAC9AE018CE738",
+      "orig": "Something big’s coming… d-don’t laugh!",
+      "trans": "有个大家伙要来了……别、别笑！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-07": [
+    {
+      "key": "573F29854DC52EB8CE636E86E76D7086",
+      "orig": "Something big’s coming… d-don’t laugh!",
+      "trans": "有个大家伙要来了……别、别笑！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-08": [
+    {
+      "key": "818F62274DE123E5C4CA5BA6453DFD1B",
+      "orig": "Something big’s coming… d-don’t laugh!",
+      "trans": "有个大家伙要来了……别、别笑！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-09": [
+    {
+      "key": "88FB858549F56002D4036597092AA9CC",
+      "orig": "C-can you feel that? I think this is the big one.",
+      "trans": "你、你能感觉到吗？我觉得大家伙要来了。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-10": [
+    {
+      "key": "06AD02A241637842D8A864B99D89ED8D",
+      "orig": "C-can you feel that? I think this is the big one.",
+      "trans": "你、你能感觉到吗？我觉得大家伙要来了。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-11": [
+    {
+      "key": "10073B344D19A26617F2BF85C9E4C753",
+      "orig": "C-can you feel that? I think this is the big one.",
+      "trans": "你、你能感觉到吗？我觉得大家伙要来了。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-12": [
+    {
+      "key": "4CC2B0A94FD2627C1FB2BE83C0172FFA",
+      "orig": "I recommend getting something big.",
+      "trans": "我建议你买个大家伙。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-13": [
+    {
+      "key": "03D0A8EB4EA5A85F915BA3ABD7383949",
+      "orig": "I recommend getting something big.",
+      "trans": "我建议你买个大家伙。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-14": [
+    {
+      "key": "CBABB4FF44C9A111EB210EA53F6E88B5",
+      "orig": "I recommend getting something big.",
+      "trans": "我建议你买个大家伙。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-15": [
+    {
+      "key": "720D9D59409778A555D87F9DF51D67CB",
+      "orig": "I’m feeling chills… maybe stock up.",
+      "trans": "我有点发冷了……也许该多备点货。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-16": [
+    {
+      "key": "907CE6354CE5B50EDFB7B484CFDC5E6F",
+      "orig": "I’m feeling chills… maybe stock up.",
+      "trans": "我有点发冷了……也许该多备点货。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-17": [
+    {
+      "key": "D37ACAD648AAFCF835A264A6388A7AC0",
+      "orig": "I’m feeling chills… maybe stock up.",
+      "trans": "我有点发冷了……也许该多备点货。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-18": [
+    {
+      "key": "05C55F6242F464510CF0BDA8D4FE7CCA",
+      "orig": "Last chance to get the good stuff.",
+      "trans": "最后一次机会买好东西了。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Boss-19": [
+    {
+      "key": "1805EC92483CDC74B96DFDAF2F63F372",
+      "orig": "Last chance to get the good stuff.",
+      "trans": "最后一次机会买好东西了。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_BuyItem-01": [
+    {
+      "key": "980B4CD748644214C0429DA76676678A",
+      "orig": "Good choice.",
+      "trans": "好选择。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_BuyItem-02": [
+    {
+      "key": "E49AFA58465289FC6B1A009184FE6AA4",
+      "orig": "Good choice.",
+      "trans": "好选择。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_BuyItem-03": [
+    {
+      "key": "E29DC9CF460D638090A55C89CA8DBA42",
+      "orig": "And the new owner is...!",
+      "trans": "而新的主人是……！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_BuyItem-04": [
+    {
+      "key": "717A6393486F7F49E832E0B1710FE308",
+      "orig": "I hope you make good use of it.",
+      "trans": "希望你能好好利用它。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_BuyItem-05": [
+    {
+      "key": "33642555480D227FD630CDB8A2FFC23C",
+      "orig": "I hope you make good use of it.",
+      "trans": "希望你能好好利用它。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_BuyItem-06": [
+    {
+      "key": "6C9B5E574A0BB16FAD0521BCB03FBAC5",
+      "orig": "Phew, that should lighten the load.",
+      "trans": "呼，这样应该能减轻点负担。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_BuyItem-07": [
+    {
+      "key": "38B3CB734098BD9F89D32886E07790FD",
+      "orig": "Phew, that should lighten the load.",
+      "trans": "呼，这样应该能减轻点负担。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_BuyItem-08": [
+    {
+      "key": "D7DF9E0D4D36AFD109CFA49828F8362F",
+      "orig": "Careful with that one.",
+      "trans": "小心那个。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_BuyItem-09": [
+    {
+      "key": "DCEEAB7146A706C4A6A7D0A27524F29B",
+      "orig": "Careful with that one.",
+      "trans": "小心那个。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_BuyItem-10": [
+    {
+      "key": "0330C28D42CCFC8904B755A27C8E54FE",
+      "orig": "That should help. Probably.",
+      "trans": "那应该有点用。大概吧。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_BuyItem-11": [
+    {
+      "key": "551263384DD00CC289C61393613D6237",
+      "orig": "That should help. Probably.",
+      "trans": "那应该有点用。大概吧。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_BuyItem-12": [
+    {
+      "key": "C74EABCA40355954C3EDFC9CD0928756",
+      "orig": "That should help. Probably.",
+      "trans": "那应该有点用。大概吧。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_BuyItem-13": [
+    {
+      "key": "EE3CF4DE4F79B2DA72C368BE6DD0549F",
+      "orig": "One less thing for me to carry.",
+      "trans": "我也少拎一件东西。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_BuyItem-14": [
+    {
+      "key": "E59582564BFF694EFC91B4892F680002",
+      "orig": "One less thing for me to carry.",
+      "trans": "我也少拎一件东西。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_BuyItem-15": [
+    {
+      "key": "36FFE79B49D6EDA328B937971A634BD5",
+      "orig": "Try not to lose it. I might get in trouble…",
+      "trans": "尽量别弄丢了，不然我可能会有麻烦……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_BuyItem-16": [
+    {
+      "key": "B7BB5A864DC4DF6139FDBDBF6B99AA06",
+      "orig": "Try not to lose it. I might get in trouble…",
+      "trans": "尽量别弄丢了，不然我可能会有麻烦……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_CantBuy-01": [
+    {
+      "key": "ADE04EC840ADDEC2DAF5C486E75F73C9",
+      "orig": "Oh! Um… Sorry, I can’t give that to you.",
+      "trans": "哦！嗯……抱歉，我不能把那个给你。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_CantBuy-02": [
+    {
+      "key": "5A664625456606B27C77398609307D50",
+      "orig": "Oh! Um… Sorry, I can’t give that to you.",
+      "trans": "哦！嗯……抱歉，我不能把那个给你。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_CantBuy-03": [
+    {
+      "key": "16EBC04C4A68B937AADAF6B0C2B6E4F8",
+      "orig": "Th-these aren’t free, Richard…!",
+      "trans": "这、这些可不是免费的，理查德……！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_CantBuy-04": [
+    {
+      "key": "BD2511694027BC4C285F7DB06B8CE0F4",
+      "orig": "Th-these aren’t free, Richard…!",
+      "trans": "这、这些可不是免费的，理查德……！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_CantBuy-05": [
+    {
+      "key": "1E3A4AFB402ADD8E1D6ACBBB5B3FC613",
+      "orig": "Th-these aren’t free, Richard…!",
+      "trans": "这、这些可不是免费的，理查德……！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_CantBuy-06": [
+    {
+      "key": "6C764C1E49604AC54A3AA7ABA4D36D0D",
+      "orig": "I-I’m sorry, but you’ll need to uhh… do… better?",
+      "trans": "抱、抱歉，但你得……呃……再努力点？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_CantBuy-07": [
+    {
+      "key": "83799A4A4BAC1EE751597896CF6F6E61",
+      "orig": "I-I’m sorry, but you’ll need to uhh… do… better?",
+      "trans": "抱、抱歉，但你得……呃……再努力点？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_CantBuy-08": [
+    {
+      "key": "CD014E514D111C13F42038BED298E483",
+      "orig": "I-I’m sorry, but you’ll need to uhh… do… better?",
+      "trans": "抱、抱歉，但你得……呃……再努力点？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_CantBuy-09": [
+    {
+      "key": "ACC82BEA418F703A16F309AB79BB2519",
+      "orig": "Not to be rude, Richard, but… you know my hands are tied, right?",
+      "trans": "不是想无礼，理查德，但……你知道我也是身不由己的，对吧？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_CantBuy-10": [
+    {
+      "key": "33C9A7E84A073F791D65DC8ACD94FD37",
+      "orig": "Not to be rude, Richard, but… you know my hands are tied, right?",
+      "trans": "不是想无礼，理查德，但……你知道我也是身不由己的，对吧？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_CantBuy-11": [
+    {
+      "key": "1B4CCA464DC37B69803182AFF0998165",
+      "orig": "Not to be rude, Richard, but… you know my hands are tied, right?",
+      "trans": "不是想无礼，理查德，但……你知道我也是身不由己的，对吧？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_CantBuy-12": [
+    {
+      "key": "9A9F803446A3E95AD9E14EBC5ACFD51A",
+      "orig": "I would give it to you, but I don’t want to get in trouble…",
+      "trans": "我倒是想给你，但我不想惹麻烦……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_CantBuy-13": [
+    {
+      "key": "0AED17DE4013CFAD9AD9218FAFBC55F7",
+      "orig": "I would give it to you, but I don’t want to get in trouble…",
+      "trans": "我倒是想给你，但我不想惹麻烦……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_CantBuy-14": [
+    {
+      "key": "549433B44E2414FA9329CCADAFACDFDC",
+      "orig": "N-Newfield is very strict about this kind of thing.",
+      "trans": "纽、纽菲尔德对这种事管得很严的。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_CantBuy-15": [
+    {
+      "key": "E13197C14129F67BE2F39DB385AC4449",
+      "orig": "N-Newfield is very strict about this kind of thing.",
+      "trans": "纽、纽菲尔德对这种事管得很严的。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_End-01": [
+    {
+      "key": "DEE2CE22424C03BF104005BA1EAF810F",
+      "orig": "Well… You look about the same… W-which is probably a good thing.",
+      "trans": "嗯……你看起来还是老样子……这、这大概是件好事吧。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_End-02": [
+    {
+      "key": "FFF25EA14B7AAEF8481AEC98347B9487",
+      "orig": "G-good job!",
+      "trans": "干、干得好！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_End-03": [
+    {
+      "key": "D6A6314A423994A16E09C0B3A7330B14",
+      "orig": "G-good job!",
+      "trans": "干、干得好！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_End-04": [
+    {
+      "key": "3CD4EEFC4AB5E4237B65BBA726E1826D",
+      "orig": "G-good job!",
+      "trans": "干、干得好！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_End-05": [
+    {
+      "key": "C890850D428DBA1B5FE9BBB80E7F92AB",
+      "orig": "Th-there’s no stopping you, is there?",
+      "trans": "真、真是拿你没办法，对吧？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_End-06": [
+    {
+      "key": "5436D5ED42A5F329EF5D29B67E13CF27",
+      "orig": "I’m always amazed by your… survival instincts…",
+      "trans": "我一直很佩服你的……求生本能……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_End-07": [
+    {
+      "key": "5EE678124C04CCB76BFCFF957F7673DD",
+      "orig": "I’m always amazed by your… survival instincts…",
+      "trans": "我一直很佩服你的……求生本能……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_End-08": [
+    {
+      "key": "5379F2CD414DC69C77109DB4F97F3BFF",
+      "orig": "Back for drinks… I guess?",
+      "trans": "回来喝酒的……我猜？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_End-09": [
+    {
+      "key": "1A29649D43E69D169C6356864635D6A4",
+      "orig": "Back for drinks… I guess?",
+      "trans": "回来喝酒的……我猜？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_End-10": [
+    {
+      "key": "456B10254085DDBC82A0A08696929B7D",
+      "orig": "Another successful venture!... right?",
+      "trans": "又一次成功的冒险！……对吧？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_End-11": [
+    {
+      "key": "30300AAD45B0F0BD3870188AB2705F14",
+      "orig": "Huh, I was sure that this time you’d… never mind.",
+      "trans": "哼，我还以为这次你肯定会……算了。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_End-12": [
+    {
+      "key": "F62F34D24AC676C6CF18E8852D97F4CB",
+      "orig": "Heh… I-I guess they never saw you coming… or uhh... Maybe they did…",
+      "trans": "嘿……我、我猜他们压根没料到你会来……或者呃……也许他们料到了……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_End-13": [
+    {
+      "key": "F19BBF814C138F9703EBFC9AE89430E0",
+      "orig": "Yep, never getting used to watching you work.",
+      "trans": "没错，看你干活我永远都习惯不了。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_End-14": [
+    {
+      "key": "E38B6C67465CD9EBF0720FA1E44D5536",
+      "orig": "That was rough…",
+      "trans": "刚才真够呛……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_End-15": [
+    {
+      "key": "F89DFF0B4F83A396786693B56A652E84",
+      "orig": "That was rough…",
+      "trans": "刚才真够呛……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_End-16": [
+    {
+      "key": "F14E8ADD4F4A7CCB60DE289B03D99F24",
+      "orig": "My heart’s still pounding… from all the running, I mean!",
+      "trans": "我的心还在狂跳……我是说，跑了一路累的！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FindShop-01": [
+    {
+      "key": "F2B66C8341BD8470CF2B9084E1FE574C",
+      "orig": "Oh, there you are.",
+      "trans": "哦，你在这儿啊。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FindShop-02": [
+    {
+      "key": "0A7AD02848A7A8E52BFB2CB94ADE3CA4",
+      "orig": "Oh, there you are.",
+      "trans": "哦，你在这儿啊。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FindShop-03": [
+    {
+      "key": "998A90574A4AFA6D65305DA760C2F0C2",
+      "orig": "Oh, there you are.",
+      "trans": "哦，你在这儿啊。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FindShop-04": [
+    {
+      "key": "459B80E2453BA9DE286737BCE79243FB",
+      "orig": "That was... quite the racket.",
+      "trans": "刚才……动静可真不小。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FindShop-05": [
+    {
+      "key": "0DBBF86C4D120069AE01089A178300F0",
+      "orig": "That was... quite the racket.",
+      "trans": "刚才……动静可真不小。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FindShop-06": [
+    {
+      "key": "DA5FD15E457CF49FA8F4648D8D481C69",
+      "orig": "Hope I wasn't too hard to find.",
+      "trans": "希望我没让你太难找。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FindShop-07": [
+    {
+      "key": "77DB0A5745234331C941A7A869B1154A",
+      "orig": "I was wondering if you were still alive...I mean... yeah, you know what I mean...",
+      "trans": "我还在想你是不是还活着呢……我是说……嗯，你懂我的意思……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FindShop-08": [
+    {
+      "key": "C3C468A447450F5B227EA18FB72AB1A2",
+      "orig": "I was wondering if you were still alive...I mean... yeah, you know what I mean...",
+      "trans": "我还在想你是不是还活着呢……我是说……嗯，你懂我的意思……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FindShop-09": [
+    {
+      "key": "3CDA256E40B1CC9209E1158CC9715D44",
+      "orig": "Oh, hey. You're not more dead.",
+      "trans": "哦，嘿。你还没死得更透啊。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FindShop-10": [
+    {
+      "key": "EE3FB4974DEE0792E59751B9FE8BD7D3",
+      "orig": "Oh, hey. You're not more dead.",
+      "trans": "哦，嘿。你还没死得更透啊。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FindShop-11": [
+    {
+      "key": "EE7872FC4D99A59D6B6149B7EDA33B19",
+      "orig": "You found me.",
+      "trans": "你找到我了。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FindShop-12": [
+    {
+      "key": "CA2631A343676F5893A2A8BC51BD3998",
+      "orig": "You found me.",
+      "trans": "你找到我了。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FindShop-13": [
+    {
+      "key": "5EC378E540D55CABD35A9AAB0B5EC149",
+      "orig": "I was starting to worry.",
+      "trans": "我都有点开始担心了。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FindShop-14": [
+    {
+      "key": "37D7B9214B8112B13C1A13AEEE954EFE",
+      "orig": "I was starting to worry.",
+      "trans": "我都有点开始担心了。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FistReact-01": [
+    {
+      "key": "53B70567437D8E4934A251ABEC34C1EB",
+      "orig": "You’re uhh… not gonna hit me, right?",
+      "trans": "你……呃……不会打我吧，对吧？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FistReact-02": [
+    {
+      "key": "EAD19BA343873D1F69DC6D9D03BDFC39",
+      "orig": "You’re uhh… not gonna hit me, right?",
+      "trans": "你……呃……不会打我吧，对吧？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FistReact-03": [
+    {
+      "key": "8E493B914E8718067EFBB79C61AD4A59",
+      "orig": "Yep… very intimidating…",
+      "trans": "嗯……非常有压迫感……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FistReact-04": [
+    {
+      "key": "AB47385646BBF5394EA79BBDB990AD7C",
+      "orig": "Yep… very intimidating…",
+      "trans": "嗯……非常有压迫感……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FistReact-05": [
+    {
+      "key": "FBA3E122473D89432E5098B846FFB79E",
+      "orig": "Yep… very intimidating…",
+      "trans": "嗯……非常有压迫感……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FistReact-06": [
+    {
+      "key": "297FCEF64451EDC79E6837AEC98DE73E",
+      "orig": "Please don’t hit me?",
+      "trans": "请别打我好吗？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_FistReact-07": [
+    {
+      "key": "75C7AF6E43815827BC3577B244536D36",
+      "orig": "Please don’t hit me?",
+      "trans": "请别打我好吗？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Leave-01": [
+    {
+      "key": "5D3FCE8A48E7587903EBBEA19F433B3B",
+      "orig": "I'll see you around.",
+      "trans": "回头见。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Leave-02": [
+    {
+      "key": "D8A907BC4009FD2E6C44828DF32A0A1F",
+      "orig": "I'll see you around.",
+      "trans": "回头见。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Leave-03": [
+    {
+      "key": "3D5FD5734F488BC7AD5AEDAB6D11AA5D",
+      "orig": "I'll see you around.",
+      "trans": "回头见。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Leave-04": [
+    {
+      "key": "C049E8564F7B8F3E057F429C069062AF",
+      "orig": "I'm running away now. See you soon!",
+      "trans": "我现在先跑路了，待会儿见！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Leave-05": [
+    {
+      "key": "6B92687F4FD43246DA02E18CEAC7B0BF",
+      "orig": "I'm running away now. See you soon!",
+      "trans": "我现在先跑路了，待会儿见！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Leave-06": [
+    {
+      "key": "B48B8B57428C6BB3C88D8C9105C51B6D",
+      "orig": "I'm running away now. See you soon!",
+      "trans": "我现在先跑路了，待会儿见！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Leave-07": [
+    {
+      "key": "0A467E3E489C977CCEBF00940725C077",
+      "orig": "Good luck!",
+      "trans": "祝你好运！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Leave-08": [
+    {
+      "key": "F0CF98C8449FD42551E0EC9846087CA4",
+      "orig": "Good luck!",
+      "trans": "祝你好运！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Leave-09": [
+    {
+      "key": "8C820C9748B49CE82D6A30A5D0DE443D",
+      "orig": "Good luck!",
+      "trans": "祝你好运！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Leave-10": [
+    {
+      "key": "A9D63C464D19452634A73B89FDE2A0A5",
+      "orig": "Wanna see a magic trick?",
+      "trans": "想看个魔术吗？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Leave-11": [
+    {
+      "key": "2EFCED1D4CDA2426C4362295729F851E",
+      "orig": "Wanna see a magic trick?",
+      "trans": "想看个魔术吗？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Leave-12": [
+    {
+      "key": "6EB1B2334B51F5C22D94EB8C2EE7D62A",
+      "orig": "Wanna see a magic trick?",
+      "trans": "想看个魔术吗？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Leave-13": [
+    {
+      "key": "7F95E92B4B6B3431845645BF1D6DE5C4",
+      "orig": "Try not to uhh… get carried away… okay?",
+      "trans": "尽量别……呃……太得意忘形……好吗？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Leave-14": [
+    {
+      "key": "19ED9B66492D5A701D564B8F6EF9A81A",
+      "orig": "Try not to uhh… get carried away… okay?",
+      "trans": "尽量别……呃……太得意忘形……好吗？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Leave-15": [
+    {
+      "key": "1207F7F64333E8937BA51A9FA24247FE",
+      "orig": "Try not to uhh… get carried away… okay?",
+      "trans": "尽量别……呃……太得意忘形……好吗？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Leave-16": [
+    {
+      "key": "0449AC60499859055BDE6EA046A75992",
+      "orig": "Okay, disappearing now.",
+      "trans": "好啦，我现在消失。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Leave-17": [
+    {
+      "key": "16D1B9E94A7FF84CB3C085AEDEBFE775",
+      "orig": "Okay, disappearing now.",
+      "trans": "好啦，我现在消失。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Leave-18": [
+    {
+      "key": "B52460574DAA7AD6CEC68580F56FC0B7",
+      "orig": "Okay, disappearing now.",
+      "trans": "好啦，我现在消失。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-01": [
+    {
+      "key": "5C94E2714D03D33CE4B1A0B3E4A301EA",
+      "orig": "Uhh… where are you looking, exactly?",
+      "trans": "呃……你到底在往哪儿看啊？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-02": [
+    {
+      "key": "1302F6EB412B19D69FFE4F8ED0171654",
+      "orig": "Uhh… where are you looking, exactly?",
+      "trans": "呃……你到底在往哪儿看啊？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-03": [
+    {
+      "key": "AA148BDF43D48BC3B8B89299547EC07F",
+      "orig": "Uhh… where are you looking, exactly?",
+      "trans": "呃……你到底在往哪儿看啊？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-04": [
+    {
+      "key": "C917CDB248216310454CA7AF2611373E",
+      "orig": "Are you…? You do know time is ticking, right?",
+      "trans": "你这是……？你知道时间正在一分一秒流逝，对吧？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-05": [
+    {
+      "key": "D93357474C4D660436EA4EB106DED745",
+      "orig": "Are you…? You do know time is ticking, right?",
+      "trans": "你这是……？你知道时间正在一分一秒流逝，对吧？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-06": [
+    {
+      "key": "A74B37F64B394E16E399FB8718574B17",
+      "orig": "Are you…? You do know time is ticking, right?",
+      "trans": "你这是……？你知道时间正在一分一秒流逝，对吧？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-07": [
+    {
+      "key": "1EFAD1BD49C07168F1D4B79561963E97",
+      "orig": "This is… highly inappropriate but… very you, I guess.",
+      "trans": "这……非常不合适，不过……很符合你的风格吧，我猜。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-08": [
+    {
+      "key": "7D929C32450104D039FB0A915C0423FC",
+      "orig": "This is… highly inappropriate but… very you, I guess.",
+      "trans": "这……非常不合适，不过……很符合你的风格吧，我猜。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-09": [
+    {
+      "key": "724D281D42BA512BACD2FBB98218B686",
+      "orig": "Could you not stare so hard?",
+      "trans": "你能不能别盯得这么死？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-10": [
+    {
+      "key": "6B0F5DA142067BA6CF251AAE0ABCF2DC",
+      "orig": "Could you not stare so hard?",
+      "trans": "你能不能别盯得这么死？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-11": [
+    {
+      "key": "90F4A88A47ED1789E7F01F9BBACC8289",
+      "orig": "My eyes are… where my eyes are…",
+      "trans": "我的眼睛……就在我眼睛该在的地方……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-12": [
+    {
+      "key": "9053FEEA41CA073BC2B8839C987E57A2",
+      "orig": "My eyes are… where my eyes are…",
+      "trans": "我的眼睛……就在我眼睛该在的地方……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-13": [
+    {
+      "key": "63BE19884555CB345345188ACD522903",
+      "orig": "My eyes are… where my eyes are…",
+      "trans": "我的眼睛……就在我眼睛该在的地方……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-14": [
+    {
+      "key": "A1C0B7F8422D43F30685A29CFE261E91",
+      "orig": "This is… highly inappropriate but… very you, I guess.",
+      "trans": "这……非常不合适，不过……很符合你的风格吧，我猜。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-15": [
+    {
+      "key": "4FE83F4047CF0C5658AE0A91431AF2B5",
+      "orig": "Could you not stare so hard?",
+      "trans": "你能不能别盯得这么死？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-16": [
+    {
+      "key": "A27CBC4647A81DC71A73579D4B6E8A14",
+      "orig": "I knew I should’ve worn pants…",
+      "trans": "我就知道我该穿裤子的……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-17": [
+    {
+      "key": "A0168B0345C10A3203A537A8810361C8",
+      "orig": "I knew I should’ve worn pants…",
+      "trans": "我就知道我该穿裤子的……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-18": [
+    {
+      "key": "97A5AF694A5CA469391B0C98C9A68367",
+      "orig": "Look… I… just… stop.",
+      "trans": "听着……我……别这样了。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-19": [
+    {
+      "key": "867B663443EE9E1863CF5D988163F6CA",
+      "orig": "Look… I… just… stop.",
+      "trans": "听着……我……别这样了。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-20": [
+    {
+      "key": "4ED594DF4E6F8ECA3B5D2EA66B6C7B8D",
+      "orig": "Good for you that you’re so terrifying…",
+      "trans": "你长得这么吓人也挺好的……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-21": [
+    {
+      "key": "49227BC041B7927DE11CD8994804EDA7",
+      "orig": "Good for you that you’re so terrifying…",
+      "trans": "你长得这么吓人也挺好的……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-22": [
+    {
+      "key": "AE8E6B7343687A2B14E5E997BC76EF4C",
+      "orig": "…Pervert…",
+      "trans": "……变态……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-23": [
+    {
+      "key": "A660F407472B1246BC004AA5BB8EC6E9",
+      "orig": "…Pervert…",
+      "trans": "……变态……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-24": [
+    {
+      "key": "1726EB504C2770762BB3F595D16B137E",
+      "orig": "…Pervert…",
+      "trans": "……变态……"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-25": [
+    {
+      "key": "0DFAD78C4208D941FA5257A168925CCA",
+      "orig": "Is that a gun in your pocket… It’s a gun right…? Right?",
+      "trans": "你口袋里装的是枪吗……是枪对吧……？对吧？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-26": [
+    {
+      "key": "E21BC9DA41E628FA1934D6882F67A549",
+      "orig": "Is that a gun in your pocket… It’s a gun right…? Right?",
+      "trans": "你口袋里装的是枪吗……是枪对吧……？对吧？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Ogle-27": [
+    {
+      "key": "859DACDF48C2C9934BB822A6C554228D",
+      "orig": "Is that a gun in your pocket… It’s a gun right…? Right?",
+      "trans": "你口袋里装的是枪吗……是枪对吧……？对吧？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_OpenShop-01": [
+    {
+      "key": "ABAB89A14024EF574023E39C193B2FAF",
+      "orig": "All kinds of things for sale for my only customer.",
+      "trans": "各种东西都有卖，专门给我唯一的顾客。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_OpenShop-02": [
+    {
+      "key": "57141ECB45499B5CBB7731AD2357E902",
+      "orig": "Newfield equipment, ready and waiting.",
+      "trans": "纽菲尔德装备，随时待命。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_OpenShop-03": [
+    {
+      "key": "9283E60240168BDB06DD72B7B328D396",
+      "orig": "Newfield equipment, ready and waiting.",
+      "trans": "纽菲尔德装备，随时待命。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_OpenShop-04": [
+    {
+      "key": "DF36879B4EB55114022D85B1866D892F",
+      "orig": "Newfield equipment, ready and waiting.",
+      "trans": "纽菲尔德装备，随时待命。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_OpenShop-05": [
+    {
+      "key": "5B8EC37E4F119C4FEBCFDB9C66B3BA1B",
+      "orig": "Goodies... You know, to... make things dead… er.",
+      "trans": "好东西……你懂的，用来……让那些东西死得……更透。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_OpenShop-06": [
+    {
+      "key": "0A8BCEAC4646743ABD92E2914B16EC79",
+      "orig": "Goodies... You know, to... make things dead… er.",
+      "trans": "好东西……你懂的，用来……让那些东西死得……更透。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_OpenShop-07": [
+    {
+      "key": "D39FE5EA499DE6C2E795329133AF5947",
+      "orig": "Goodies... You know, to... make things dead… er.",
+      "trans": "好东西……你懂的，用来……让那些东西死得……更透。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_OpenShop-08": [
+    {
+      "key": "EE8A0F6C4E0415AD884DE18704B29F08",
+      "orig": "Keep your performance up and I'll be able to get more stuff for you.",
+      "trans": "保持这表现，我就能帮你弄到更多好东西。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_OpenShop-09": [
+    {
+      "key": "3DDB9A004388F592F6CFCE850BE5A9AA",
+      "orig": "Everything you need to keep... doing whatever it is you do.",
+      "trans": "能让你继续……干你正在干的事的一切东西。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_OpenShop-10": [
+    {
+      "key": "65588D0B4072CE26F6984D806D540579",
+      "orig": "Everything you need to keep... doing whatever it is you do.",
+      "trans": "能让你继续……干你正在干的事的一切东西。"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Stand-01": [
+    {
+      "key": "E2568AEB4D420F3AC0AE158EFDA62F4C",
+      "orig": "Get off!",
+      "trans": "给我下去！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Stand-02": [
+    {
+      "key": "DC885EF54453C877617583B2A35ADA91",
+      "orig": "H-hey you’re heavy!",
+      "trans": "喂、喂，你很重啊！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Stand-03": [
+    {
+      "key": "2C960B05472F2775868CC98B016AED4C",
+      "orig": "H-hey you’re heavy!",
+      "trans": "喂、喂，你很重啊！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Stand-04": [
+    {
+      "key": "5FC79065495814281DF20487FF29FFE2",
+      "orig": "What are you doing??",
+      "trans": "你在干什么？？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Stand-05": [
+    {
+      "key": "9A04663242941B140322A5AFFDB7EFEE",
+      "orig": "What are you doing??",
+      "trans": "你在干什么？？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Stand-07": [
+    {
+      "key": "EC76931A4057B55B201217923275FE55",
+      "orig": "No! No, piggybacks!",
+      "trans": "不行！不许背来背去的！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Stand-08": [
+    {
+      "key": "FC4F15E4424988B6956405B452E9DECB",
+      "orig": "No! No, piggybacks!",
+      "trans": "不行！不许背来背去的！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Stand-09": [
+    {
+      "key": "B93DADA441D7D563C59B9EB6BBCCABE1",
+      "orig": "No! No, piggybacks!",
+      "trans": "不行！不许背来背去的！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Stand-10": [
+    {
+      "key": "936A02B54E8AEF26BC0DC092BD59AD03",
+      "orig": "Do you think this is funny!?",
+      "trans": "你觉得这很好笑吗！？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Stand-11": [
+    {
+      "key": "E96F42604527B101A0C2789E2318397D",
+      "orig": "Do you think this is funny!?",
+      "trans": "你觉得这很好笑吗！？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Stand-12": [
+    {
+      "key": "EE90DA5043E9224318A2BCB31E912099",
+      "orig": "Do you think this is funny!?",
+      "trans": "你觉得这很好笑吗！？"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Stand-13": [
+    {
+      "key": "179214D24D28B7481B7466A6E8A5E6F2",
+      "orig": "I’m not a stool!",
+      "trans": "我不是凳子！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Stand-14": [
+    {
+      "key": "A072815C4D763F45009EDC9EB2E3F9A1",
+      "orig": "I’m not a stool!",
+      "trans": "我不是凳子！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Stand-15": [
+    {
+      "key": "C8787BAF4EA95CB318A9BD97CA07A29D",
+      "orig": "I’m not a stool!",
+      "trans": "我不是凳子！"
+    }
+  ],
+  "Audio/VO/Rebby/Gameplay/S_Reb_Stand-16": [
+    {
+      "key": "6661EBD2425F1BE8E7715F9E11071F51",
+      "orig": "Get off!",
+      "trans": "给我下去！"
     }
   ]
 }
