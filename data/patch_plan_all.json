@@ -4749,6 +4749,11 @@
       "key": "B15AED8C4865B1F198E47E9A2B530BB3",
       "orig": "...You have good ears. ",
       "trans": "……你耳朵还挺灵。"
+    },
+    {
+      "key": "B6CE650144FFD4C46D0AEDAE8FD4D50F",
+      "orig": "Bye.",
+      "trans": "再见。"
     }
   ],
   "Data/Dialogue/DS_Rebby_Saloon": [
@@ -5671,6 +5676,16 @@
       "key": "84AF43E44EAADDA3B815818CFBF5CB42",
       "orig": "Never mind.",
       "trans": "算了，没事。"
+    },
+    {
+      "key": "C2B7F00C4AFC9EADBF78FD8AEDE32BED",
+      "orig": "Bye.",
+      "trans": "再见。"
+    },
+    {
+      "key": "5722DE8C42C3256CF35458883BE3D4D3",
+      "orig": "Bye.",
+      "trans": "再见。"
     }
   ],
   "Data/Dialogue/DS_TestDialogue": [

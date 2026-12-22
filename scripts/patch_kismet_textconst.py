@@ -100,10 +100,39 @@ PATCHES = {
         ('Wave Complete', '波次完成'),
         ('WAVE {num}', '波次 {num}'),
         ('Try to survive', '尽力活下去'),
+        ('X{NUM} Bonus. {shop}', 'X{NUM} 奖励。{shop}'),
     ],
     r'Blueprints\AI\BP_BaseEnemy': [
         ('Talk to', '对话'),
         ('Sexually Purify', '色情净化'),
+    ],
+    r'Blueprints\Player\BP_PlayerCharacter': [
+        ('a dead man', '一个死人'),
+        ('a gamer', '游戏玩家'),
+        ('that guy', '那家伙'),
+        ('your worst enemy', '你最大的敌人'),
+        ('stupidity', '蠢货行为'),
+        ('yourself', '你自己'),
+    ],
+    r'Blueprints\UI\TravelMenu\BPW_TravelMenu': [
+        ('REBBY', '丽贝'),
+        ('RICHARD', '理查德'),
+    ],
+    r'Animations\Boss_Entrances\VampireQueen\BossIntro_VQ': [
+        ('Vampire Queen', '吸血鬼女王'),
+    ],
+    r'Animations\Cinematics\Intro\Cut_IntroFull': [
+        ('Rocky Hollow', '洛基山谷'),
+        ('Find a road', '找到一条路'),
+    ],
+    r'Animations\Cinematics\Intro_RebRup\Cut_FullRupRebIntro': [
+        ("...It's time to pay the piper...", '……是时候算总账了……'),
+    ],
+    r'Maps\Levels\IntroMap': [
+        ('Reload', '换弹'),
+        ('Melee', '近战'),
+        ('Survive', '活下去'),
+        ('Fight off the strange female creature', '击退奇怪的女性生物'),
     ],
 }
 
@@ -118,16 +147,24 @@ def main():
     total_reps = 0
 
     for rel_base, items in PATCHES.items():
-        uasset_rel = rel_base + '.uasset'
         uexp_rel = rel_base + '.uexp'
-        in_uasset = os.path.join(mod_root, uasset_rel)
-        if not os.path.exists(in_uasset):
-            in_uasset = os.path.join(legacy_root, uasset_rel)
+        in_uasset = None
+        out_uasset = None
+        for ext in ('.uasset', '.umap'):
+            cand_mod = os.path.join(mod_root, rel_base + ext)
+            cand_leg = os.path.join(legacy_root, rel_base + ext)
+            if os.path.exists(cand_mod):
+                in_uasset = cand_mod
+                out_uasset = cand_mod
+                break
+            if os.path.exists(cand_leg):
+                in_uasset = cand_leg
+                out_uasset = cand_mod
+                break
         in_uexp = os.path.join(mod_root, uexp_rel)
         if not os.path.exists(in_uexp):
             in_uexp = os.path.join(legacy_root, uexp_rel)
 
-        out_uasset = os.path.join(mod_root, uasset_rel)
         out_uexp = os.path.join(mod_root, uexp_rel)
 
         with open(in_uexp, 'rb') as f:
